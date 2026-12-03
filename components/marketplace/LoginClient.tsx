@@ -1,8 +1,10 @@
 "use client";
 
-import { useState } from "react";
+import Link from 'next/link';
+import { FormEvent, useEffect, useRef, useState } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
 import { createSupabaseBrowserClient } from "@/lib/supabase/browser";
+import { loginDestination, STUDENT_PORTAL } from '@/lib/academy/navigation';
 
 export function LoginClient() {
   const [email, setEmail] = useState("");
@@ -11,50 +13,75 @@ export function LoginClient() {
   const [status, setStatus] = useState<string | null>(null);
   const router = useRouter();
   const searchParams = useSearchParams();
+  const [busy, setBusy] = useState(false);
+  const lock = useRef(false);
+  const destination = loginDestination(searchParams.get('next'));
+  const academic = destination.split(/[?#]/)[0] === STUDENT_PORTAL;
 
-  async function submit() {
+  useEffect(() => {
+    let mounted = true;
+    async function resume() {
+      try {
+        const { data: { user } } = await createSupabaseBrowserClient().auth.getUser();
+        if (mounted && academic && user?.email_confirmed_at) router.replace(destination);
+      } catch { /* Keep the form available if the session check fails. */ }
+    }
+    void resume();
+    return () => { mounted = false; };
+  }, [academic, destination, router]);
+
+  async function submit(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    if (lock.current) return;
+    lock.current = true;
+    setBusy(true);
     setStatus(null);
     try {
       const supabase = createSupabaseBrowserClient();
       const result =
-        mode === "login"
-          ? await supabase.auth.signInWithPassword({ email, password })
-          : await supabase.auth.signUp({ email, password });
+        academic || mode === "login"
+          ? await supabase.auth.signInWithPassword({ email: email.trim(), password })
+          : await supabase.auth.signUp({ email: email.trim(), password });
 
       if (result.error) {
-        setStatus(result.error.message);
+        const code = result.error.code;
+        setStatus(code === 'invalid_credentials' ? 'El correo o la contraseña no coinciden. Revisa tus datos o recupera tu acceso.'
+          : code === 'email_not_confirmed' ? 'Confirma tu correo con el enlace de acceso antes de ingresar.'
+          : 'No se pudo completar el acceso. Revisa tus datos e inténtalo nuevamente.');
         return;
       }
 
-      if (mode === "login") {
-        const next = searchParams.get("next");
-        router.push(next?.startsWith("/") && !next.startsWith("//") && !next.includes("\\") ? next : "/portal");
+      if (academic || mode === "login") {
+        router.replace(destination);
         router.refresh();
         return;
       }
       setStatus("Cuenta creada. Revisa tu correo si la confirmación está activada.");
-    } catch (error) {
-      setStatus(error instanceof Error ? error.message : "El acceso no está configurado en este momento.");
+    } catch {
+      setStatus('No pudimos conectar con el servicio de acceso. Tus datos se conservan; inténtalo nuevamente.');
+    } finally {
+      lock.current = false;
+      setBusy(false);
     }
   }
 
   return (
-    <div className="auth-card">
-      <div className="segmented wide">
-        <button className={mode === "login" ? "active" : ""} onClick={() => setMode("login")} type="button">Ingresar</button>
-        <button className={mode === "signup" ? "active" : ""} onClick={() => setMode("signup")} type="button">Crear cuenta</button>
-      </div>
-      <label className="field">
-        <span>Email</span>
-        <input value={email} onChange={(event) => setEmail(event.target.value)} type="email" />
+    <form className="ac-form" onSubmit={submit} aria-busy={busy}>
+      {!academic && <div className="ac-tabs" aria-label="Tipo de acceso">
+        <button aria-pressed={mode === "login"} disabled={busy} onClick={() => setMode("login")} type="button">Ingresar</button>
+        <button aria-pressed={mode === "signup"} disabled={busy} onClick={() => setMode("signup")} type="button">Crear cuenta</button>
+      </div>}
+      <label>
+        <span>Correo electrónico</span>
+        <input value={email} onChange={(event) => setEmail(event.target.value)} type="email" name="email" autoComplete="username" required maxLength={254}/>
       </label>
-      <label className="field">
+      <label>
         <span>Contraseña</span>
-        <input value={password} onChange={(event) => setPassword(event.target.value)} type="password" />
+        <input value={password} onChange={(event) => setPassword(event.target.value)} type="password" name="password" autoComplete={!academic && mode === 'signup' ? 'new-password' : 'current-password'} required/>
       </label>
-      <button className="button gold" type="button" onClick={submit}>{mode === "login" ? "Entrar al portal" : "Crear mi acceso"}</button>
-      <a href="/cuenta/acceso">Recuperar acceso o establecer contraseña</a>
-      {status ? <p className="status info">{status}</p> : null}
-    </div>
+      <button className="ac-button" type="submit" disabled={busy}>{busy ? 'Conectando…' : academic || mode === "login" ? "Entrar a mi portal" : "Crear mi acceso"}</button>
+      <Link href="/cuenta/acceso">Recuperar acceso o establecer contraseña</Link>
+      {status ? <p className="ac-status" role="status">{status}</p> : null}
+    </form>
   );
 }

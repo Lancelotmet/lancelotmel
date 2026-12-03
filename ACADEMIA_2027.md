@@ -7,6 +7,8 @@
 - Portal académico: https://lancelotmet.com/portal/academico
 - Administración: https://lancelotmet.com/admin/academia
 - Recuperación y contraseña: https://lancelotmet.com/cuenta/acceso
+- Los cinco accesos al portal del inicio apuntan a `/portal/academico`. `/portal` y el acceso antiguo `/login?next=%2Fportal` conducen al mismo portal de matrículas. Los destinos de administración, tienda y ejercicios existentes se conservan.
+- El portal distingue cuentas sin matrícula, inscripciones pendientes y matrículas activas. Las pendientes pueden consultar matrícula/pagos y perfil; no se presentan como acceso académico confirmado. El resumen de las matrículas activas muestra reservas, Meet autorizado, materiales y progreso.
 - Previsualización local: http://127.0.0.1:3017/prom2027 (`npm run dev -- -H 127.0.0.1 -p 3017`). Usar Node 22 o 24.
 
 La administración requiere cuenta verificada y rol `admin`/`super_admin`. Los docentes reciben acceso exclusivamente a las cohortes asignadas. La cuenta administrativa autorizada es `cbotero@lancelotmet.com`; no se guardan contraseñas en este documento.
@@ -58,6 +60,8 @@ npm run typecheck
 npm test
 npm run build
 ```
+
+`node scripts/academy-portal-check.mjs` verifica los accesos del inicio, redirecciones antiguas, sesión real, vínculo de matrícula y aislamiento de datos con una cuenta ficticia temporal. Usa `TEST_BASE_URL` para seleccionar el servidor; elimina sus registros y no crea pagos ni envía correos. La pantalla de ingreso fue inspeccionada en escritorio y en un viewport móvil de 390 píxeles; esto no sustituye una revisión visual completa de todas las pestañas privadas.
 
 `tests/academy.sql` se ejecuta en PostgreSQL de QA dentro de una transacción que termina en rollback. `tests/academy-concurrency.mjs` utiliza solo PostgreSQL local en el puerto 55437 y elimina las filas de su propia ejecución. `scripts/academy-http-check.mjs` comprueba registros ficticios, consulta administrativa, CSV, autenticación, almacenamiento privado y permisos; limpia sus registros. Esta prueba supone pagos deshabilitados y no manda correos ni hace cobros.
 

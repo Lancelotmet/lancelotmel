@@ -4,6 +4,7 @@ import Link from "next/link";
 import { FormEvent, ReactNode, useCallback, useEffect, useState } from "react";
 import { BrandLockup, ButtonPrimary, ButtonSecondary, CrownMark, SectionTitle } from "./HomePage";
 import { Course2027Promotion } from "./Course2027Promotion";
+import { STUDENT_PORTAL } from "@/lib/academy/navigation";
 
 type MethodIconName =
   | "mind"
@@ -253,8 +254,8 @@ export function MethodologyHomePage() {
           <Link href="#empresas" onClick={close}>Empresas</Link>
           <Link href="#manifiesto" onClick={close}>Manifiesto</Link>
           <Link href="/filosofia" onClick={close}>Filosofía</Link>
-          <Link href="/login?next=/portal" onClick={close}>Portal</Link>
-          <ButtonPrimary href="/login?next=/portal">Ingresar</ButtonPrimary>
+          <Link href={STUDENT_PORTAL} onClick={close}>Portal</Link>
+          <ButtonPrimary href={STUDENT_PORTAL}>Ingresar</ButtonPrimary>
         </div>
       </div>
     </nav>
@@ -268,7 +269,7 @@ export function MethodologyHomePage() {
           <p className="hero-lead">Aprender no es llenarse de información. Es descubrir capacidades, construir autonomía y transformar la relación con el conocimiento.</p>
           <div className="home-actions">
             <ButtonPrimary href="#contacto">Conocer</ButtonPrimary>
-            <ButtonSecondary href="/login?next=/portal">Entrar al portal</ButtonSecondary>
+            <ButtonSecondary href={STUDENT_PORTAL}>Entrar al portal</ButtonSecondary>
           </div>
           <dl className="lti-proof-row" aria-label="Principios centrales">
             <div><dt>01</dt><dd>Metacognición activa</dd></div>
@@ -434,13 +435,13 @@ export function MethodologyHomePage() {
 
     <section className="lti-portal-invite" id="portal">
       <div className="home-shell lti-portal-invite-grid reveal">
-        <div className="lti-portal-emblem" aria-hidden="true"><span>A1</span><span>A2</span><span>B1</span><span>B2</span></div>
+        <div className="lti-portal-emblem" aria-hidden="true"><span>A1</span><span>B1</span><span>2027</span><span>MET</span></div>
         <div>
-          <p className="home-kicker">Portal de idiomas Lancelot</p>
-          <h2>El inglés no se recorre en fila. Se encuentra en contextos que te importan.</h2>
-          <p>Elige tu nivel, entra al bloque que te llame y practica Vocabulary, Spelling, Grammar, Listening o Speaking con libertad. Cuando necesites compañía, agenda una clase de refuerzo para esa misma escena.</p>
+          <p className="home-kicker">Portal académico · prom2027</p>
+          <h2>Tus clases, tus materiales y tu avance, en un mismo lugar.</h2>
+          <p>Si ya estás matriculado, entra con el correo de tu inscripción. Programa tus clases, consulta los enlaces de Meet, abre los materiales habilitados por asistencia, presenta tus exámenes y administra tus pagos.</p>
         </div>
-        <Link className="home-button home-button-primary" href="/login?next=/portal">Entrar al portal <b aria-hidden="true">→</b></Link>
+        <Link className="home-button home-button-primary" href={STUDENT_PORTAL}>Entrar al portal <b aria-hidden="true">→</b></Link>
       </div>
     </section>
 
@@ -469,7 +470,7 @@ export function MethodologyHomePage() {
           <Link href="#empresas">Empresas</Link>
           <Link href="#manifiesto">Manifiesto</Link>
           <Link href="/filosofia">Filosofía</Link>
-          <Link href="/login?next=/portal">Portal</Link>
+          <Link href={STUDENT_PORTAL}>Portal</Link>
         </nav>
         <p>© 2026 LANCELOT. Todos los derechos reservados.</p>
       </div>

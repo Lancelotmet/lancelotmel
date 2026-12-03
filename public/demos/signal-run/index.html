@@ -1,0 +1,24 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101522"><title>Frecuencia Muerta · Signal Run</title><link rel="icon" href="data:,"><link rel="stylesheet" href="style.css"><script defer src="assets/atlas.js"></script><script defer src="questions.js"></script><script defer src="engine.js"></script><script defer src="demo.js"></script><script defer src="game.js"></script></head>
+<body>
+<header><div><span class="eyebrow">LANCELOT MET · DEMO DE INGLÉS A2</span><h1>FRECUENCIA MUERTA <span>/ Signal Run</span></h1></div><button id="close-demo" type="button">Salir de la demo</button></header>
+<main>
+ <div class="dashboard"><div><span class="eyebrow">VIDAS</span><strong id="lives" aria-label="3 vidas">♥ ♥ ♥</strong></div><div><span class="eyebrow">RECORRIDO</span><strong><span id="progress">0</span> <small>/ 12 obstáculos</small></strong></div><div><span class="eyebrow">PUNTOS</span><strong id="score">00</strong></div><button id="pause" disabled>Pausar</button></div>
+ <section class="stage" aria-label="Carrera automática por Puerto Aurora">
+  <canvas id="world" width="960" height="540" aria-label="Nico corre automáticamente y salta al acertar. No hay controles de salto."></canvas>
+  <div id="route-label"><span>PUERTO AURORA</span><b id="route-state">Enlace preparado</b></div>
+  <div id="success" hidden aria-live="polite"></div><div id="point" hidden>+1</div>
+  <div id="question-panel" hidden role="group" aria-labelledby="question-title">
+   <div class="question-head"><span id="question-title" class="eyebrow">MUNDO DETENIDO · ELIGE UNA PALABRA</span><span id="timer" role="timer" aria-label="Tiempo restante">3.000 s</span></div>
+   <div class="time-track" aria-hidden="true"><i id="time-bar"></i></div>
+   <p id="sentence" lang="en"></p>
+   <div class="options"><button id="option1" disabled><kbd>1</kbd><span>TOO</span></button><button id="option2" disabled><kbd>2</kbd><span>ENOUGH</span></button></div>
+   <p class="question-note">Pulsa 1 o 2, o toca una opción. El salto es automático.</p>
+  </div>
+  <div id="overlay"><div id="card" role="dialog" aria-modal="true" aria-labelledby="card-title"><span id="card-kicker" class="eyebrow"></span><h2 id="card-title"></h2><div id="card-body"></div><div id="card-actions"></div></div></div>
+ </section>
+ <div class="run-caption"><span id="instruction" role="status">Preparando los recursos locales…</span><span class="key-guide"><kbd>1</kbd> / <kbd>2</kbd> responder · sin salto manual</span></div>
+ <div class="lower-bar"><div class="audio"><button id="mute" aria-pressed="false">Sonido activo</button><label>Volumen <input id="volume" type="range" min="0" max="100" value="30"></label></div><button id="rules">Reglas y palabras</button><button id="restart">Reiniciar</button><span id="save-note">Demo sin cuenta · resultado solo durante esta visita</span></div>
+</main>
+<footer>Premisa original: Camilo Botero Sierra · Twinforge Studio. Minijuego educativo independiente; este recorrido no añade sucesos a la campaña.</footer>
+<noscript>Activa JavaScript para jugar. El runner funciona sin conexión.</noscript>
+</body></html>

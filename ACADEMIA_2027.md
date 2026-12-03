@@ -59,7 +59,10 @@ Documentación oficial consultada: [Checkout Pro](https://www.mercadopago.com.co
 npm run typecheck
 npm test
 npm run build
+npm run test:headers
 ```
+
+El arranque de producción establece un límite de encabezados de 64 KiB para admitir cookies de sesión fragmentadas junto con otras cookies del sitio. El límite predeterminado de Node (16 KiB) provocaba HTTP 431 antes de llegar a las rutas. La prueba `test:headers` levanta el servidor standalone real, comprueba encabezados sintéticos de hasta 60 KB, conserva el rechazo de peticiones mayores de 64 KiB y verifica que las rutas privadas sigan requiriendo sesión. No registra cookies reales ni modifica cuentas.
 
 `node scripts/academy-portal-check.mjs` verifica los accesos del inicio, redirecciones antiguas, sesión real, vínculo de matrícula y aislamiento de datos con una cuenta ficticia temporal. Usa `TEST_BASE_URL` para seleccionar el servidor; elimina sus registros y no crea pagos ni envía correos. La pantalla de ingreso fue inspeccionada en escritorio y en un viewport móvil de 390 píxeles; esto no sustituye una revisión visual completa de todas las pestañas privadas.
 

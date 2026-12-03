@@ -13,6 +13,7 @@ export async function proxy(request: NextRequest) {
           return request.cookies.getAll();
         },
         setAll(cookiesToSet) {
+          cookiesToSet.forEach(({ name, value }) => request.cookies.set(name, value));
           response = NextResponse.next({ request });
           cookiesToSet.forEach(({ name, value, options }) => response.cookies.set(name, value, options));
         }
@@ -52,5 +53,5 @@ export async function proxy(request: NextRequest) {
 }
 
 export const config = {
-  matcher: ["/filosofia", "/portal/:path*", "/login", "/admin/marketplace/:path*", "/admin/products/:path*", "/admin/products"]
+  matcher: ["/filosofia", "/portal/:path*", "/login", "/cuenta/:path*", "/admin/academia/:path*", "/admin/marketplace/:path*", "/admin/products/:path*", "/admin/products"]
 };

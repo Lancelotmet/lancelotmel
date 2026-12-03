@@ -21,6 +21,7 @@ export default async function AdminMarketplacePage() {
           <h1>LANCELOT marketplace command center.</h1>
         </div>
         <div className="admin-tools">
+          <Link className="button" href="/admin/academia">Inscripciones prom2027 y academia</Link>
           <Link className="button" href="/admin/marketplace/products">Create product</Link>
           <Link className="button secondary" href="/admin/marketplace/experiences">Experiences</Link>
           <Link className="button secondary" href="/admin/marketplace/bookings">Bookings</Link>

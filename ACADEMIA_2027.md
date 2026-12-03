@@ -1,0 +1,66 @@
+# LANCELOT MET — campaña y portal académico 2027
+
+## Accesos
+
+- Campaña: https://lancelotmet.com/prom2027
+- Registro y matrícula: https://lancelotmet.com/matricula
+- Portal académico: https://lancelotmet.com/portal/academico
+- Administración: https://lancelotmet.com/admin/academia
+- Recuperación y contraseña: https://lancelotmet.com/cuenta/acceso
+- Previsualización local: http://127.0.0.1:3017/prom2027 (`npm run dev -- -H 127.0.0.1 -p 3017`). Usar Node 22 o 24.
+
+La administración requiere cuenta verificada y rol `admin`/`super_admin`. Los docentes reciben acceso exclusivamente a las cohortes asignadas. La cuenta administrativa autorizada es `cbotero@lancelotmet.com`; no se guardan contraseñas en este documento.
+
+## Operación del centro
+
+1. En **Inscripciones**, selecciona cohorte, nivel, jornada, fechas y estado. Consulta la referencia, preferencias y aceptación; corrige datos de contacto indicando el motivo. El seguimiento comercial no acredita un pago. La exportación CSV está protegida y auditada.
+2. En **Calendario**, revisa el fin del semestre, períodos de cobertura, plantillas y festivos antes de generar sesiones. El inicio es el 5 de enero de 2027. La configuración inicial comprende seis períodos del día 5 al 4, hasta el 4 de julio. No se modifican períodos que ya tienen órdenes. La generación es idempotente; cambiar festivos o plantillas no cancela sesiones existentes silenciosamente.
+3. En **Sesiones y asistencia**, filtra por fecha y registra el enlace `https://meet.google.com/abc-defg-hij`, docente y capacidad (máximo 20). El enlace solo se entrega al estudiante reservado desde 24 horas antes hasta finalizar la sesión. La confirmación de asistencia es individual y permite correcciones con motivo. Primera semana, matrícula tardía o cancelación del centro se resuelven mediante reserva excepcional auditada.
+4. En **Materiales y actividades**, elige la lección y carga el archivo. Se guarda privado como borrador; revisa, añade instrucciones y publica. PDF, PPT/PPTX, imágenes, audio, video, TXT, DOCX y HTML autónomo están admitidos. Máximo 100 MB por archivo y 20 MB para HTML. La descarga es una opción separada. Las presentaciones se abren en un lector compatible mediante descarga autorizada; no hay conversión de PowerPoint en el navegador.
+5. Los HTML deben incluir sus imágenes, estilos, sonidos y código en el propio archivo. Se ejecutan en un iframe aislado, sin cookies, acceso a la cuenta ni conexiones externas. No se admite un ZIP ni un sitio dependiente de CDN. Un juego que requiera esos recursos necesita empaquetarse como HTML autónomo antes de cargarlo.
+6. En **Evaluaciones**, crea preguntas y opciones, respuesta correcta, puntos, ventana, duración opcional y criterio de aprobación. Publica cuando esté listo. Se conservan versiones, respuestas e intentos; nunca se entregan claves correctas al estudiante. Se permite reabrir con motivo auditado. Hay intentos ilimitados dentro de la ventana y un solo intento activo por estudiante/evaluación.
+7. En **Promoción**, configura el umbral y evaluaciones relevantes. Al terminar el semestre, cierra académicamente y revisa la decisión. Sin criterios, cierre o notas suficientes, no se permite promover. Reprobar no bloquea materiales de otras clases cursadas.
+8. En **Pagos y suscripciones**, consulta órdenes, pagos acreditados, incidencias, cobertura y autorización recurrente. La matrícula inicial cuesta $155.000 COP ($35.000 + $120.000); las renovaciones cuestan $120.000. La autorización recurrente no acredita un pago. El estudiante puede desactivarla en su cuenta, conservando lo pagado. No existe un botón para fingir aprobación de Mercado Pago.
+
+Los recursos se habilitan únicamente por asistencia confirmada o autorización individual auditada. Pagar, reservar, abrir Meet, finalizar una sesión o aprobar un examen no desbloquea material futuro. Las reservas no se cancelan para eludir las 24 horas; el cambio de origen a destino es una transacción.
+
+## Contrato de actividades HTML
+
+La actividad puede enviar:
+
+```js
+parent.postMessage({type: 'lancelot.progress', version: 1, progress: 50, state: {checkpoint: 2}}, '*');
+```
+
+El portal comprueba ventana emisora y origen aislado, valida acceso en servidor y persiste el resultado. Al abrir, envía `lancelot.restore` con la versión 1 y el estado guardado. El juego debe manejarlo para restaurar su posición. El progreso del cliente no acredita asistencia ni notas de exámenes.
+
+## Configuración externa
+
+Los nombres están en `.env.academy.example`, sin secretos. El código y la producción deben apuntar al mismo proyecto Supabase. Ejecutar en orden las migraciones `20261203_academy.sql` y `20261203_academy_student_admin.sql`. El bucket `academy-private` permanece privado y las tablas/RPC académicas no están disponibles directamente para `anon` ni `authenticated`.
+
+Mercado Pago requiere `MERCADO_PAGO_ACCESS_TOKEN`, `MERCADO_PAGO_COLLECTOR_ID`, `MERCADO_PAGO_WEBHOOK_SECRET`, `MERCADO_PAGO_USE_SANDBOX` y `ACADEMY_PAYMENTS_ENABLED`. Las credenciales facilitadas fueron verificadas como cuenta de **prueba** de Colombia. No habilitar cobros reales con esta configuración. Los medios se ofrecen desde Checkout Pro según la cuenta; la recurrencia requiere un medio compatible y autorización separada.
+
+- Webhook HTTPS: `https://lancelotmet.com/api/academy/webhook`.
+- Tópicos: `payment`, `subscription_preapproval`, `subscription_authorized_payment`.
+- Verificación: HMAC de `x-signature`, ID y `x-request-id`; consulta posterior del recurso en la API; receptor, moneda, entorno, referencia e importe comprobados.
+- No se acredita ningún pago por parámetros de retorno. Un evento repetido o antiguo no duplica cobertura.
+- Un intento de creación de checkout/suscripción cuyo resultado sea incierto queda bloqueado para conciliación. No se crea otra autorización automáticamente; revisar el proveedor antes de resolverlo.
+- Para correo: `RESEND_API_KEY` y `RESEND_FROM_EMAIL` verificado, además de `APP_URL=https://lancelotmet.com`. Si falta correo, la matrícula se conserva con entrega pendiente y puede reenviarse desde administración.
+- En Supabase Auth, permitir `https://lancelotmet.com/auth/confirm` y `https://lancelotmet.com/cuenta/acceso` como retornos. Configurar el proveedor SMTP para invitaciones/recuperación si se requiere entrega fuera de las restricciones del servicio predeterminado.
+- Google Meet se registra manualmente; no se inventan reuniones ni se requiere una nueva integración Google.
+
+Documentación oficial consultada: [Checkout Pro](https://www.mercadopago.com.co/developers/es/docs/checkout-pro/overview), [crear suscripción](https://www.mercadopago.com.co/developers/es/reference/online-payments/subscriptions/create-preapproval/post), [gestionar suscripción](https://www.mercadopago.com.co/developers/es/reference/online-payments/subscriptions/update-preapproval/put) y [webhooks](https://www.mercadopago.com.co/developers/es/docs/subscriptions/additional-content/your-integrations/notifications/webhooks).
+
+## Verificación
+
+```powershell
+npm run typecheck
+npm test
+npm run build
+```
+
+`tests/academy.sql` se ejecuta en PostgreSQL de QA dentro de una transacción que termina en rollback. `tests/academy-concurrency.mjs` utiliza solo PostgreSQL local en el puerto 55437 y elimina las filas de su propia ejecución. `scripts/academy-http-check.mjs` comprueba registros ficticios, consulta administrativa, CSV, autenticación, almacenamiento privado y permisos; limpia sus registros. Esta prueba supone pagos deshabilitados y no manda correos ni hace cobros.
+
+La evidencia HTTP queda en `tmp/academy-http-evidence.json` (no versionada). Las pruebas de pagos verifican lógica y API simulada; no equivalen a una transacción completa en Mercado Pago. La revisión visual móvil no pudo completarse por un bloqueo de la herramienta de navegador y debe validarse antes de anunciarla como aprobada.
+
+Después del push, comprobar que `/api/version` devuelve el SHA publicado, que `/prom2027` y `/matricula` responden y que las API privadas siguen rechazando acceso anónimo. Un push por sí solo no confirma el despliegue.

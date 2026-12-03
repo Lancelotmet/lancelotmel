@@ -28,7 +28,7 @@ export function LoginClient() {
 
       if (mode === "login") {
         const next = searchParams.get("next");
-        router.push(next?.startsWith("/") ? next : "/portal");
+        router.push(next?.startsWith("/") && !next.startsWith("//") && !next.includes("\\") ? next : "/portal");
         router.refresh();
         return;
       }
@@ -53,6 +53,7 @@ export function LoginClient() {
         <input value={password} onChange={(event) => setPassword(event.target.value)} type="password" />
       </label>
       <button className="button gold" type="button" onClick={submit}>{mode === "login" ? "Entrar al portal" : "Crear mi acceso"}</button>
+      <a href="/cuenta/acceso">Recuperar acceso o establecer contraseña</a>
       {status ? <p className="status info">{status}</p> : null}
     </div>
   );

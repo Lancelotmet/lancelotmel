@@ -10,7 +10,7 @@ services:
     healthCheckPath: /
     envVars:
       - key: NODE_VERSION
-        value: 20
+        value: 22
       - key: HOSTNAME
         value: 0.0.0.0
       - key: NEXT_PUBLIC_SUPABASE_URL
@@ -45,6 +45,12 @@ services:
         sync: false
       - key: MERCADO_PAGO_USE_SANDBOX
         value: "true"
+      - key: ACADEMY_PAYMENTS_ENABLED
+        value: "false"
+      - key: MERCADO_PAGO_COLLECTOR_ID
+        sync: false
+      - key: MERCADO_PAGO_WEBHOOK_SECRET
+        sync: false
       - key: DEMO_WEBHOOK_SECRET
         sync: false
       - key: RESEND_API_KEY

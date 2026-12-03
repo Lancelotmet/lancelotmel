@@ -55,6 +55,7 @@ export function LancelotLearningPortal({ learnerName, learnerEmail }: PortalProp
           <a href="#catalogo">Explorar</a>
           <a href="#experiencia">Mi bloque</a>
           <Link href="/portal/grammar">Grammar Play</Link>
+          <Link href="/portal/academico">Mi semestre 2027</Link>
           <Link href="/citas">Agenda</Link>
         </nav>
         <div className="portal-account">

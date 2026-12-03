@@ -20,6 +20,11 @@ if(process.argv[2]==='probe') {
  if(process.argv[2]==='migrate') {
   for(const file of fs.readdirSync('supabase/migrations').filter(name=>/^20261203_academy.*\.sql$/.test(name)).sort()) args.push('-f',`supabase/migrations/${file}`);
  }
+ else if(process.argv[2]==='migrate-file') {
+  const file=process.argv[3];
+  if(!/^\d{8}_academy_[a-z_]+\.sql$/.test(file||''))throw Error('Expected an academy migration filename.');
+  args.push('-f',`supabase/migrations/${file}`);
+ }
  else if(process.argv[2]==='test') args.push('-f','tests/academy.sql');
  else args.push('-c','select current_database(),current_user');
  const result=spawnSync('C:/Program Files/PostgreSQL/18/bin/psql.exe',args,{env:pgEnv,encoding:'utf8'});

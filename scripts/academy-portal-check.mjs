@@ -20,7 +20,7 @@ try{
  const user=await db.auth.admin.createUser({email,password,email_confirm:true});assert.ifError(user.error);uid=user.data.user.id;
  const signed=await auth.auth.signInWithPassword({email,password});assert.ifError(signed.error);const token=signed.data.session.access_token,cookie=[...jar].map(([k,v])=>`${k}=${v}`).join('; ');
  const empty=await request('/api/academy/dashboard',{token});assert.equal(empty.status,200);assert.equal((await empty.json()).enrollments.length,0);pass('account without enrollment gets an empty dashboard');
- const form={name:'QA PORTAL FICTICIO - NO CONTACTAR',email,phone:'+573001234567',level:'A1',shift:'morning',accepted:true,requestKey:key,source:'qa_portal_navigation',comment:'Fixture temporal sin pagos ni correos'};
+ const form={name:'QA PORTAL FICTICIO - NO CONTACTAR',email,phone:'+573001234567',phoneCountry:'CO',country:'CO',city:'Medellín',level:'A1',shift:'morning',accepted:true,requestKey:key,source:'qa_portal_navigation',comment:'Fixture temporal sin pagos ni correos'};
  const saved=await request('/api/academy/register',{body:form});assert.equal(saved.status,201);registration=(await saved.json()).id;
  const another=await request('/api/academy/register',{body:{...form,email:`other-${key}@example.com`,requestKey:randomUUID()}});assert.equal(another.status,201);other=(await another.json()).id;
  const dashboard=await request('/api/academy/dashboard',{token});assert.equal(dashboard.status,200);const data=await dashboard.json();assert.equal(data.enrollments.length,1);assert.equal(data.enrollments[0].id,registration);assert.equal(data.enrollments[0].status,'pending');pass('verified identity links only its own pending registration');

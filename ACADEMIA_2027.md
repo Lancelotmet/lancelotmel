@@ -71,3 +71,31 @@ El arranque de producción establece un límite de encabezados de 64 KiB para ad
 La evidencia HTTP queda en `tmp/academy-http-evidence.json` (no versionada). Las pruebas de pagos verifican lógica y API simulada; no equivalen a una transacción completa en Mercado Pago. La revisión visual móvil no pudo completarse por un bloqueo de la herramienta de navegador y debe validarse antes de anunciarla como aprobada.
 
 Después del push, comprobar que `/api/version` devuelve el SHA publicado, que `/prom2027` y `/matricula` responden y que las API privadas siguen rechazando acceso anónimo. Un push por sí solo no confirma el despliegue.
+# Contacto e indicativos en matrícula
+
+`/matricula` permite seleccionar país de residencia, buscar y elegir ciudad y
+seleccionar por separado el país del indicativo telefónico. Colombia y +57 son
+los valores iniciales. Si una ciudad falta en el catálogo, el formulario ofrece
+una opción explícita y guarda `city_listed=false` para distinguirla.
+
+El servidor valida la pertenencia de la ciudad al país y normaliza el teléfono
+con `libphonenumber-js` antes de guardar. País, ciudad e indicativo se muestran
+en Inscripciones y se incluyen en el CSV privado. Los registros anteriores
+conservan sus datos y tienen los nuevos campos vacíos.
+
+Migración: `supabase/migrations/20261204_academy_contact_location.sql`.
+Aplicar solo esta migración: `node scripts/academy-db.mjs migrate-file 20261204_academy_contact_location.sql`.
+Catálogo público bajo ODbL, fuente y revisión en
+`public/data/locations/SOURCE.json`; se sirve por país para evitar cargar el
+catálogo mundial en el navegador. Preparación: `node scripts/prepare-locations.mjs`.
+
+Mercado Pago excluye el método `efecty` en las nuevas preferencias de academia
+y tienda, conservando los demás métodos. Al reutilizar una orden académica
+pendiente también actualiza su preferencia, sin duplicar la orden.
+`node scripts/academy-disable-efecty.mjs --apply` actualiza y vuelve a consultar
+las preferencias académicas vigentes accesibles con la credencial del servidor;
+informa las inaccesibles por separado. Nunca realiza cobros.
+
+Comprobación del formulario: `node scripts/academy-contact-check.mjs` con
+`TEST_BASE_URL` apuntando a la previsualización o al sitio. Utiliza y elimina un
+registro ficticio identificado; no crea órdenes ni envía correos.

@@ -18,7 +18,7 @@ export async function GET(req:NextRequest){try {
  const enrollments=await allRows(eq);
  if(req.nextUrl.searchParams.get('export')==='csv') {
   if(!admin)throw new AcademyError('Exportación solo para administración.',403);
-  const fields=['id','created_at','full_name','email','phone','cohort_id','shift','preferences','registration_status','status','accepted_at','terms_version','source','comment'];
+  const fields=['id','created_at','full_name','email','phone','phone_country','calling_code','country_code','country_name','city','city_listed','cohort_id','shift','preferences','registration_status','status','accepted_at','terms_version','source','comment'];
   checked(await db().from('lm_audit').insert({actor:user.id,action:'export_registrations',reason:'CSV privado desde administración'}));
   return new NextResponse('\uFEFF'+[fields.map(csvCell).join(','),...enrollments.map(e=>fields.map(f=>csvCell(e[f])).join(','))].join('\r\n'),{headers:{'Content-Type':'text/csv; charset=utf-8','Content-Disposition':'attachment; filename="inscripciones-prom2027.csv"','Cache-Control':'no-store'}});
  }

@@ -1,4 +1,5 @@
 import type { CheckoutLine } from "./types";
+import {checkoutPaymentMethods} from '../payment-methods';
 
 type MercadoPagoPreferenceResponse = {
   id: string;
@@ -30,6 +31,7 @@ export async function createMercadoPagoPreference({ appUrl, buyerEmail, lines, o
   const response = await fetch("https://api.mercadopago.com/checkout/preferences", {
     body: JSON.stringify({
       auto_return: "approved",
+      payment_methods: checkoutPaymentMethods,
       back_urls: {
         failure: `${appUrl}/checkout?payment=failure&orderId=${orderId}`,
         pending: `${appUrl}/checkout?payment=pending&orderId=${orderId}`,

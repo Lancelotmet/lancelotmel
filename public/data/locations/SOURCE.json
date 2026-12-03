@@ -1,0 +1,7 @@
+{
+  "source": "https://github.com/dr5hn/countries-states-cities-database",
+  "commit": "d6c6c331092addefd9aaf96157522bb9e4c6ae48",
+  "license": "ODbL-1.0",
+  "retrievedAt": "2026-12-03T20:05:30.946Z",
+  "transformation": "Country names in Spanish; country-partitioned unique city names only. No personal data."
+}

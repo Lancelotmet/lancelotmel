@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { FormEvent, ReactNode, useCallback, useEffect, useState } from "react";
 import { BrandLockup, ButtonPrimary, ButtonSecondary, CrownMark, SectionTitle } from "./HomePage";
+import { Course2027Promotion } from "./Course2027Promotion";
 
 type MethodIconName =
   | "mind"
@@ -278,6 +279,8 @@ export function MethodologyHomePage() {
         <MethodSlider />
       </div>
     </section>
+
+    <Course2027Promotion />
 
     <section className="lti-thesis" id="categoria">
       <div className="home-shell lti-thesis-grid">

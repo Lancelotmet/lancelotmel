@@ -1,0 +1,19 @@
+Built-in image_gen tool. Original generation calls; saved WebP assets: content/support/media/{welcome,home,study,work,shop,cafe,transport,help}.webp
+
+// @exec: {"yield_time_ms": 120000, "max_output_tokens": 600}
+const scenes=[
+["welcome","Two adult learners meeting at the entrance of a bright neighborhood language workshop, greeting, one holds a notebook, friendly but natural."],
+["home","A young adult showing a visitor a tidy living room, sofa, lamp, books on a shelf, keys beside a cup, clearly readable spatial relationships."],
+["study","Two adult students planning their weekly study session at a shared table, open notebook, clock, laptop with blank screen, one asking a question."],
+["work","Three colleagues in a small creative studio discussing a plan on paper, one gestures to a simple blank board, calm collaborative everyday work."],
+["shop","A shop assistant and adult customer choosing a blue backpack at a small organized shop, price tag without writing, shelves with distinct everyday objects."],
+["cafe","An adult customer ordering tea and a sandwich at a warm neighborhood cafe, barista listening, visible mug, glass of water, tray and menu with no lettering."],
+["transport","Two adults at a bus stop, one asking directions and the other pointing toward a station in the distance, simple street crossing and bus, no written signs."],
+["help","Two adult friends fixing a small portable radio at a workshop table, one asking for help and the other demonstrating a button, cables tools and notebook."]
+];
+await Promise.all(scenes.map(async ([id,scene])=>{
+ const prompt=`Use case: illustration-story. Asset: educational bilingual conversation scene for LANCELOT English learning portal. ${scene} Premium editorial illustration, restrained textured gouache and clean precise shapes, sophisticated contemporary educational art for adults, warm off-white, deep midnight blue, muted turquoise and ochre accents, diverse Latin American adults, expressive clear gestures, coherent anatomy and hands, generous clean composition. Landscape 3:2. Scene fills image, no border, no typography, no letters, no logos, no watermarks. Objects and action must be pedagogically readable.`;
+ const r=await tools.image_gen__imagegen({prompt,transparent_background:false});
+ store("support-image-"+id,r);
+ text({id,hint:r.output_hint});
+}));

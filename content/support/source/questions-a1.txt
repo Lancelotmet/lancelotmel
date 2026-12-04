@@ -1,0 +1,80 @@
+be|I ___ a new student.|am|is~are|Soy estudiante nuevo.|I habla de la propia persona y se combina con am.
+be|My brother ___ at the bus stop.|is|am~are|Mi hermano está en la parada del bus.|My brother es una sola persona: usa is.
+be|The two cups ___ clean.|are|is~am|Las dos tazas están limpias.|Two cups es plural: usa are.
+be|___ your teacher here?|Is|Am~Are|¿Está aquí tu profesora?|La pregunta sobre una persona comienza con Is.
+pronouns|Nora is my friend. ___ lives nearby.|She|Her~Hers|Nora es mi amiga. Ella vive cerca.|El sujeto que realiza lives es she, no el objeto her.
+pronouns|This message is for Leo. It is for ___.|him|he~his|Este mensaje es para Leo. Es para él.|Después de for necesitas el pronombre de objeto him.
+pronouns|I own this pencil. It is ___.|mine|my~me|Este lápiz me pertenece. Es mío.|Sin sustantivo después usa el pronombre posesivo mine.
+verbs|She ___ to school by bus.|goes|go~going|Ella va al colegio en bus.|En una rutina con she, go cambia a goes.
+vocabulary|I need ___ umbrella.|an|a~two|Necesito un paraguas.|Umbrella empieza con sonido vocálico: an umbrella.
+questions|___ is the station? Near the park.|Where|When~Who|¿Dónde está la estación? Cerca del parque.|La respuesta da un lugar: pregunta con where.
+be|We ___ ready for the lesson.|are|am~is|Estamos listos para la lección.|We se combina con are.
+be|The library ___ open today.|is|are~am|La biblioteca está abierta hoy.|The library es singular y requiere is.
+be|I ___ not at work now.|am|is~are|No estoy en el trabajo ahora.|La negación con I es am not.
+be|___ the notebooks on the desk?|Are|Is~Am|¿Están los cuadernos sobre el escritorio?|Los cuadernos son varios: la pregunta empieza con Are.
+pronouns|Leo and I study together. ___ are classmates.|We|Us~Our|Leo y yo estudiamos juntos. Somos compañeros.|La persona que habla se incluye en el grupo: we.
+pronouns|Ana needs help. Please help ___.|her|she~hers|Ana necesita ayuda. Por favor, ayúdala.|Her recibe la acción de ayudar.
+pronouns|This is our classroom. The room is ___.|ours|our~us|Esta es nuestra aula. El aula es nuestra.|Ours sustituye our classroom, sin repetir el sustantivo.
+verbs|My sister ___ two bikes.|has|have~having|Mi hermana tiene dos bicicletas.|En presente simple, she tiene has.
+routines|I ___ English after dinner.|study|studies~studying|Estudio inglés después de cenar.|Para un hábito con I usa study.
+vocabulary|There are ___ chairs: one, two, three.|three|thirteen~thirty|Hay tres sillas: una, dos, tres.|La cuenta termina en tres, que se dice three.
+be|You ___ welcome in our group.|are|is~am|Eres bienvenido en nuestro grupo.|You lleva are, aunque hablemos con una sola persona.
+be|The door ___ not blue.|is|are~am|La puerta no es azul.|Con el objeto singular the door usa is not.
+be|My parents ___ at home.|are|is~am|Mis padres están en casa.|My parents es plural, por eso corresponde are.
+be|___ I in the right room?|Am|Is~Are|¿Estoy en el salón correcto?|Una pregunta de be con I empieza con Am.
+pronouns|The cat is asleep. ___ is on the sofa.|It|Its~They|El gato está dormido. Está en el sofá.|En este contexto se usa it para referirse al gato.
+pronouns|We are outside. Can you see ___?|us|we~our|Estamos afuera. ¿Puedes vernos?|Us recibe la acción see.
+pronouns|This is Ana's coat. It is ___ coat.|her|hers~she|Este es el abrigo de Ana. Es su abrigo.|Her va antes del sustantivo coat.
+verbs|Please ___ your name here.|write|writes~writing|Por favor, escribe aquí tu nombre.|Una instrucción directa empieza con la forma base write.
+routines|Leo ___ breakfast at eight.|eats|eat~eating|Leo desayuna a las ocho.|Leo equivale a he; en el hábito usa eats.
+vocabulary|The bag is ___ the chair, not on it.|under|on~above|El bolso está debajo de la silla, no sobre ella.|Under señala una posición inferior.
+be|I ___ hungry after the walk.|am|are~is|Tengo hambre después de la caminata.|En inglés el estado usa I am hungry; traduce el sentido.
+be|Our classroom ___ very bright.|is|am~are|Nuestra aula tiene mucha luz.|Our classroom es un solo lugar: is.
+be|The children ___ in the garden.|are|is~am|Los niños están en el jardín.|Children es plural: are.
+be|___ your name Sara?|Is|Are~Am|¿Te llamas Sara?|Your name es singular: la pregunta empieza con Is.
+pronouns|Tom and Eva are here. ___ are ready.|They|Them~Their|Tom y Eva están aquí. Están listos.|They sustituye a las dos personas como sujeto.
+pronouns|I like these books. I read ___ often.|them|they~their|Me gustan estos libros. Los leo a menudo.|Them recibe la acción read.
+pronouns|You own this bag. This bag is ___.|yours|your~you|Este bolso te pertenece. Es tuyo.|Yours funciona sin un sustantivo a continuación.
+verbs|We ___ tea in the morning.|drink|drinks~drinking|Tomamos té por la mañana.|We usa la forma base drink en un hábito.
+questions|What time ___ you start work?|do|does~is|¿A qué hora empiezas a trabajar?|Una pregunta de rutina con you utiliza do.
+vocabulary|These shoes are ___ for me; I need a larger size.|small|hungry~early|Estos zapatos me quedan pequeños; necesito una talla mayor.|La talla mayor indica que small describe el problema.
+be|I ___ from a small town.|am|is~are|Soy de un pueblo pequeño.|Con I usa am para hablar del origen.
+be|The blue notebook ___ mine.|is|are~am|El cuaderno azul es mío.|Un cuaderno es singular: is.
+be|My keys ___ in my bag.|are|is~am|Mis llaves están en mi bolso.|Keys es plural: are.
+be|___ she your neighbour?|Is|Are~Am|¿Ella es tu vecina?|She requiere is, también al invertir la pregunta.
+pronouns|I have a new phone. This is ___ phone.|my|mine~me|Tengo un teléfono nuevo. Este es mi teléfono.|My acompaña al sustantivo phone.
+pronouns|He is my teacher. I listen to ___.|him|he~his|Él es mi profesor. Lo escucho.|Después de to usa him.
+pronouns|We own these books. They are ___ books.|our|ours~us|Estos libros nos pertenecen. Son nuestros libros.|Our necesita el sustantivo books después.
+verbs|Please ___ the window; it is hot.|open|opens~opening|Por favor, abre la ventana; hace calor.|La instrucción usa el verbo base open.
+routines|She ___ her homework at night.|does|do~doing|Ella hace la tarea de noche.|Do cambia a does con she en presente simple.
+vocabulary|I would like two ___ of water.|bottles|bottle~waters|Quisiera dos botellas de agua.|Después de two se necesitan unidades contables en plural.
+be|We ___ not late today.|are|is~am|Hoy no llegamos tarde.|La forma negativa con we es are not.
+be|My tea ___ hot.|is|are~am|Mi té está caliente.|Tea aquí es una cantidad singular no contable: is.
+be|The windows ___ closed.|are|is~am|Las ventanas están cerradas.|Windows es plural: are.
+be|___ you tired after work?|Are|Is~Am|¿Estás cansado después del trabajo?|Con you la pregunta empieza por Are.
+pronouns|This is Leo's bike. The bike is ___.|his|him~he|Esta es la bicicleta de Leo. La bicicleta es suya.|His sirve como posesivo antes de un nombre o sin él.
+pronouns|Lina speaks. Listen to ___.|her|she~hers|Lina habla. Escúchala.|Her sigue a la preposición to.
+pronouns|Nora and Leo own a car. ___ car is red.|Their|They~Them|Nora y Leo tienen un carro. Su carro es rojo.|Their acompaña al sustantivo car.
+verbs|I ___ a map in my notebook.|draw|draws~drawing|Dibujo un mapa en mi cuaderno.|Con I en presente simple usa draw.
+routines|My father ___ to work every morning.|walks|walk~walking|Mi padre camina al trabajo cada mañana.|My father equivale a he: walks.
+vocabulary|The lesson starts at ___. It is 7:00.|seven|eleven~seventeen|La lección empieza a las siete. Son las 7:00.|Seven corresponde a siete.
+be|I ___ at the cafe with Ana.|am|is~are|Estoy en el café con Ana.|I necesita am para expresar ubicación.
+be|The sandwich ___ fresh.|is|are~am|El sándwich está fresco.|El sujeto singular sandwich lleva is.
+be|You and Leo ___ in the same class.|are|is~am|Leo y tú están en la misma clase.|You and Leo forma un grupo: are.
+be|___ the shop open on Sunday?|Is|Are~Am|¿La tienda abre el domingo?|La pregunta con the shop comienza con Is.
+pronouns|My sister and I cook. ___ make soup.|We|Us~Ours|Mi hermana y yo cocinamos. Preparamos sopa.|We incluye a la persona que habla y a su hermana.
+pronouns|The radio is quiet. I cannot hear ___.|it|its~he|El radio suena bajo. No lo puedo oír.|It sustituye al radio como objeto de hear.
+pronouns|These seats belong to you. They are ___.|yours|your~you|Estos asientos les pertenecen. Son suyos.|Yours puede referirse a una o varias personas.
+verbs|They ___ at the station at six.|meet|meets~meeting|Se encuentran en la estación a las seis.|They usa la forma base meet.
+questions|___ many cups do we need?|How|Where~Who|¿Cuántas tazas necesitamos?|How many pregunta por cantidad contable.
+vocabulary|Go straight and turn ___ at the bank, towards your left hand.|left|right~back|Sigue derecho y gira a la izquierda en el banco, hacia tu mano izquierda.|Left indica izquierda.
+be|Ana: Are you a student? Leo: Yes, I ___.|am|is~are|Ana: ¿Eres estudiante? Leo: Sí.|La respuesta breve de quien habla es Yes, I am.
+be|Leo: Is Nora here? Ana: No, she ___ here.|isn't|aren't~don't|Leo: ¿Nora está aquí? Ana: No, no está aquí.|Con she, la negación contraída es isn't.
+be|Nora: Are the chairs free? Lina: Yes, they ___.|are|is~am|Nora: ¿Las sillas están libres? Lina: Sí.|La respuesta breve retoma chairs con they are.
+be|Ana: Who is at the door? Leo: It ___ my brother.|is|are~am|Ana: ¿Quién está en la puerta? Leo: Es mi hermano.|La presentación It is requiere is.
+pronouns|Leo: Who owns this coat? Ana: It is ___. I bought it yesterday.|mine|my~me|Leo: ¿De quién es este abrigo? Ana: Es mío. Lo compré ayer.|Mine expresa posesión sin repetir coat.
+pronouns|Nora: Can you help Leo? Lina: Yes, I can help ___.|him|he~his|Nora: ¿Puedes ayudar a Leo? Lina: Sí, puedo ayudarlo.|Him recibe la ayuda.
+pronouns|Ana: Are these your keys? Leo: Yes, these are ___ keys.|my|mine~me|Ana: ¿Estas son tus llaves? Leo: Sí, son mis llaves.|My se coloca antes de keys.
+verbs|Barista: What would you like? Leo: I'd ___ a tea, please.|like|likes~liking|Barista: ¿Qué te gustaría? Leo: Quisiera un té, por favor.|I'd like es una expresión para pedir con cortesía.
+questions|Ana: ___ is your class? Leo: On Monday.|When|Where~Who|Ana: ¿Cuándo es tu clase? Leo: El lunes.|On Monday indica tiempo: when.
+strategies|Leo: Please speak more slowly. Nora: Of ___.|course|class~name|Leo: Por favor, habla más despacio. Nora: Claro.|Of course responde afirmativamente a esta petición.

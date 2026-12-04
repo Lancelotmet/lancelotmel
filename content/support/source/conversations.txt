@@ -1,0 +1,216 @@
+#meet-neighbours|Una nueva compañera|A1|welcome|Presentarte y recordar un nombre.|What is the new student's name?|Lina|Mara~Nora
+Nora|Hello! Are you new here?|¡Hola! ¿Eres nueva aquí?
+Lina|Yes, I am. My name is Lina.|Sí. Me llamo Lina.
+Nora|I'm Nora. Nice to meet you.|Soy Nora. Mucho gusto.
+Lina|Nice to meet you too. Is this the English room?|Igualmente. ¿Esta es el aula de inglés?
+Nora|Yes, it is. Our teacher is inside.|Sí. Nuestra profesora está adentro.
+Lina|Great. I'm a little nervous.|Qué bien. Estoy un poco nerviosa.
+Nora|That's OK. We can sit together.|No pasa nada. Podemos sentarnos juntas.
+Lina|Thank you. Let's go in.|Gracias. Entremos.
+#contact|¿Me compartes tu correo?|A1|study|Pedir y confirmar un dato de contacto.|What does Leo write down?|An email address|A price~A bus number
+Leo|Can I have your email address?|¿Me das tu correo electrónico?
+Ana|Of course. It's ana.river@example.com.|Claro. Es ana.river@example.com.
+Leo|Sorry, can you say that slowly?|Perdón, ¿puedes decirlo despacio?
+Ana|Ana, dot, river, at example, dot, com.|Ana, punto, river, arroba example, punto, com.
+Leo|Thank you. Is river with an r?|Gracias. ¿River empieza con erre?
+Ana|Yes, it is. Here, I can write it.|Sí. Mira, lo puedo escribir.
+Leo|Perfect. This is my email address too.|Perfecto. Aquí está también mi correo.
+Ana|Great. See you in class.|Genial. Nos vemos en clase.
+#home-tour|Pasa, esta es mi casa|A1|home|Ubicar habitaciones y objetos.|Where is the kitchen?|Next to the living room|Upstairs~Behind the shop
+Lina|Welcome! This is our living room.|¡Bienvenido! Esta es nuestra sala.
+Leo|It's nice. Is the kitchen here too?|Es bonita. ¿La cocina también está aquí?
+Lina|Yes, it's next to the living room.|Sí, está al lado de la sala.
+Leo|And where is the bathroom?|¿Y dónde está el baño?
+Lina|It's on the left, near the door.|Está a la izquierda, cerca de la puerta.
+Leo|Thanks. Can I put my bag here?|Gracias. ¿Puedo dejar mi bolso aquí?
+Lina|Yes. The chair is free.|Sí. La silla está libre.
+Leo|Great. Your home is very bright.|Qué bien. Tu casa tiene mucha luz.
+#class-time|Nos vemos a las siete|A1|study|Confirmar la hora de una clase.|What time is the class?|Seven|Six~Eight
+Ana|What time is our English class?|¿A qué hora es nuestra clase de inglés?
+Nora|It's at seven in the evening.|Es a las siete de la noche.
+Ana|Is it on Tuesday?|¿Es el martes?
+Nora|No, it's on Monday.|No, es el lunes.
+Ana|OK. Are you free before class?|Listo. ¿Estás libre antes de clase?
+Nora|Yes, I am. We can practise at six.|Sí. Podemos practicar a las seis.
+Ana|Good idea. At the library?|Buena idea. ¿En la biblioteca?
+Nora|Yes. See you there.|Sí. Nos vemos allá.
+#tea-order|Un té, por favor|A1|cafe|Hacer un pedido sencillo.|What does the customer order?|Tea and a sandwich|Coffee and cake~Only water
+Barista|Good morning. What would you like?|Buenos días. ¿Qué te gustaría pedir?
+Leo|I'd like a tea and a sandwich, please.|Quisiera un té y un sándwich, por favor.
+Barista|Of course. With milk?|Claro. ¿Con leche?
+Leo|No, thank you. Just tea.|No, gracias. Solo té.
+Barista|Here you are. Anything else?|Aquí tienes. ¿Algo más?
+Leo|A glass of water, please.|Un vaso de agua, por favor.
+Barista|Certainly. That's six pounds.|Claro. Son seis libras.
+Leo|Thank you. Can I pay by card?|Gracias. ¿Puedo pagar con tarjeta?
+#blue-bag|El bolso azul|A1|shop|Preguntar por un producto y su precio.|Which bag does Lina want?|The blue bag|The red bag~The black bag
+Assistant|Hello. Can I help you?|Hola. ¿Te puedo ayudar?
+Lina|Yes. How much is this blue bag?|Sí. ¿Cuánto cuesta este bolso azul?
+Assistant|It's twenty pounds.|Cuesta veinte libras.
+Lina|Is it big enough for a notebook?|¿Es suficientemente grande para un cuaderno?
+Assistant|Yes. Look, there is a pocket inside.|Sí. Mira, tiene un bolsillo adentro.
+Lina|That's useful. Is the red bag smaller?|Eso sirve. ¿El bolso rojo es más pequeño?
+Assistant|Yes, it is.|Sí.
+Lina|I'll take the blue one, please.|Me llevo el azul, por favor.
+#library-way|Camino a la biblioteca|A1|transport|Pedir y seguir una indicación corta.|Where is the library?|Next to the park|Behind the station~Inside the cafe
+Leo|Excuse me. Where is the library?|Disculpa. ¿Dónde queda la biblioteca?
+Nora|It's next to the park.|Está al lado del parque.
+Leo|Is it near here?|¿Queda cerca de aquí?
+Nora|Yes. Go straight and turn left.|Sí. Sigue derecho y gira a la izquierda.
+Leo|Left at the cafe?|¿A la izquierda en el café?
+Nora|That's right. The library is on your right.|Así es. La biblioteca queda a tu derecha.
+Leo|Thank you for your help.|Gracias por tu ayuda.
+Nora|You're welcome.|Con gusto.
+#repeat-please|¿Puedes repetir?|A1|help|Pedir una repetición y comprobar una instrucción.|Which button should Ana press?|The green button|The red button~The blue button
+Teacher|Please press the green button.|Por favor, pulsa el botón verde.
+Ana|Sorry, I don't understand.|Perdón, no entiendo.
+Teacher|That's OK. Look at this button.|No pasa nada. Mira este botón.
+Ana|The green one?|¿El verde?
+Teacher|Yes. Press it once.|Sí. Púlsalo una vez.
+Ana|Like this?|¿Así?
+Teacher|Exactly. Now you can hear the message.|Exactamente. Ahora puedes escuchar el mensaje.
+Ana|Thank you. It's clear now.|Gracias. Ahora está claro.
+#picnic-invitation|Una invitación con plan B|A2|welcome|Aceptar una invitación y acordar una alternativa.|What is their plan if it rains?|Meet at the cafe|Cancel every plan~Go swimming
+Ana|Would you like to join our picnic on Sunday?|¿Te gustaría venir a nuestro picnic el domingo?
+Leo|I'd love to. What time are you meeting?|Me encantaría. ¿A qué hora se van a reunir?
+Ana|At eleven, near the park entrance.|A las once, cerca de la entrada del parque.
+Leo|Should I bring anything?|¿Debería llevar algo?
+Ana|Some fruit would be great.|Un poco de fruta estaría muy bien.
+Leo|What are we going to do if it rains?|¿Qué vamos a hacer si llueve?
+Ana|We can meet at the cafe across the street.|Podemos reunirnos en el café de enfrente.
+Leo|Perfect. I'll see you on Sunday.|Perfecto. Nos vemos el domingo.
+#weekend-plan|Preparar una salida|A2|transport|Coordinar transporte y hora de salida.|How are they going to travel?|By train|By bicycle~On foot
+Lina|I'm going to visit the lake on Saturday.|Voy a visitar el lago el sábado.
+Nora|That sounds nice. Are you going by car?|Suena bien. ¿Vas a ir en carro?
+Lina|No, I'm going to take the train.|No, voy a tomar el tren.
+Nora|Can I come with you?|¿Puedo acompañarte?
+Lina|Of course. The train leaves at nine.|Claro. El tren sale a las nueve.
+Nora|Let's meet at the station at half past eight.|Encontrémonos en la estación a las ocho y media.
+Lina|Good idea. We can buy our tickets there.|Buena idea. Podemos comprar los boletos allá.
+Nora|I'll bring some water for the trip.|Llevaré un poco de agua para el viaje.
+#weekend-story|Lo que pasó el sábado|A2|cafe|Contar una experiencia breve y hacer una pregunta.|Why did Leo go inside the cafe?|It started to rain|He lost his ticket~The park was closed
+Ana|How was your weekend?|¿Cómo estuvo tu fin de semana?
+Leo|It was good. I visited the old market.|Estuvo bien. Visité el mercado antiguo.
+Ana|Did you buy anything?|¿Compraste algo?
+Leo|Yes, I bought a small notebook. Then it started to rain.|Sí, compré un cuaderno pequeño. Luego empezó a llover.
+Ana|Oh no. What did you do?|Ay, no. ¿Qué hiciste?
+Leo|I went into a cafe and read for an hour.|Entré a un café y leí durante una hora.
+Ana|That sounds relaxing.|Eso suena relajante.
+Leo|It was. What about your Saturday?|Lo fue. ¿Y qué tal estuvo tu sábado?
+#meeting-change|Cambiar la hora|A2|work|Proponer y confirmar un cambio de horario.|When will they meet?|Thursday at four|Wednesday at three~Friday at five
+Nora|Can we change our meeting this week?|¿Podemos cambiar nuestra reunión de esta semana?
+Lina|Yes. Is Wednesday a problem?|Sí. ¿Tienes un problema el miércoles?
+Nora|I have a doctor's appointment at three.|Tengo una cita médica a las tres.
+Lina|How about Thursday at four?|¿Qué tal el jueves a las cuatro?
+Nora|That works for me. Are we meeting online?|Me sirve. ¿Nos reunimos en línea?
+Lina|Yes. I'll send you the link tomorrow.|Sí. Te enviaré el enlace mañana.
+Nora|Thanks. I'll write the new time down.|Gracias. Anotaré la nueva hora.
+Lina|Great. Thursday at four, then.|Perfecto. Entonces, el jueves a las cuatro.
+#borrow-charger|¿Me prestas el cargador?|A2|study|Pedir prestado algo y acordar su devolución.|When will Ana return the charger?|After class|Next month~On Sunday
+Ana|Could I borrow your charger for a moment?|¿Podría tomar prestado tu cargador un momento?
+Leo|Sure. Is your phone battery low?|Claro. ¿Tu teléfono tiene poca batería?
+Ana|Yes, and I need to check the class message.|Sí, y necesito revisar el mensaje de la clase.
+Leo|Here you are. You can plug it in over there.|Aquí tienes. Lo puedes conectar allá.
+Ana|Thank you. I'll give it back after class.|Gracias. Te lo devolveré después de clase.
+Leo|No problem. Please keep it away from the water.|No hay problema. Por favor, mantenlo lejos del agua.
+Ana|Of course. I'll put my bottle in my bag.|Claro. Guardaré mi botella en el bolso.
+Leo|Thanks. Let me know if it doesn't work.|Gracias. Avísame si no funciona.
+#house-rules|Unos días en casa|A2|home|Comprender una regla y algo que no es obligatorio.|What is optional?|Cooking dinner|Locking the door~Keeping music quiet at night
+Nora|Thanks for letting me stay this week.|Gracias por dejarme quedar esta semana.
+Lina|You're welcome. I just want to explain two things.|Con gusto. Solo quiero explicarte dos cosas.
+Nora|Sure. What should I know?|Claro. ¿Qué debería saber?
+Lina|You must lock the door when you leave.|Debes cerrar la puerta con llave cuando salgas.
+Nora|Of course. Should I cook dinner tomorrow?|Claro. ¿Debería preparar la cena mañana?
+Lina|You don't have to. I have already planned it.|No hace falta. Ya la tengo planeada.
+Nora|Great. And is music OK at night?|Perfecto. ¿Y se puede poner música de noche?
+Lina|Yes, but please keep it quiet after ten.|Sí, pero por favor, mantenla baja después de las diez.
+#exchange-shirt|Cambiar una camiseta|A2|shop|Explicar un problema con una compra.|What is wrong with the shirt?|It is too small|It is wet~It has no buttons
+Lina|Hello. I bought this shirt yesterday.|Hola. Compré esta camiseta ayer.
+Assistant|Hello. Is there a problem with it?|Hola. ¿Hay algún problema con ella?
+Lina|It's too small. Could I change it for a larger one?|Me queda pequeña. ¿Podría cambiarla por una más grande?
+Assistant|Certainly. Do you have the receipt?|Claro. ¿Tienes el recibo?
+Lina|Yes, here it is.|Sí, aquí está.
+Assistant|We have a larger one in green. Would you like to try it on?|Tenemos una más grande en verde. ¿Te gustaría probártela?
+Lina|Yes, please. Where are the changing rooms?|Sí, por favor. ¿Dónde están los probadores?
+Assistant|They're at the back, next to the mirror.|Están al fondo, junto al espejo.
+#radio-fix|El radio no suena|A2|help|Describir un fallo y seguir una secuencia de pasos.|What should Leo check first?|The cable|The weather~His notebook
+Leo|The radio isn't working. Can you help me?|El radio no funciona. ¿Me ayudas?
+Nora|Of course. First, check the cable.|Claro. Primero, revisa el cable.
+Leo|Oh, it isn't plugged in.|Ah, no está conectado.
+Nora|Plug it in and turn the radio on.|Conéctalo y enciende el radio.
+Leo|I can hear something, but it's very quiet.|Puedo oír algo, pero suena muy bajito.
+Nora|Turn the volume up a little.|Sube un poco el volumen.
+Leo|That's better. Now I can hear the whole message.|Así está mejor. Ahora puedo oír todo el mensaje.
+Nora|Great. Let's write down the important information.|Perfecto. Anotemos la información importante.
+#team-problem|Un plan que necesita ajustes|B1|work|Explicar un problema y acordar una solución cercana.|What do they decide to do?|Move the event indoors|Cancel all activities~Ignore the forecast
+Ana|I've checked the forecast, and it might rain during our event.|Revisé el pronóstico y puede que llueva durante nuestro evento.
+Leo|That's a problem because the equipment must stay dry.|Eso es un problema porque los equipos deben mantenerse secos.
+Ana|Could we move everything into the community room?|¿Podríamos pasar todo al salón comunitario?
+Leo|Possibly, although there isn't enough space for all the tables.|Puede ser, aunque no hay espacio suficiente para todas las mesas.
+Ana|We could use fewer tables and put the chairs along the wall.|Podríamos usar menos mesas y poner las sillas junto a la pared.
+Leo|That would work. We should tell everyone about the change.|Eso funcionaría. Deberíamos avisarles a todos del cambio.
+Ana|I'll send a clear message with the new entrance.|Enviaré un mensaje claro con la nueva entrada.
+Leo|Thanks. I'll check that the room is available.|Gracias. Voy a confirmar que el salón esté disponible.
+#learning-story|Lo que aprendí de un error|B1|study|Contar una experiencia y explicar qué cambió.|What helped Nora improve?|Asking for clarification|Pretending to understand~Avoiding all conversations
+Lina|You seem more confident in our group discussions now.|Ahora pareces tener más confianza en las conversaciones del grupo.
+Nora|I feel better, but last month I had a difficult moment.|Me siento mejor, pero el mes pasado pasé un momento difícil.
+Lina|What happened?|¿Qué pasó?
+Nora|I misunderstood the meeting time because I was afraid to ask again.|Entendí mal la hora de la reunión porque me daba miedo volver a preguntar.
+Lina|That sounds frustrating. What did you do afterwards?|Eso suena frustrante. ¿Qué hiciste después?
+Nora|I started repeating the important details to check them.|Empecé a repetir los detalles importantes para confirmarlos.
+Lina|So asking a question actually made the conversation easier.|Entonces, hacer una pregunta realmente facilitó la conversación.
+Nora|Exactly. Now I say, 'Let me check that I understood.'|Exactamente. Ahora digo: «Déjame confirmar si entendí».
+#quiet-cafe|Dos opiniones sobre un lugar|B1|cafe|Expresar una preferencia y reconocer otra perspectiva.|Why does Ana prefer the small cafe?|It is quieter|It has live music~It is open all night
+Leo|I think the new cafe would be a good place for our group.|Creo que el café nuevo sería un buen lugar para nuestro grupo.
+Ana|It looks nice, but I prefer the smaller one near the library.|Se ve bonito, pero prefiero el más pequeño cerca de la biblioteca.
+Leo|Why do you prefer it?|¿Por qué lo prefieres?
+Ana|It's quieter, so we can hear each other more easily.|Es más tranquilo, así que podemos escucharnos mejor.
+Leo|That's a fair point. The new place has music most evenings.|Es un buen punto. En el lugar nuevo ponen música casi todas las noches.
+Ana|We could try it on another day when we don't need to study.|Podríamos probarlo otro día, cuando no tengamos que estudiar.
+Leo|I agree. Let's use the quiet cafe for this meeting.|Estoy de acuerdo. Usemos el café tranquilo para esta reunión.
+Ana|Great. I'll ask whether we need to book a table.|Perfecto. Preguntaré si necesitamos reservar una mesa.
+#shared-home|Un acuerdo en casa|B1|home|Negociar una responsabilidad sin imponerla.|What will Leo do this week?|Clean the kitchen|Buy a new sofa~Paint every room
+Nora|Could we talk about the cleaning schedule?|¿Podríamos hablar del horario de limpieza?
+Leo|Of course. I know I forgot the kitchen yesterday.|Claro. Sé que ayer se me olvidó limpiar la cocina.
+Nora|I understand you were busy, but I need us to share the work.|Entiendo que estabas ocupado, pero necesito que repartamos el trabajo.
+Leo|You're right. I can take care of the kitchen this week.|Tienes razón. Puedo encargarme de la cocina esta semana.
+Nora|That would help. I'll do the living room and the bathroom.|Eso ayudaría. Yo haré la sala y el baño.
+Leo|Shall we write the plan somewhere we can both see it?|¿Anotamos el plan en un lugar donde los dos podamos verlo?
+Nora|Good idea. We can review it next Sunday.|Buena idea. Podemos revisarlo el próximo domingo.
+Leo|Agreed. Thanks for talking about it calmly.|De acuerdo. Gracias por hablarlo con calma.
+#missed-connection|Cambiar de ruta|B1|transport|Interpretar un imprevisto y comparar alternativas.|Why do they choose the bus?|It leaves sooner|It is completely free~The train is faster
+Ana|Our train has been cancelled. The next one leaves in two hours.|Cancelaron nuestro tren. El próximo sale en dos horas.
+Lina|Then we might miss the beginning of the workshop.|Entonces puede que nos perdamos el comienzo del taller.
+Ana|There's a bus in twenty minutes, but it takes a little longer.|Hay un bus en veinte minutos, pero el viaje tarda un poco más.
+Lina|Even so, we'd arrive earlier than if we waited for the train.|Aun así, llegaríamos antes que si esperáramos el tren.
+Ana|True. Shall we check whether our tickets can be changed?|Es cierto. ¿Revisamos si podemos cambiar nuestros boletos?
+Lina|Yes. I'll ask at the desk while you find the bus stop.|Sí. Preguntaré en la ventanilla mientras tú buscas la parada del bus.
+Ana|All right. Let's meet back here in five minutes.|Listo. Volvamos a encontrarnos aquí en cinco minutos.
+Lina|Good plan. I'll also let the organiser know we're on our way.|Buen plan. También le avisaré a la persona organizadora que vamos en camino.
+#repair-request|Explicar lo que necesitas|B1|help|Reformular un mensaje cuando no queda claro.|What does Lina need?|Help recording a message|A new phone~Someone to write her exam
+Lina|Could you help me with the audio for our project?|¿Podrías ayudarme con el audio de nuestro proyecto?
+Nora|Do you mean choosing music or fixing the microphone?|¿Te refieres a escoger música o a arreglar el micrófono?
+Lina|Neither, actually. I need to record a short spoken message.|Ninguna de las dos cosas, en realidad. Necesito grabar un mensaje hablado breve.
+Nora|I see. Would you like me to read it aloud?|Entiendo. ¿Quieres que lo lea en voz alta?
+Lina|Not exactly. I'd like to read it myself, but I need help with the settings.|No exactamente. Quiero leerlo yo, pero necesito ayuda con la configuración.
+Nora|Thanks for explaining. Let's test the volume before you start.|Gracias por aclararlo. Probemos el volumen antes de empezar.
+Lina|That's what I needed. We can listen to a short test first.|Eso era lo que necesitaba. Podemos escuchar primero una prueba corta.
+Nora|Exactly. Then you can decide whether anything needs changing.|Exactamente. Después puedes decidir si hay que cambiar algo.
+#purchase-decision|Elegir con un presupuesto|B1|shop|Comparar opciones y justificar una decisión.|Why do they choose the smaller speaker?|It meets their needs and costs less|It is the biggest~It has a brighter box
+Leo|The larger speaker looks impressive, but it costs twice as much.|El parlante grande se ve impresionante, pero cuesta el doble.
+Ana|Do we really need that much power for a small room?|¿Realmente necesitamos tanta potencia para un salón pequeño?
+Leo|Probably not. The smaller one should be loud enough.|Probablemente no. El pequeño debería tener suficiente volumen.
+Ana|Could we try it out before we decide?|¿Podríamos probarlo antes de decidir?
+Leo|The assistant said we could test both of them.|La persona de la tienda dijo que podíamos probar los dos.
+Ana|Great. If the smaller one sounds clear, we can save the rest of our budget.|Perfecto. Si el pequeño suena claro, podemos ahorrar el resto del presupuesto.
+Leo|I've heard it now, and I think it meets our needs.|Ya lo escuché y creo que cumple con lo que necesitamos.
+Ana|I agree. Let's choose it and keep the receipt.|Estoy de acuerdo. Elijámoslo y guardemos el recibo.
+#community-proposal|Una propuesta para el barrio|B1|welcome|Presentar una idea y acordar el siguiente paso.|What is the first step?|Ask neighbours about their interests|Buy expensive equipment~Book a large concert hall
+Nora|I'd like to suggest a small language exchange in our neighbourhood.|Quisiera proponer un intercambio de idiomas pequeño en nuestro barrio.
+Leo|That sounds useful. Who would it be for?|Suena útil. ¿Para quién sería?
+Nora|For adults who want to practise everyday conversations without feeling judged.|Para adultos que quieran practicar conversaciones cotidianas sin sentirse juzgados.
+Leo|We should find out what people are interested in before choosing the activities.|Deberíamos averiguar qué les interesa a las personas antes de escoger las actividades.
+Nora|I agree. We could ask a few neighbours this weekend.|Estoy de acuerdo. Podríamos preguntarles a algunos vecinos este fin de semana.
+Leo|And we don't have to organise a big event straight away.|Y no tenemos que organizar un evento grande de inmediato.
+Nora|Exactly. One table, a clear topic and a friendly welcome could be enough.|Exactamente. Una mesa, un tema claro y una bienvenida amable podrían ser suficientes.
+Leo|Let's start with the questions, then. I'll help you write them.|Entonces, empecemos por las preguntas. Te ayudaré a escribirlas.

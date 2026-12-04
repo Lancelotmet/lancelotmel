@@ -1,0 +1,19 @@
+{
+  "checks": [
+    "anonymous and uncredited account denied; student denied admin",
+    "active enrollment without credited evidence denied",
+    "credited evidence enables all 93 published resources",
+    "curricular material still denied without attendance",
+    "real server attempts, hints, retry, resume, completion guide-03",
+    "real server attempts, hints, retry, resume, completion conversation-meet-neighbours",
+    "real server attempts, hints, retry, resume, completion game-runner",
+    "favorites and preferences persist on server",
+    "real weekly API: three bookings, idempotent retry, duplicate rejection, under-24h change preserves reservations",
+    "authenticated private PDF, game sprite and scene bytes; anonymous denied",
+    "admin draft, review, publish, stable version and idempotent import",
+    "real cookie session, server page guard and responsive catalog",
+    "real admin editor validation"
+  ],
+  "base": "http://127.0.0.1:3019",
+  "scope": "Synthetic approved evidence. No provider transaction or email. Cleanup below."
+}

@@ -1,0 +1,17 @@
+{
+  "checks": [
+    "complete 6 rounds game-circuits",
+    "complete 6 rounds game-identities",
+    "mobile runner wrong answer and Space cannot bypass obstacle",
+    "complete 6 rounds game-runner",
+    "complete 6 rounds game-archive",
+    "complete 6 rounds game-doors",
+    "complete 6 rounds game-particles",
+    "complete 6 rounds game-inventory",
+    "complete 6 rounds game-radio"
+  ],
+  "errors": [],
+  "attempts": 49,
+  "completed": 8,
+  "scope": "Local browser fixtures; real DB and API tests are separate."
+}

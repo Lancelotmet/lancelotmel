@@ -1,0 +1,120 @@
+be|is|was/were|been|being|ser o estar, según el contexto|A1|introductions|I am ready for class.|Estoy listo para la clase.
+have|has|had|had|having|tener|A1|home|We have a small kitchen.|Tenemos una cocina pequeña.
+do|does|did|done|doing|hacer una tarea|A1|study|I do my homework after lunch.|Hago la tarea después de almorzar.
+go|goes|went|gone|going|ir|A1|transport|They go to school by bus.|Van al colegio en bus.
+come|comes|came|come|coming|venir|A1|introductions|Come to our table.|Ven a nuestra mesa.
+get|gets|got|got/gotten|getting|conseguir o recibir|A2|work|I get a message every morning.|Recibo un mensaje cada mañana.
+make|makes|made|made|making|hacer o preparar|A1|cafe|Leo makes tea for us.|Leo nos prepara té.
+take|takes|took|taken|taking|tomar o llevar|A1|transport|Take the bus near the park.|Toma el bus cerca del parque.
+give|gives|gave|given|giving|dar|A1|help|Please give me the blue pen.|Por favor, dame el bolígrafo azul.
+see|sees|saw|seen|seeing|ver|A1|home|I see two chairs by the window.|Veo dos sillas junto a la ventana.
+know|knows|knew|known|knowing|saber o conocer|A1|study|We know the answer.|Sabemos la respuesta.
+think|thinks|thought|thought|thinking|pensar|A2|work|I think this plan is useful.|Creo que este plan es útil.
+say|says|said|said|saying|decir algo|A1|help|Say your name slowly.|Di tu nombre despacio.
+tell|tells|told|told|telling|contar o decir a alguien|A2|conversation|Tell me about your trip.|Cuéntame sobre tu viaje.
+speak|speaks|spoke|spoken|speaking|hablar un idioma|A1|introductions|Sara speaks Spanish and English.|Sara habla español e inglés.
+read|reads|read|read|reading|leer|A1|study|Read the first message.|Lee el primer mensaje.
+write|writes|wrote|written|writing|escribir|A1|study|Write your phone number here.|Escribe aquí tu número de teléfono.
+eat|eats|ate|eaten|eating|comer|A1|cafe|We eat lunch at one.|Almorzamos a la una.
+drink|drinks|drank|drunk|drinking|beber|A1|cafe|I drink water with lunch.|Bebo agua con el almuerzo.
+buy|buys|bought|bought|buying|comprar|A1|shopping|Mara buys fruit on Saturdays.|Mara compra fruta los sábados.
+bring|brings|brought|brought|bringing|traer|A1|study|Bring your notebook tomorrow.|Trae tu cuaderno mañana.
+find|finds|found|found|finding|encontrar|A1|help|I cannot find my keys.|No encuentro mis llaves.
+leave|leaves|left|left|leaving|salir o dejar|A2|transport|Our train leaves at six.|Nuestro tren sale a las seis.
+feel|feels|felt|felt|feeling|sentirse|A1|introductions|I feel better today.|Hoy me siento mejor.
+keep|keeps|kept|kept|keeping|guardar o conservar|A2|shopping|Keep the receipt in your bag.|Guarda el recibo en tu bolso.
+meet|meets|met|met|meeting|conocer o encontrarse con alguien|A1|introductions|We meet at the library.|Nos encontramos en la biblioteca.
+pay|pays|paid|paid|paying|pagar|A1|shopping|Can I pay by card?|¿Puedo pagar con tarjeta?
+put|puts|put|put|putting|poner|A1|home|Put the cup on the table.|Pon la taza sobre la mesa.
+run|runs|ran|run|running|correr|A1|leisure|Nico runs in the park.|Nico corre en el parque.
+sit|sits|sat|sat|sitting|sentarse o estar sentado|A1|home|Please sit next to me.|Por favor, siéntate a mi lado.
+stand|stands|stood|stood|standing|estar de pie|A1|transport|We stand near the bus stop.|Estamos de pie cerca de la parada.
+sleep|sleeps|slept|slept|sleeping|dormir|A1|home|The baby sleeps in this room.|El bebé duerme en esta habitación.
+swim|swims|swam|swum|swimming|nadar|A1|leisure|I swim on Sundays.|Nado los domingos.
+drive|drives|drove|driven|driving|conducir|A2|transport|She drives to work.|Ella va al trabajo en carro.
+ride|rides|rode|ridden|riding|montar bicicleta o animal|A2|transport|I ride my bike to the shop.|Voy en bicicleta a la tienda.
+wear|wears|wore|worn|wearing|llevar puesto|A1|shopping|He wears a blue jacket.|Él lleva una chaqueta azul.
+choose|chooses|chose|chosen|choosing|elegir|A2|shopping|Choose a size before you pay.|Elige una talla antes de pagar.
+break|breaks|broke|broken|breaking|romper|A2|home|Be careful not to break the glass.|Ten cuidado de no romper el vaso.
+begin|begins|began|begun|beginning|comenzar|A2|study|The workshop begins at nine.|El taller comienza a las nueve.
+build|builds|built|built|building|construir|A2|work|They build small wooden tables.|Construyen mesas pequeñas de madera.
+catch|catches|caught|caught|catching|alcanzar un transporte|A2|transport|We need to catch the early train.|Tenemos que alcanzar el tren temprano.
+forget|forgets|forgot|forgotten|forgetting|olvidar|A2|study|Do not forget your password.|No olvides tu contraseña.
+hear|hears|heard|heard|hearing|oír|A1|help|I can hear you now.|Ahora sí te escucho.
+hold|holds|held|held|holding|sostener|A2|help|Hold this cable for a moment.|Sostén este cable un momento.
+lose|loses|lost|lost|losing|perder|A2|transport|I often lose my bus card.|Suelo perder la tarjeta del bus.
+send|sends|sent|sent|sending|enviar|A1|work|Send the address to Ana.|Envíale la dirección a Ana.
+spend|spends|spent|spent|spending|pasar tiempo o gastar dinero|A2|leisure|We spend an hour at the park.|Pasamos una hora en el parque.
+understand|understands|understood|understood|understanding|entender|A1|help|I understand the first part.|Entiendo la primera parte.
+win|wins|won|won|winning|ganar una competencia|A2|leisure|Our team wins the final game.|Nuestro equipo gana el último partido.
+teach|teaches|taught|taught|teaching|enseñar|A2|study|Vera teaches English online.|Vera enseña inglés en línea.
+learn|learns|learned/learnt|learned/learnt|learning|aprender|A1|study|We learn useful phrases together.|Aprendemos frases útiles juntos.
+sell|sells|sold|sold|selling|vender|A2|shopping|This shop sells notebooks.|Esta tienda vende cuadernos.
+grow|grows|grew|grown|growing|cultivar o crecer|A2|home|They grow tomatoes at home.|Cultivan tomates en casa.
+fall|falls|fell|fallen|falling|caer|A2|home|Leaves fall into the garden.|Las hojas caen al jardín.
+cut|cuts|cut|cut|cutting|cortar|A1|cafe|Cut the bread into small pieces.|Corta el pan en trozos pequeños.
+cost|costs|cost|cost|costing|costar|A1|shopping|The ticket costs ten pounds.|El boleto cuesta diez libras.
+draw|draws|drew|drawn|drawing|dibujar|A1|study|Draw a map of your room.|Dibuja un plano de tu habitación.
+sing|sings|sang|sung|singing|cantar|A1|leisure|We sing a song after class.|Cantamos una canción después de clase.
+show|shows|showed|shown|showing|mostrar|A1|help|Show me the correct button.|Muéstrame el botón correcto.
+become|becomes|became|become|becoming|convertirse en|B1|work|She wants to become a designer.|Ella quiere ser diseñadora.
+work|works|worked|worked|working|trabajar|A1|work|I work in a small studio.|Trabajo en un estudio pequeño.
+live|lives|lived|lived|living|vivir|A1|home|They live near the station.|Viven cerca de la estación.
+like|likes|liked|liked|liking|gustar|A1|leisure|I like quiet places.|Me gustan los lugares tranquilos.
+love|loves|loved|loved|loving|encantar o amar|A1|leisure|We love walking by the river.|Nos encanta caminar junto al río.
+want|wants|wanted|wanted|wanting|querer|A1|shopping|I want a smaller bag.|Quiero un bolso más pequeño.
+need|needs|needed|needed|needing|necesitar|A1|help|We need another chair.|Necesitamos otra silla.
+use|uses|used|used|using|usar|A1|study|Use a pencil for this task.|Usa un lápiz para esta tarea.
+open|opens|opened|opened|opening|abrir|A1|home|Open the window, please.|Abre la ventana, por favor.
+close|closes|closed|closed|closing|cerrar|A1|home|Close the door quietly.|Cierra la puerta sin hacer ruido.
+start|starts|started|started|starting|empezar|A1|study|Our class starts at seven.|Nuestra clase empieza a las siete.
+finish|finishes|finished|finished|finishing|terminar|A1|work|I finish work at five.|Termino de trabajar a las cinco.
+help|helps|helped|helped|helping|ayudar|A1|help|My friend helps me practise.|Mi amigo me ayuda a practicar.
+ask|asks|asked|asked|asking|preguntar o pedir|A1|help|Ask the teacher for an example.|Pídele un ejemplo a la profesora.
+answer|answers|answered|answered|answering|responder|A1|study|Answer the second question.|Responde la segunda pregunta.
+listen|listens|listened|listened|listening|escuchar con atención|A1|study|Listen to the short message.|Escucha el mensaje breve.
+look|looks|looked|looked|looking|mirar|A1|help|Look at the picture.|Mira la imagen.
+watch|watches|watched|watched|watching|ver con atención|A1|leisure|We watch a film on Fridays.|Vemos una película los viernes.
+walk|walks|walked|walked|walking|caminar|A1|transport|I walk to the cafe.|Camino hasta el café.
+talk|talks|talked|talked|talking|conversar|A1|introductions|We talk after the meeting.|Conversamos después de la reunión.
+call|calls|called|called|calling|llamar|A1|help|Call me when you arrive.|Llámame cuando llegues.
+play|plays|played|played|playing|jugar o tocar un instrumento|A1|leisure|My sister plays the guitar.|Mi hermana toca la guitarra.
+study|studies|studied|studied|studying|estudiar|A1|study|He studies English at night.|Él estudia inglés de noche.
+try|tries|tried|tried|trying|intentar|A1|study|Try the question again.|Intenta responder la pregunta otra vez.
+carry|carries|carried|carried|carrying|llevar cargando|A2|shopping|She carries the bags upstairs.|Ella sube las bolsas.
+wait|waits|waited|waited|waiting|esperar|A1|transport|Wait for me outside.|Espérame afuera.
+visit|visits|visited|visited|visiting|visitar|A1|leisure|We visit our cousins in July.|Visitamos a nuestros primos en julio.
+arrive|arrives|arrived|arrived|arriving|llegar|A1|transport|The bus arrives at eight.|El bus llega a las ocho.
+return|returns|returned|returned|returning|regresar o devolver|A2|shopping|Return the book on Monday.|Devuelve el libro el lunes.
+remember|remembers|remembered|remembered|remembering|recordar|A2|study|I remember your example.|Recuerdo tu ejemplo.
+explain|explains|explained|explained|explaining|explicar|A2|help|Please explain the last step.|Por favor, explica el último paso.
+describe|describes|described|described|describing|describir|A2|study|Describe the room in three sentences.|Describe la habitación en tres oraciones.
+decide|decides|decided|decided|deciding|decidir|A2|work|We decide together after lunch.|Decidimos juntos después de almorzar.
+plan|plans|planned|planned|planning|planear|A2|leisure|They plan a picnic for Sunday.|Planean un picnic para el domingo.
+hope|hopes|hoped|hoped|hoping|esperar con deseo|A2|leisure|I hope you enjoy the concert.|Espero que disfrutes el concierto.
+agree|agrees|agreed|agreed|agreeing|estar de acuerdo|B1|work|We agree on the new date.|Estamos de acuerdo con la nueva fecha.
+disagree|disagrees|disagreed|disagreed|disagreeing|no estar de acuerdo|B1|work|I disagree, but I understand your reason.|No estoy de acuerdo, pero entiendo tu razón.
+suggest|suggests|suggested|suggested|suggesting|sugerir|B1|work|I suggest meeting at the library.|Sugiero reunirnos en la biblioteca.
+offer|offers|offered|offered|offering|ofrecer|A2|help|She offers to help with the boxes.|Ella se ofrece a ayudar con las cajas.
+accept|accepts|accepted|accepted|accepting|aceptar|A2|work|We accept your invitation.|Aceptamos tu invitación.
+refuse|refuses|refused|refused|refusing|rechazar o negarse|B1|work|He refuses to share his password.|Él se niega a compartir su contraseña.
+check|checks|checked|checked|checking|revisar|A1|study|Check the time before you leave.|Revisa la hora antes de salir.
+change|changes|changed|changed|changing|cambiar|A1|work|Can we change the meeting time?|¿Podemos cambiar la hora de la reunión?
+move|moves|moved|moved|moving|mover o mudarse|A2|home|Move the chair closer to the desk.|Acerca la silla al escritorio.
+clean|cleans|cleaned|cleaned|cleaning|limpiar|A1|home|I clean the table after dinner.|Limpio la mesa después de cenar.
+cook|cooks|cooked|cooked|cooking|cocinar|A1|home|We cook rice and vegetables.|Cocinamos arroz con verduras.
+wash|washes|washed|washed|washing|lavar|A1|home|Wash your hands before lunch.|Lávate las manos antes de almorzar.
+repair|repairs|repaired|repaired|repairing|reparar|A2|help|He repairs old radios.|Él repara radios antiguos.
+turn|turns|turned|turned|turning|girar|A1|transport|Turn left after the bridge.|Gira a la izquierda después del puente.
+follow|follows|followed|followed|following|seguir|A2|help|Follow the instructions on the screen.|Sigue las instrucciones de la pantalla.
+share|shares|shared|shared|sharing|compartir|A1|study|We share a table at the library.|Compartimos una mesa en la biblioteca.
+join|joins|joined|joined|joining|unirse a|A2|leisure|Join our walking group.|Únete a nuestro grupo de caminatas.
+invite|invites|invited|invited|inviting|invitar|A2|leisure|I invite my neighbours to dinner.|Invito a mis vecinos a cenar.
+enjoy|enjoys|enjoyed|enjoyed|enjoying|disfrutar|A1|leisure|They enjoy learning together.|Disfrutan aprender juntos.
+prefer|prefers|preferred|preferred|preferring|preferir|A2|cafe|I prefer tea without sugar.|Prefiero el té sin azúcar.
+order|orders|ordered|ordered|ordering|pedir comida o productos|A1|cafe|We order two sandwiches.|Pedimos dos sándwiches.
+book|books|booked|booked|booking|reservar|A2|transport|Book your seat before Friday.|Reserva tu asiento antes del viernes.
+prepare|prepares|prepared|prepared|preparing|preparar|A2|study|I prepare a short presentation.|Preparo una presentación breve.
+compare|compares|compared|compared|comparing|comparar|B1|shopping|Compare the prices before you choose.|Compara los precios antes de elegir.
+solve|solves|solved|solved|solving|resolver|B1|work|We solve the problem as a team.|Resolvemos el problema en equipo.
+improve|improves|improved|improved|improving|mejorar|B1|study|Small changes improve my pronunciation.|Los cambios pequeños mejoran mi pronunciación.

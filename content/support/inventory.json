@@ -1,0 +1,29 @@
+{
+  "resources": 93,
+  "guides": 24,
+  "verbs": 120,
+  "irregularVerbs": 59,
+  "phrasalSenses": 60,
+  "principalModals": 9,
+  "relatedConstructions": 5,
+  "conversations": 24,
+  "practiceSeries": 24,
+  "uniqueQuestions": 240,
+  "games": 8,
+  "pdfs": 8,
+  "scenes": 8,
+  "questionTopics": {
+    "be": 56,
+    "pronouns": 24,
+    "modals": 48,
+    "phrasal": 40,
+    "verbs": 24,
+    "routines": 5,
+    "vocabulary": 13,
+    "questions": 12,
+    "reading": 8,
+    "strategies": 6,
+    "conversation": 4,
+    "first-steps": 0
+  }
+}

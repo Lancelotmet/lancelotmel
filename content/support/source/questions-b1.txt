@@ -1,0 +1,80 @@
+modals|It ___ rain later; the forecast is uncertain.|might;may;could|must~mustn't|Puede que llueva más tarde; el pronóstico es incierto.|Might, may y could expresan posibilidad sin asignar un porcentaje.
+modals|You ___ share customer details. Our privacy rules forbid it.|mustn't|don't have to~might|No debes compartir datos de clientes. Las reglas de privacidad lo prohíben.|Mustn't expresa una prohibición, no ausencia de obligación.
+modals|___ we ask the neighbours before choosing a date?|Shall|Mustn't~Wouldn't|¿Les preguntamos a los vecinos antes de escoger una fecha?|Shall we propone una acción conjunta.
+phrasal|We have run out ___ paper, so we cannot print the plan.|of|on~up|Nos quedamos sin papel, así que no podemos imprimir el plan.|Run out of conserva juntas sus partículas antes del objeto.
+phrasal|The team came ___ with a practical solution.|up|off~down|Al equipo se le ocurrió una solución práctica.|Come up with significa idear en este contexto.
+phrasal|The outdoor concert was called ___ because of the storm.|off|on~up|El concierto al aire libre fue cancelado por la tormenta.|Call off indica cancelar un evento.
+verbs|I have ___ this problem before.|seen|saw~see|Ya he visto este problema antes.|Después de have en presente perfecto usa el participio seen.
+questions|Could you explain ___ the room is closed?|why|who~how many|¿Podrías explicar por qué está cerrado el salón?|Why solicita una razón.
+reading|The train was cancelled, ___ we took a bus.|so|because~although|Cancelaron el tren, así que tomamos un bus.|So introduce la consecuencia de la cancelación.
+strategies|By 'review', do you ___ checking the whole document?|mean|means~meaning|Cuando dices «revisar», ¿te refieres a comprobar todo el documento?|Después de do you usa la forma base mean para aclarar el sentido.
+modals|We ___ finish today; the deadline is tomorrow morning.|must|mustn't~don't have to|Debemos terminar hoy; el plazo vence mañana por la mañana.|El contexto expresa necesidad de terminar, no prohibición ni opción.
+modals|You ___ attend the optional tour if you prefer to rest.|don't have to|mustn't~must|No tienes que ir al recorrido opcional si prefieres descansar.|Don't have to mantiene la libertad de elegir.
+modals|___ you mind closing the window?|Would|Can~Must|¿Te importaría cerrar la ventana?|La construcción cortés es Would you mind más -ing.
+phrasal|We need to sort ___ the booking issue before Friday.|out|on~away|Necesitamos resolver el problema de la reserva antes del viernes.|Sort out expresa solucionar una dificultad práctica.
+phrasal|Please point ___ any unclear instructions.|out|off~away|Por favor, señala las instrucciones que no estén claras.|Point out llama la atención sobre un detalle.
+phrasal|I look forward ___ meeting the new group.|to|for~at|Me hace ilusión conocer al grupo nuevo.|To aquí es preposición; le sigue meeting, no meet.
+verbs|She has ___ a short report about the visit.|written|wrote~write|Ella ha escrito un informe breve de la visita.|Written es el participio de write.
+reading|___ the room was small, everyone found a seat.|Although|Because~So|Aunque el salón era pequeño, todos encontraron asiento.|Although introduce el contraste entre el tamaño y el resultado.
+vocabulary|There is not ___ time to compare every option.|enough|too~many|No hay suficiente tiempo para comparar todas las opciones.|Enough precede al sustantivo no contable time.
+conversation|I understand your point, ___ I prefer a quieter place.|but|so~because|Entiendo tu punto, pero prefiero un lugar más tranquilo.|But conecta la comprensión de una opinión con una preferencia distinta.
+modals|The key ___ be in my other bag; I haven't checked it yet.|might;may;could|must~mustn't|La llave podría estar en mi otro bolso; todavía no lo he revisado.|Se expresa una posibilidad pendiente de comprobar.
+modals|You ___ keep the equipment dry. Water can damage it.|must|mustn't~don't have to|Debes mantener secos los equipos. El agua puede dañarlos.|Must presenta una obligación preventiva.
+modals|We ___ ask for feedback; it would help us improve.|should|mustn't~can't|Deberíamos pedir comentarios; nos ayudaría a mejorar.|Should ofrece un consejo basado en un beneficio.
+phrasal|The meeting was put ___ until next week.|off|on~away|La reunión se pospuso hasta la próxima semana.|Put off indica aplazar, no cancelar definitivamente.
+phrasal|They turned ___ the offer because it did not meet their needs.|down|up~on|Rechazaron la oferta porque no respondía a sus necesidades.|Turn down aquí significa rechazar una oferta, no bajar volumen.
+phrasal|Can you work the total ___ without a calculator?|out|off~away|¿Puedes calcular el total sin calculadora?|Work out expresa resolver o calcular.
+verbs|We have ___ the best time for the event.|chosen|chose~choose|Hemos elegido el mejor horario para el evento.|Chosen es el participio requerido después de have.
+reading|I stayed at home ___ I wasn't feeling well.|because|although~but|Me quedé en casa porque no me sentía bien.|Because introduce el motivo de quedarse.
+questions|Do you know what time the workshop ___?|starts|does start~start|¿Sabes a qué hora empieza el taller?|Una pregunta indirecta conserva orden afirmativo: the workshop starts.
+strategies|Let me put it ___ way: we need more time.|another|other~others|Déjame decirlo de otra manera: necesitamos más tiempo.|Another acompaña al sustantivo singular way.
+modals|When she was a child, Nora ___ read without glasses.|could|must~will|Cuando era niña, Nora podía leer sin gafas.|Could indica una capacidad general pasada.
+modals|___ I make a suggestion before we decide?|May|Mustn't~Wouldn't|¿Puedo hacer una sugerencia antes de que decidamos?|May I pide permiso para intervenir.
+modals|I ___ help you tomorrow. I promise.|will|might~mustn't|Te ayudaré mañana. Lo prometo.|Will expresa el compromiso explícito de ayudar.
+phrasal|Please set ___ the projector before the guests arrive.|up|off~away|Por favor, instala el proyector antes de que lleguen los invitados.|Set up indica preparar o instalar equipo.
+phrasal|I get along ___ my new colleagues.|with|to~at|Me llevo bien con mis compañeros nuevos.|Get along with incluye with antes de la persona.
+phrasal|Do not give ___ learning because of one difficult day.|up|off~out of|No abandones el aprendizaje por un día difícil.|Give up learning expresa dejar esa actividad.
+verbs|They have ___ the classroom into a small studio.|turned|turn~turning|Han convertido el aula en un pequeño estudio.|Después de have se usa el participio turned.
+reading|The cafe was noisy, ___ we could still understand each other.|but|because~so|El café era ruidoso, pero todavía podíamos entendernos.|But expresa un resultado contrario a lo esperado por el ruido.
+questions|Could you tell me where the entrance ___?|is|does~are|¿Podrías decirme dónde está la entrada?|La pregunta indirecta usa sujeto antes de is.
+vocabulary|The explanation was clear ___ for everyone to follow.|enough|too~many|La explicación fue suficientemente clara para que todos la siguieran.|Enough se coloca después del adjetivo clear.
+modals|The room ___ be free at six; we need to check the schedule.|might;may;could|must~mustn't|Puede que el salón esté libre a las seis; debemos revisar el horario.|La necesidad de comprobar muestra posibilidad, no certeza.
+modals|You ___ record the session without permission. It is prohibited.|mustn't|don't have to~may|No debes grabar la sesión sin permiso. Está prohibido.|Mustn't expresa la prohibición explícita.
+modals|___ you like to join the discussion?|Would|Must~Shouldn't|¿Te gustaría participar en la conversación?|Would you like ofrece una invitación.
+phrasal|We should try the microphone ___ before the presentation.|out|away~off|Deberíamos probar el micrófono antes de la presentación.|Try out evalúa el funcionamiento de algo.
+phrasal|Please carry ___ with your explanation.|on|off~away|Por favor, continúa con tu explicación.|Carry on with expresa continuar una actividad.
+phrasal|Let us find ___ whether the library is open.|out|on~away|Averigüemos si la biblioteca está abierta.|Find out introduce una información por descubrir.
+verbs|She has ___ the same mistake only once.|made|make~making|Ella ha cometido el mismo error solo una vez.|La combinación es make a mistake y el participio es made.
+reading|We asked for help, ___ the problem became easier to solve.|so|although~because|Pedimos ayuda, así que el problema fue más fácil de resolver.|So enlaza la acción con su consecuencia.
+questions|What would you do ___ the train were cancelled?|if|so~because|¿Qué harías si cancelaran el tren?|If introduce la situación hipotética.
+conversation|I agree ___ the main idea, but not every detail.|with|to~at|Estoy de acuerdo con la idea principal, pero no con todos los detalles.|Agree with se usa para coincidir con una idea u opinión.
+modals|You ___ take a taxi; I can give you a lift.|don't have to|mustn't~must|No tienes que tomar un taxi; puedo llevarte.|La oferta elimina la necesidad, sin prohibir el taxi.
+modals|I think we ___ compare the prices before buying anything.|should|mustn't~can't|Creo que deberíamos comparar precios antes de comprar algo.|Should expresa una recomendación prudente.
+modals|___ we start with the easiest task?|Shall|Mustn't~Wouldn't|¿Empezamos por la tarea más sencilla?|Shall we propone un paso que harán juntos.
+phrasal|Could you look this expression ___ in a dictionary?|up|after~for|¿Podrías consultar esta expresión en un diccionario?|Look up admite separar el objeto expression en este sentido.
+phrasal|I need to take the damaged charger ___ to the shop.|back|up~off|Necesito devolver el cargador dañado a la tienda.|Take back devuelve algo al lugar del que vino.
+phrasal|They came ___ with a new title for the project.|up|down~off|Se les ocurrió un título nuevo para el proyecto.|Come up with presenta una idea que se crea.
+verbs|We have ___ the plan to all the volunteers.|sent|send~sending|Hemos enviado el plan a todos los voluntarios.|Sent es pasado y participio de send.
+reading|___ it was raining, the indoor activities continued.|Although|So~Because|Aunque llovía, las actividades bajo techo continuaron.|Although marca que la lluvia no impidió continuar.
+vocabulary|The instructions are ___ complicated for a first attempt.|too|enough~many|Las instrucciones son demasiado complicadas para un primer intento.|Too indica exceso respecto a las necesidades del principiante.
+strategies|Could you give me an ___ of what you mean?|example|answering~explain|¿Podrías darme un ejemplo de lo que quieres decir?|An example es un sustantivo que concreta el mensaje.
+modals|The message ___ be from Ana, but the number is unfamiliar.|might;may;could|must~mustn't|El mensaje podría ser de Ana, pero no reconozco el número.|La duda permite might, may o could.
+modals|Visitors ___ sign in before entering the studio; it is required.|must|might~don't have to|Los visitantes deben registrarse antes de entrar al estudio; es obligatorio.|Must corresponde a una norma de ingreso obligatoria.
+modals|___ you pass me the schedule, please?|Could;Can;Would|Mustn't~Shouldn't|¿Podrías pasarme el horario, por favor?|Could, can y would permiten peticiones; se aceptan aquí las tres.
+phrasal|We need to clean the room ___ after the workshop.|up|off~in|Necesitamos limpiar y ordenar el salón después del taller.|Clean up indica dejar limpio y ordenado el espacio.
+phrasal|The presenter pointed ___ a useful difference between the examples.|out|off~away|La presentadora señaló una diferencia útil entre los ejemplos.|Point out destaca información para que otros la noten.
+phrasal|The plane will take ___ at noon if the weather improves.|off|down~away|El avión despegará al mediodía si mejora el tiempo.|Take off es intransitivo cuando significa despegar.
+verbs|I have ___ more confident since joining the group.|become|became~becoming|He ganado confianza desde que entré al grupo.|Become es el participio en have become.
+questions|Do you know ___ the organiser has replied?|whether|which~whose|¿Sabes si la persona organizadora ha respondido?|Whether introduce una duda con respuesta sí o no.
+reading|We chose the smaller room ___ it was quieter.|because|although~but|Elegimos el salón pequeño porque era más tranquilo.|Because introduce la razón de esa elección.
+conversation|That is a fair ___, although I see it differently.|point|pointing~pointed|Es un buen punto, aunque lo veo de otra manera.|A fair point reconoce que la observación de otra persona es razonable.
+modals|Ana: Is rain certain? Leo: No. It ___ rain, but we don't know.|might;may;could|must~mustn't|Ana: ¿Es seguro que lloverá? Leo: No. Puede que llueva, pero no sabemos.|La incertidumbre admite might, may o could.
+modals|Nora: Must I print it? Lina: No, you ___. The email is enough.|don't have to|mustn't~must|Nora: ¿Debo imprimirlo? Lina: No hace falta. El correo basta.|Don't have to responde que no es necesario.
+modals|Leo: Shall we ask for help? Ana: Yes, we ___.|should|mustn't~can't|Leo: ¿Pedimos ayuda? Ana: Sí, deberíamos.|Should respalda la propuesta como una buena decisión.
+phrasal|Ana: There is no paper left. Leo: So we've run out ___ it.|of|with~on|Ana: Ya no queda papel. Leo: Entonces nos hemos quedado sin él.|Run out of conserva of antes de it.
+phrasal|Nora: Is the event cancelled? Lina: Yes, they called it ___.|off|up~on|Nora: ¿Cancelaron el evento? Lina: Sí, lo cancelaron.|Call it off coloca el pronombre entre verbo y partícula.
+phrasal|Leo: Should I keep the old notes? Ana: Yes. Don't throw them ___.|away|up~on|Leo: ¿Guardo los apuntes viejos? Ana: Sí. No los tires.|Throw them away coloca them antes de away.
+verbs|Ana: Have you written to the team? Leo: Yes, I've ___ the message.|sent|send~sending|Ana: ¿Le has escrito al equipo? Leo: Sí, he enviado el mensaje.|I've equivale a I have y requiere sent.
+reading|Lina: Why did you walk? Nora: ___ the buses were delayed.|Because|Although~But|Lina: ¿Por qué caminaste? Nora: Porque los buses estaban retrasados.|Because responde directamente a la causa solicitada por why.
+strategies|Leo: I don't follow. Ana: Let me ___ that more simply.|explain|explains~explaining|Leo: No entiendo. Ana: Déjame explicarlo de forma más sencilla.|Después de let me utiliza el verbo base explain.
+conversation|Nora: Can we review the plan together? Lina: That ___ like a good idea.|sounds|sound~sounding|Nora: ¿Podemos revisar juntas el plan? Lina: Suena como una buena idea.|That es singular y en presente simple lleva sounds.

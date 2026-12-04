@@ -1,0 +1,16 @@
+{
+  "checkedAt": "2026-12-04T12:52:37.793Z",
+  "scope": "Local UI with synthetic HTTP fixtures; SQL tested separately",
+  "checks": [
+    "360px: complete week, keyboard selection, one request, confirmed reservations",
+    "360px: stale capacity failure preserves original plan and refreshes seats",
+    "360px: 24-hour restriction at origin and destination",
+    "768px: complete week, keyboard selection, one request, confirmed reservations",
+    "768px: stale capacity failure preserves original plan and refreshes seats",
+    "768px: 24-hour restriction at origin and destination",
+    "1440px: complete week, keyboard selection, one request, confirmed reservations",
+    "1440px: stale capacity failure preserves original plan and refreshes seats",
+    "1440px: 24-hour restriction at origin and destination"
+  ],
+  "errors": []
+}

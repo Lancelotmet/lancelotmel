@@ -1,0 +1,80 @@
+be|Yesterday I ___ at the market.|was|were~are|Ayer estuve en el mercado.|I usa was para un estado o lugar en pasado.
+be|We ___ watching a film when you called.|were|was~is|Estábamos viendo una película cuando llamaste.|We necesita were en esta acción pasada en desarrollo.
+be|The children ___ going to visit the museum.|are|is~am|Los niños van a visitar el museo.|Children es plural y el plan se construye con are going to.
+modals|You ___ wear a helmet. It is required by the cycling club.|must|might~don't have to|Debes usar casco. El club de ciclismo lo exige.|La regla expresa obligación: must.
+modals|You ___ print the ticket. The digital version is accepted.|don't have to|mustn't~must|No tienes que imprimir el boleto. Se acepta la versión digital.|No hace falta imprimir; no se trata de una prohibición.
+modals|___ you help me carry this box, please?|Could|Must~Shouldn't|¿Podrías ayudarme a cargar esta caja, por favor?|Could you introduce una petición cortés.
+phrasal|Please turn ___ the light; the room is dark.|on|off~away|Por favor, enciende la luz; el cuarto está oscuro.|Turn on significa encender un aparato o una luz.
+phrasal|I cannot find my keys. I am looking ___ them.|for|after~up|No encuentro mis llaves. Las estoy buscando.|Look for expresa buscar; el objeto va después de for.
+verbs|We ___ a new cafe last Saturday.|found|find~finding|Encontramos un café nuevo el sábado pasado.|Last Saturday señala pasado: find cambia a found.
+routines|She usually ___ the train to work.|takes|take~taking|Ella suele tomar el tren para ir al trabajo.|Una rutina con she requiere takes.
+be|The meeting ___ cancelled yesterday.|was|were~are|La reunión fue cancelada ayer.|Meeting es singular y yesterday sitúa el hecho en pasado.
+be|You ___ very quiet during yesterday's class.|were|was~is|Estuviste muy callado durante la clase de ayer.|You lleva were en pasado, incluso para una sola persona.
+be|I ___ going to study after lunch.|am|are~is|Voy a estudiar después de almorzar.|I necesita am en la estructura going to.
+modals|You ___ share this password. It is private.|mustn't|don't have to~may|No debes compartir esta contraseña. Es privada.|Una prohibición se expresa con mustn't.
+modals|Your bag looks heavy. I ___ carry it for you.|can|mustn't~shouldn't|Tu bolso parece pesado. Puedo llevártelo.|Can ofrece una ayuda que la persona puede realizar.
+modals|You look tired. You ___ take a short break.|should|mustn't~couldn't|Pareces cansado. Deberías tomar un descanso breve.|Should presenta un consejo, no una prohibición.
+phrasal|Please write the new address ___.|down|off~out of|Por favor, anota la nueva dirección.|Write down significa anotar para recordar.
+phrasal|This jacket looks nice. Can I try it ___?|on|up~away|Esta chaqueta se ve bonita. ¿Me la puedo probar?|Try on se usa para probarse ropa; it va en medio.
+verbs|Leo ___ his notebook on the bus yesterday.|left|leave~leaving|Leo dejó su cuaderno en el bus ayer.|Leave cambia a left en pasado.
+vocabulary|The room is big ___ for our small group.|enough|too~very|La habitación es suficientemente grande para nuestro grupo pequeño.|Enough va después del adjetivo big.
+be|My parents ___ born in different towns.|were|was~is|Mis padres nacieron en pueblos diferentes.|La expresión were born concuerda con el plural parents.
+be|The cafe ___ busy when we arrived.|was|were~are|El café estaba lleno cuando llegamos.|Un lugar singular en pasado lleva was.
+be|___ you going to bring your camera?|Are|Is~Am|¿Vas a traer tu cámara?|Para preguntar invierte are y you.
+modals|At eight years old, I ___ swim across the small pool.|could|must~will|A los ocho años podía cruzar la piscina pequeña nadando.|Could expresa una capacidad general en el pasado.
+modals|Visitors ___ leave bags at reception. This is the museum rule.|must|might~don't have to|Los visitantes deben dejar los bolsos en recepción. Es la regla del museo.|La instrucción obligatoria requiere must.
+modals|The meal is optional. You ___ stay for dinner.|don't have to|mustn't~must|La comida es opcional. No tienes que quedarte a cenar.|Don't have to expresa ausencia de obligación.
+phrasal|The music is too loud. Turn it ___.|down|up~in|La música está demasiado alta. Bájale el volumen.|Turn down reduce el volumen.
+phrasal|We need to get ___ the bus at Central Station.|off|up~away|Tenemos que bajarnos del bus en la estación Central.|Get off indica bajar de un bus o tren.
+verbs|I ___ a useful message from the teacher this morning.|received|receive~receiving|Recibí un mensaje útil de la profesora esta mañana.|Se cuenta una recepción terminada: received.
+questions|___ did you go after the class? To the library.|Where|Who~How many|¿Adónde fuiste después de la clase? A la biblioteca.|La respuesta da un destino; pregunta con where.
+be|The lights ___ off when I entered.|were|was~is|Las luces estaban apagadas cuando entré.|Lights es plural y la situación es pasada: were.
+be|She ___ not at the meeting last night.|was|were~are|Ella no estuvo en la reunión anoche.|La negación pasada con she es was not.
+be|We ___ preparing a short presentation now.|are|is~am|Estamos preparando una presentación breve ahora.|We are más -ing describe una acción actual.
+modals|___ I borrow this chair for a moment?|May|Mustn't~Shouldn't|¿Puedo tomar prestada esta silla un momento?|May I es una forma de pedir permiso.
+modals|You ___ check the map before you leave; it would help.|should|mustn't~cannot|Deberías revisar el mapa antes de salir; te ayudaría.|La recomendación se expresa con should.
+modals|I ___ open the jar. The lid is too tight.|can't|must~will|No puedo abrir el frasco. La tapa está demasiado apretada.|Can't expresa falta de capacidad en esa situación.
+phrasal|Pick the books ___ from the floor.|up|off~in|Recoge los libros del suelo.|Pick up es levantar o recoger un objeto.
+phrasal|Give my pen ___ when you finish.|back|off~up|Devuélveme el bolígrafo cuando termines.|Give back indica devolución.
+verbs|She ___ a beautiful picture of the lake.|drew|draw~drawn|Ella dibujó una imagen hermosa del lago.|Drew es el pasado simple; drawn es el participio.
+vocabulary|There isn't ___ milk for three cups.|enough|too~many|No hay suficiente leche para tres tazas.|Enough precede al sustantivo milk.
+be|The buses ___ late yesterday because of the rain.|were|was~is|Los buses llegaron tarde ayer por la lluvia.|Buses es plural y yesterday indica pasado.
+be|My phone ___ charging on the desk now.|is|are~am|Mi teléfono se está cargando sobre el escritorio ahora.|El teléfono singular requiere is antes de charging.
+be|___ there a bank near your old house?|Was|Were~Are|¿Había un banco cerca de tu antigua casa?|A bank es singular; la pregunta pasada usa Was there.
+modals|We ___ leave now. The last bus departs in five minutes.|must|might~mustn't|Debemos salir ahora. El último bus parte en cinco minutos.|La urgencia expresa necesidad: must.
+modals|You ___ take your own lunch; food is provided.|don't have to|mustn't~must|No tienes que llevar almuerzo; se proporciona comida.|Algo proporcionado hace que llevarlo no sea necesario.
+modals|___ you repeat the final instruction, please?|Could|Must~Will not|¿Podrías repetir la última instrucción, por favor?|Could you suaviza una petición.
+phrasal|Put your coat ___; it is cold outside.|on|off~down|Ponte el abrigo; hace frío afuera.|Put on indica ponerse una prenda.
+phrasal|Please fill ___ this form with your contact details.|in|away~off|Por favor, completa este formulario con tus datos de contacto.|Fill in significa completar un formulario.
+verbs|They ___ home early after the concert.|went|go~gone|Regresaron temprano a casa después del concierto.|Went es el pasado simple de go.
+questions|How ___ people came to the workshop?|many|much~long|¿Cuántas personas vinieron al taller?|People es plural contable: how many.
+be|I ___ surprised by the friendly welcome yesterday.|was|were~are|Ayer me sorprendió la bienvenida amable.|I usa was para un estado pasado.
+be|The windows ___ open when we left.|were|was~is|Las ventanas estaban abiertas cuando salimos.|Windows es plural: were.
+be|Leo and Ana ___ going to cook tonight.|are|is~am|Leo y Ana van a cocinar esta noche.|Dos personas forman un sujeto plural: are going to.
+modals|You ___ eat in this laboratory. Food is forbidden.|mustn't|don't have to~should|No debes comer en este laboratorio. La comida está prohibida.|Mustn't expresa la prohibición explícita.
+modals|She ___ play the piano now; she has practised for years.|can|mustn't~can't|Ahora sabe tocar piano; ha practicado durante años.|Can expresa la capacidad que adquirió.
+modals|Your shoes are wet. You ___ change them before walking home.|should|mustn't~couldn't|Tus zapatos están mojados. Deberías cambiártelos antes de caminar a casa.|Should introduce el consejo útil.
+phrasal|The meeting is over. Switch the projector ___.|off|on~up|Terminó la reunión. Apaga el proyector.|Switch off indica apagar un aparato.
+phrasal|I look ___ my neighbour's cat when she travels.|after|for~up|Cuido al gato de mi vecina cuando ella viaja.|Look after significa cuidar en este sentido.
+verbs|We ___ our tickets online last night.|bought|buy~buying|Compramos los boletos en línea anoche.|Bought es el pasado de buy.
+vocabulary|This coffee is ___ hot to drink now.|too|enough~many|Este café está demasiado caliente para beberlo ahora.|Too expresa exceso para poder realizar la acción.
+be|The museum ___ closed when they arrived.|was|were~am|El museo estaba cerrado cuando llegaron.|Museum es singular y el momento es pasado.
+be|You ___ speaking too quickly a moment ago.|were|was~is|Hace un momento estabas hablando demasiado rápido.|You usa were antes de speaking en pasado continuo.
+be|There ___ two new messages on my phone.|are|is~am|Hay dos mensajes nuevos en mi teléfono.|Two new messages requiere there are.
+modals|We ___ use the room until six; the owner gave us permission.|can|mustn't~can't|Podemos usar el salón hasta las seis; la persona dueña dio permiso.|Can expresa el permiso concedido.
+modals|You ___ buy a notebook today. You can use mine.|don't have to|mustn't~must|No tienes que comprar un cuaderno hoy. Puedes usar el mío.|Se elimina una necesidad, sin prohibir la compra.
+modals|When he was younger, Leo ___ run ten kilometres.|could|must~shall|Cuando era más joven, Leo podía correr diez kilómetros.|Could describe una capacidad habitual pasada.
+phrasal|Please slow ___ so I can write the address.|down|up~off|Por favor, ve más despacio para que pueda anotar la dirección.|Slow down pide reducir la velocidad.
+phrasal|Do not throw the box ___. We can reuse it.|away|on~in|No tires la caja. Podemos reutilizarla.|Throw away significa desechar.
+verbs|She ___ the instructions twice before starting.|read|reads~reading|Ella leyó las instrucciones dos veces antes de empezar.|Read también se escribe read en pasado, pero suena /red/.
+strategies|Let me ___: the meeting is at four, right?|check|lose~forget|Déjame confirmar: la reunión es a las cuatro, ¿cierto?|Let me check introduce una comprobación del mensaje.
+be|Ana: Were you at the park? Leo: Yes, I ___.|was|were~am|Ana: ¿Estuviste en el parque? Leo: Sí.|La respuesta breve en pasado con I usa was.
+be|Nora: Are they arriving now? Lina: Yes, they ___.|are|is~am|Nora: ¿Están llegando ahora? Lina: Sí.|La respuesta retoma they are sin repetir arriving.
+be|Leo: Was the trip long? Ana: No, it ___ long.|wasn't|weren't~isn't|Leo: ¿El viaje fue largo? Ana: No, no fue largo.|It requiere wasn't en pasado.
+modals|Ana: This is confidential. Leo: I understand. I ___ share it.|mustn't|don't have to~may|Ana: Esto es confidencial. Leo: Entiendo. No debo compartirlo.|La confidencialidad impone una prohibición.
+modals|Leo: Do I need a printed copy? Ana: No, you ___.|don't have to|mustn't~must|Leo: ¿Necesito una copia impresa? Ana: No hace falta.|La respuesta elimina la necesidad, no prohíbe imprimir.
+modals|Nora: I feel tired. Lina: You ___ rest for a while.|should|mustn't~cannot|Nora: Me siento cansada. Lina: Deberías descansar un rato.|Se ofrece un consejo mediante should.
+phrasal|Leo: Where is the address? Ana: I wrote it ___.|down|off~away|Leo: ¿Dónde está la dirección? Ana: La anoté.|Write it down coloca el pronombre antes de la partícula.
+phrasal|Lina: The radio is quiet. Nora: Turn it ___.|up|off~away|Lina: El radio está bajo. Nora: Súbele el volumen.|En este contexto turn up aumenta el volumen.
+verbs|Ana: Did you see the film? Leo: Yes, I ___ it yesterday.|saw|see~seen|Ana: ¿Viste la película? Leo: Sí, la vi ayer.|Saw es el pasado simple de see.
+questions|Leo: ___ did the trip take? Ana: About an hour.|How long|How many~Who|Leo: ¿Cuánto duró el viaje? Ana: Más o menos una hora.|How long pregunta por duración.

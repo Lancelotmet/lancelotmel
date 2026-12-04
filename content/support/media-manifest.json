@@ -1,0 +1,234 @@
+[
+  {
+    "id": "welcome",
+    "path": "welcome.webp",
+    "mime": "image/webp",
+    "alt": "Dos estudiantes se saludan al llegar al taller.",
+    "source": "Ilustración original generada para este proyecto con image_gen; 2026-12-04.",
+    "sha256": "706d824f534a22fb8e1517e8cfa183ccedda72e55b36907d748f4d1a6c67aa60",
+    "dimensions": {
+      "width": 1536,
+      "height": 1024
+    }
+  },
+  {
+    "id": "home",
+    "path": "home.webp",
+    "mime": "image/webp",
+    "alt": "Una persona muestra la sala y sus objetos a una visita.",
+    "source": "Ilustración original generada para este proyecto con image_gen; 2026-12-04.",
+    "sha256": "e2d8cb8c7ec68e0ea0ded38acba552e996b430ef6ef48c5a6026af468dd259d5",
+    "dimensions": {
+      "width": 1536,
+      "height": 1024
+    }
+  },
+  {
+    "id": "study",
+    "path": "study.webp",
+    "mime": "image/webp",
+    "alt": "Dos estudiantes preparan una sesión de estudio.",
+    "source": "Ilustración original generada para este proyecto con image_gen; 2026-12-04.",
+    "sha256": "ed7cde30c711ea56b0d9f5bd56962b60433ce95105eb9d37b7da3997ecf1a043",
+    "dimensions": {
+      "width": 1536,
+      "height": 1024
+    }
+  },
+  {
+    "id": "work",
+    "path": "work.webp",
+    "mime": "image/webp",
+    "alt": "Un equipo conversa sobre un plan de trabajo.",
+    "source": "Ilustración original generada para este proyecto con image_gen; 2026-12-04.",
+    "sha256": "21320323be57bd1986dfd6a2b9fb297aa7f383653d746bcbceeec1999a23fce3",
+    "dimensions": {
+      "width": 1536,
+      "height": 1024
+    }
+  },
+  {
+    "id": "shop",
+    "path": "shop.webp",
+    "mime": "image/webp",
+    "alt": "Una cliente consulta por un bolso en una tienda.",
+    "source": "Ilustración original generada para este proyecto con image_gen; 2026-12-04.",
+    "sha256": "05d61700ae8b57853dfb81f13f84133ae6f270f1d4411144fdbc463bdb8d6236",
+    "dimensions": {
+      "width": 1536,
+      "height": 1024
+    }
+  },
+  {
+    "id": "cafe",
+    "path": "cafe.webp",
+    "mime": "image/webp",
+    "alt": "Un cliente pide té y comida en un café.",
+    "source": "Ilustración original generada para este proyecto con image_gen; 2026-12-04.",
+    "sha256": "699544f7a4c1bd34af6fc86c3e78523b78bdbcf8ac1db98499072e1a331e2c6f",
+    "dimensions": {
+      "width": 1536,
+      "height": 1024
+    }
+  },
+  {
+    "id": "transport",
+    "path": "transport.webp",
+    "mime": "image/webp",
+    "alt": "Una persona pide indicaciones junto a una parada de bus.",
+    "source": "Ilustración original generada para este proyecto con image_gen; 2026-12-04.",
+    "sha256": "edef04bec80bd28a75bcea4747b90fb779da10cc5cd0984f5047d29c9ea4d153",
+    "dimensions": {
+      "width": 1536,
+      "height": 1024
+    }
+  },
+  {
+    "id": "help",
+    "path": "help.webp",
+    "mime": "image/webp",
+    "alt": "Dos amigos revisan un radio en una mesa.",
+    "source": "Ilustración original generada para este proyecto con image_gen; 2026-12-04.",
+    "sha256": "fafb5f9d4e616b00e196bf06376294c58ff69c2482794a06008615a94469492c",
+    "dimensions": {
+      "width": 1536,
+      "height": 1024
+    }
+  },
+  {
+    "id": "fm-street",
+    "path": "fm-street.webp",
+    "mime": "image/webp",
+    "alt": "Calle del mundo Frecuencia Muerta.",
+    "source": "Recurso original del proyecto del usuario: public/demos/signal-run/assets/street.webp",
+    "sha256": "657197a29eb4d0b51abc0b39153b1ccce9c35f642cdeac6bbe9ec6a60b83552f",
+    "dimensions": {
+      "width": 1536,
+      "height": 1024
+    }
+  },
+  {
+    "id": "fm-nico",
+    "path": "fm-nico.webp",
+    "mime": "image/webp",
+    "alt": "Atlas de movimiento original de Nico.",
+    "source": "Recurso original del proyecto del usuario: public/demos/signal-run/assets/nico.webp",
+    "sha256": "bf170303ad502909789bdb69a969db2aca2441e6ee6eae4ac852f8dbb0d82489",
+    "dimensions": {
+      "width": 1254,
+      "height": 1254
+    }
+  },
+  {
+    "id": "fm-props",
+    "path": "fm-props.webp",
+    "mime": "image/webp",
+    "alt": "Objetos del mundo Frecuencia Muerta.",
+    "source": "Recurso original del proyecto del usuario: public/demos/signal-run/assets/props.webp",
+    "sha256": "e4d4f24ffd53eb40c2183e554652a4f8acb372accaf204c84756a9c3a3389efd",
+    "dimensions": {
+      "width": 1302,
+      "height": 1208
+    }
+  },
+  {
+    "id": "fm-cargo",
+    "path": "fm-cargo.webp",
+    "mime": "image/webp",
+    "alt": "Obstáculos del mundo Frecuencia Muerta.",
+    "source": "Recurso original del proyecto del usuario: public/demos/signal-run/assets/cargo.webp",
+    "sha256": "fdce522616f95bec2d2f12a428a916e6b114a7c7becca928088af14db405ca66",
+    "dimensions": {
+      "width": 1774,
+      "height": 887
+    }
+  },
+  {
+    "id": "fm-vera",
+    "path": "fm-vera.webp",
+    "mime": "image/webp",
+    "alt": "Atlas original de Vera.",
+    "source": "Recurso original del proyecto del usuario: Frecuencia Muerta/frecuencia-muerta-a2/assets/vera.png",
+    "sha256": "9eb2f59e1ac2decfa28a1fc1fb6fe6aaa004211002f387fbf085c7f18fb39999",
+    "dimensions": {
+      "width": 1254,
+      "height": 1254
+    }
+  },
+  {
+    "id": "fm-room",
+    "path": "fm-room.webp",
+    "mime": "image/webp",
+    "alt": "Redacción original de Frecuencia Muerta.",
+    "source": "Recurso original del proyecto del usuario: Frecuencia Muerta/frecuencia-muerta-a2/assets/redaccion.png",
+    "sha256": "df5a602f80a5bb01bf979081b020504102630c9ccf427c3747942461a18a172b",
+    "dimensions": {
+      "width": 1672,
+      "height": 941
+    }
+  },
+  {
+    "id": "pdf-pronouns",
+    "path": "pdf-pronouns.pdf",
+    "mime": "application/pdf",
+    "alt": "Pronombres para conectar personas",
+    "source": "Contenido original LANCELOT MET; generado desde el catálogo de apoyo v1.",
+    "sha256": "171c5f468563eef66bf6ae268babd4e17390d9fc62f22e60b59d61e324984570"
+  },
+  {
+    "id": "pdf-be",
+    "path": "pdf-be.pdf",
+    "mime": "application/pdf",
+    "alt": "To be y contracciones",
+    "source": "Contenido original LANCELOT MET; generado desde el catálogo de apoyo v1.",
+    "sha256": "4af71a0af5c4d87b0dedb07f5f6bfd381853f5886af8e8c3cef484d89cb6b0fe"
+  },
+  {
+    "id": "pdf-questions",
+    "path": "pdf-questions.pdf",
+    "mime": "application/pdf",
+    "alt": "Preguntas y respuestas breves",
+    "source": "Contenido original LANCELOT MET; generado desde el catálogo de apoyo v1.",
+    "sha256": "b3b4ed4fcc6cc5f5322246b6686cd666cc8816c46deab91067ab0d10bbc6021a"
+  },
+  {
+    "id": "pdf-numbers",
+    "path": "pdf-numbers.pdf",
+    "mime": "application/pdf",
+    "alt": "Números, fechas y horas",
+    "source": "Contenido original LANCELOT MET; generado desde el catálogo de apoyo v1.",
+    "sha256": "e7c1fe6cfcdc983a16530d35dc167e35f55fdef45d79d1d058733df2bfef1ceb"
+  },
+  {
+    "id": "pdf-verbs",
+    "path": "pdf-verbs.pdf",
+    "mime": "application/pdf",
+    "alt": "Verbos útiles para cada día",
+    "source": "Contenido original LANCELOT MET; generado desde el catálogo de apoyo v1.",
+    "sha256": "923434ee525b29d569d653fec0e440f5e941eb9a6198cf9148f670c07631b15a"
+  },
+  {
+    "id": "pdf-modals",
+    "path": "pdf-modals.pdf",
+    "mime": "application/pdf",
+    "alt": "Modales: diferencias que importan",
+    "source": "Contenido original LANCELOT MET; generado desde el catálogo de apoyo v1.",
+    "sha256": "e6798dd5c18ba10aa3e18d4e5a297897766559743bbb86bf2cc18615d90e9639"
+  },
+  {
+    "id": "pdf-phrasal",
+    "path": "pdf-phrasal.pdf",
+    "mime": "application/pdf",
+    "alt": "Phrasal verbs en contexto",
+    "source": "Contenido original LANCELOT MET; generado desde el catálogo de apoyo v1.",
+    "sha256": "f8552c43c048cc82062ce7a8f4351ff2fdfea20c727b76336a2e1ad2c6279c19"
+  },
+  {
+    "id": "pdf-help",
+    "path": "pdf-help.pdf",
+    "mime": "application/pdf",
+    "alt": "Frases para pedir ayuda y seguir conversando",
+    "source": "Contenido original LANCELOT MET; generado desde el catálogo de apoyo v1.",
+    "sha256": "188512bb15daf9a4be3d4c7a73995b0f7703b373e7fffdd549102bde356d1dde"
+  }
+]

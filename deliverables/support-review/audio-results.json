@@ -1,0 +1,11 @@
+{
+  "checks": [
+    "TTS real-event handlers highlight both language units and clear on pause (controlled event fixture)",
+    "repeat intervention and new playback rate",
+    "complete-your-turn pauses before learner intervention",
+    "voice failure gives textual/manual recovery",
+    "native recorded audio clock: pause/resume exact position and verified phrase marks",
+    "recorded playback speed uses native playbackRate"
+  ],
+  "scope": "Controlled TTS events plus actual native HTMLAudioElement test tone. Device voice quality is not certified."
+}

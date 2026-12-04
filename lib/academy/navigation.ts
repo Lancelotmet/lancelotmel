@@ -17,7 +17,7 @@ export function loginDestination(next: string | null): string {
 }
 
 export function portalInitialTab(section?: string) {
-  return section === 'payments' ? 'Mi matrícula y pagos' : 'Inicio';
+  return section === 'payments' ? 'Mi matrícula y pagos' : section === 'agenda' ? 'Mi agenda' : 'Inicio';
 }
 
 export function enrollmentStatusLabel(status: string) {

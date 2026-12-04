@@ -1,0 +1,60 @@
+get up|levantarse de la cama|A1|intransitive|no|I get up at seven.|Me levanto a las siete.
+wake up|despertarse|A1|intransitive|no|We wake up before the alarm.|Nos despertamos antes de que suene la alarma.
+sit down|sentarse|A1|intransitive|no|Please sit down near the window.|Por favor, siéntate cerca de la ventana.
+stand up|ponerse de pie|A1|intransitive|no|Stand up when you are ready.|Ponte de pie cuando estés listo.
+come in|entrar hacia quien habla|A1|intransitive|no|Come in; the door is open.|Entra; la puerta está abierta.
+go out|salir a una actividad social|A1|intransitive|no|We go out on Friday evenings.|Salimos los viernes por la noche.
+come back|regresar hacia quien habla|A1|intransitive|no|Come back before dinner.|Regresa antes de la cena.
+go back|volver a otro lugar|A2|intransitive|no|I need to go back to the office.|Tengo que volver a la oficina.
+turn on|encender un aparato|A1|transitive|yes|Turn the radio on, please.|Enciende el radio, por favor.
+turn off|apagar un aparato|A1|transitive|yes|Turn it off before you leave.|Apágalo antes de salir.
+turn up|subir el volumen|A2|transitive|yes|The music is quiet; turn it up.|La música está baja; súbele el volumen.
+turn down|bajar el volumen|A2|transitive|yes|Please turn the TV down.|Por favor, bájale el volumen al televisor.
+put on|ponerse una prenda|A1|transitive|yes|Put your jacket on; it is cold.|Ponte la chaqueta; hace frío.
+take off|quitarse una prenda|A1|transitive|yes|Take your wet shoes off.|Quítate los zapatos mojados.
+pick up|recoger un objeto del suelo|A2|transitive|yes|Pick the pencil up from the floor.|Recoge el lápiz del suelo.
+put down|dejar un objeto sobre una superficie|A2|transitive|yes|Put the box down gently.|Deja la caja con cuidado.
+put away|guardar en su lugar|A2|transitive|yes|Put your tools away after work.|Guarda las herramientas después de trabajar.
+give back|devolver un objeto|A2|transitive|yes|Give the book back to Nora.|Devuélvele el libro a Nora.
+take back|devolver una compra al lugar de origen|A2|transitive|yes|Take the broken lamp back to the shop.|Devuelve la lámpara dañada a la tienda.
+bring back|traer de vuelta|A2|transitive|yes|Bring my notebook back tomorrow.|Tráeme el cuaderno de vuelta mañana.
+look for|buscar|A1|transitive|no|I am looking for my bus card.|Estoy buscando mi tarjeta del bus.
+look after|cuidar|A2|transitive|no|My uncle looks after our cat.|Mi tío cuida a nuestro gato.
+look at|mirar|A1|transitive|no|Look at the blue sign.|Mira el letrero azul.
+look up|consultar información|A2|transitive|yes|Look the word up in your dictionary.|Busca la palabra en tu diccionario.
+find out|averiguar una información|A2|transitive|yes|We need to find out the new time.|Necesitamos averiguar la nueva hora.
+fill in|completar un formulario|A2|transitive|yes|Fill in this form before the meeting.|Completa este formulario antes de la reunión.
+write down|anotar|A1|transitive|yes|Write the address down.|Anota la dirección.
+cross out|tachar|A2|transitive|yes|Cross out the old phone number.|Tacha el número de teléfono anterior.
+hand in|entregar un trabajo|A2|transitive|yes|Hand your project in on Monday.|Entrega tu proyecto el lunes.
+hand out|repartir|A2|transitive|yes|Can you hand these cards out?|¿Puedes repartir estas tarjetas?
+try on|probarse ropa|A1|transitive|yes|Can I try this coat on?|¿Puedo probarme este abrigo?
+try out|probar para evaluar funcionamiento|B1|transitive|yes|Try the new microphone out.|Prueba el micrófono nuevo.
+clean up|limpiar y ordenar|A2|transitive|yes|We cleaned the workshop up.|Limpiamos y ordenamos el taller.
+tidy up|ordenar un espacio|A2|transitive|yes|Tidy your desk up before class.|Ordena tu escritorio antes de clase.
+throw away|tirar a la basura|A2|transitive|yes|Do not throw the receipt away.|No tires el recibo.
+set up|instalar o preparar equipo|B1|transitive|yes|We set the projector up together.|Instalamos el proyector juntos.
+plug in|conectar un aparato a la corriente|A2|transitive|yes|Plug the lamp in here.|Conecta la lámpara aquí.
+switch on|encender un equipo|A2|transitive|yes|Switch the computer on first.|Enciende primero el computador.
+switch off|apagar un equipo|A2|transitive|yes|Switch it off after the call.|Apágalo después de la llamada.
+slow down|reducir la velocidad al hablar o moverse|A2|intransitive|no|Please slow down; I am taking notes.|Por favor, ve más despacio; estoy tomando apuntes.
+calm down|tranquilizarse|A2|intransitive|no|Let us calm down and check the map.|Tranquilicémonos y revisemos el mapa.
+carry on|continuar una actividad|B1|intransitive|no|Carry on with your drawing.|Continúa con tu dibujo.
+give up|dejar una actividad|B1|transitive|yes|I do not want to give swimming up.|No quiero dejar la natación.
+work out|resolver un problema|B1|transitive|yes|We worked the answer out together.|Resolvimos la respuesta juntos.
+sort out|solucionar una dificultad práctica|B1|transitive|yes|Let us sort the booking problem out.|Resolvamos el problema de la reserva.
+point out|señalar un detalle|B1|transitive|yes|She pointed the missing date out.|Ella señaló que faltaba la fecha.
+check in|registrarse al llegar a un hotel|A2|intransitive|no|We can check in after three.|Podemos registrarnos después de las tres.
+check out|registrar la salida de un hotel|A2|intransitive|no|We must check out before eleven.|Debemos dejar registrada la salida antes de las once.
+get on|subir a un bus o tren|A1|transitive|no|Get on the bus at this stop.|Sube al bus en esta parada.
+get off|bajar de un bus o tren|A1|transitive|no|Get off the train at Central Station.|Baja del tren en la estación Central.
+get in|entrar a un carro|A2|transitive|no|Get in the car carefully.|Entra al carro con cuidado.
+get out of|salir de un carro|A2|transitive|no|Get out of the taxi on this side.|Baja del taxi por este lado.
+run out of|quedarse sin algo|B1|transitive|no|We have run out of paper.|Nos hemos quedado sin papel.
+look forward to|esperar algo con ilusión|B1|transitive|no|I look forward to meeting your team.|Me hace ilusión conocer a tu equipo.
+get along with|llevarse bien con alguien|B1|transitive|no|I get along with my neighbours.|Me llevo bien con mis vecinos.
+come up with|proponer o idear|B1|transitive|no|They came up with a simple solution.|Se les ocurrió una solución sencilla.
+put off|posponer|B1|transitive|yes|We put the picnic off until Sunday.|Pospusimos el picnic hasta el domingo.
+call off|cancelar un evento|B1|transitive|yes|They called the outdoor concert off.|Cancelaron el concierto al aire libre.
+turn down|rechazar una oferta|B1|transitive|yes|I turned the job offer down.|Rechacé la oferta de trabajo.
+take off|despegar un avión|A2|intransitive|no|Our plane takes off at noon.|Nuestro avión despega al mediodía.

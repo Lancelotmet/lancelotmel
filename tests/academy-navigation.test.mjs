@@ -8,6 +8,8 @@ test('existing portal bookmarks and default login use academic portal',()=>{
  for(const next of [null,'','/portal','/portal/'])assert.equal(loginDestination(next),STUDENT_PORTAL);
  assert.equal(loginDestination('/portal?section=payments'),'/portal/academico?section=payments');
  assert.equal(portalInitialTab('payments'),'Mi matrícula y pagos');
+ assert.equal(portalInitialTab('agenda'),'Mi agenda');
+ assert.equal(loginDestination('/portal/academico?section=agenda'),'/portal/academico?section=agenda');
 });
 test('admin, marketplace and existing learning destinations remain usable',()=>{
  for(const next of ['/admin/academia','/my-library','/checkout?mode=returning','/portal/grammar/capsule/example'])assert.equal(loginDestination(next),next);

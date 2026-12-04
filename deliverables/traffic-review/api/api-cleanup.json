@@ -1,0 +1,28 @@
+{
+  "fixtureIds": {
+    "cohort": "cb3ffe41-3b79-4c2b-9f81-5eeaca0e9da6",
+    "period": "e864caa2-aa50-4edd-99e4-a5075e320ec9",
+    "enrollment": "237a7962-7d0d-4e7c-939c-ae08b4d1587d",
+    "order": "3ace7e16-ee1c-4922-91f4-327dc3f85677",
+    "lesson": "322f0992-5bba-45ed-bbce-f6935ad5eb08",
+    "material": "8ef857f6-2384-4176-b1a1-952e0672a4be",
+    "payment": "QA-support-236c25f6-4750-40c8-ae3a-6d35dab4c6dd",
+    "resource": "qa-support-f32d6729-1248-4059-a1c9-9e9d9734c26a",
+    "users": [
+      "cee0844c-5e5e-4191-8bd5-7c12cab77545",
+      "6e5d44c2-b49f-4ec8-8196-4862989dad35"
+    ],
+    "sessions": [
+      "054cd9de-b7ff-47fa-b0f9-c6f006093a06",
+      "0523eac9-8245-46bf-b921-7176e901e6f1",
+      "5807621a-4272-4c90-ac38-bb45b63b120b",
+      "adc4242e-61b1-4bf8-8615-fc7fb1b22c38"
+    ],
+    "lessons": [
+      "e2bf7383-e24e-4e5c-9da7-b68a798bfa51",
+      "b50b4da0-93fd-4e13-a8d1-2e100fbcc53f",
+      "fccf2cd8-7539-4683-982f-fc0f4ca8fd3b"
+    ]
+  },
+  "errors": []
+}

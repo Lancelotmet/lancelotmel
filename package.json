@@ -12,13 +12,13 @@
     "start": "node --max-http-header-size=65536 scripts/start-standalone.mjs",
     "start:3001": "set PORT=3001&& node --max-http-header-size=65536 .next/standalone/server.js",
     "typecheck": "tsc --noEmit",
-    "test": "node --test tests/grammar-play.test.mjs tests/spelling-lab.test.mjs tests/academy-rules.test.mjs tests/academy-payment.test.mjs tests/academy-navigation.test.mjs tests/academy-contact.test.mjs tests/academy-curriculum.test.mjs tests/academy-scheduling.test.mjs tests/support-library.test.mjs",
+    "test": "node --test tests/grammar-play.test.mjs tests/spelling-lab.test.mjs tests/academy-rules.test.mjs tests/academy-payment.test.mjs tests/academy-navigation.test.mjs tests/academy-contact.test.mjs tests/academy-curriculum.test.mjs tests/academy-scheduling.test.mjs tests/support-library.test.mjs tests/academy-traffic.test.mjs",
     "test:curriculum": "node --test tests/academy-curriculum.test.mjs",
     "test:scheduling": "node --test tests/academy-scheduling.test.mjs",
     "test:academy": "node --test tests/academy-rules.test.mjs tests/academy-payment.test.mjs",
     "test:academy:http": "node scripts/academy-http-check.mjs",
     "test:headers": "node --test tests/http-headers.test.mjs",
-    "test:support": "node --test tests/support-library.test.mjs",
+    "test:support": "node --test tests/support-library.test.mjs tests/academy-traffic.test.mjs",
     "content:support": "python scripts/build-support-content.py"
   },
   "dependencies": {

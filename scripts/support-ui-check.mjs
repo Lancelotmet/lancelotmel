@@ -11,7 +11,7 @@ const docs=JSON.parse(fs.readFileSync('content/support/catalog.json','utf8')),me
 const base=process.env.TEST_BASE_URL||'http://127.0.0.1:3018';if(!['localhost','127.0.0.1'].includes(new URL(base).hostname))throw Error('Local fixtures only.');
 const routeDir='app/portal/support-review',routeFile=routeDir+'/page.tsx';if(fs.existsSync(routeFile))throw Error('Review route already exists.');fs.mkdirSync(routeDir,{recursive:true});fs.writeFileSync(routeFile,`import {notFound} from 'next/navigation';import {SupportLibrary} from '@/components/support/SupportLibrary';import {AcademyHeader,AcademyFooter} from '@/components/academy/AcademyShell';export default async function Page({searchParams}:{searchParams:Promise<{id?:string}>}){if(process.env.NODE_ENV!=='development')notFound();const {id}=await searchParams;return <div className="academy"><AcademyHeader portal/><SupportLibrary resourceId={id}/><AcademyFooter/></div>;}`);
 const mobileGames=process.argv.includes('--games-mobile');
-const out='deliverables/support-review';fs.mkdirSync(out,{recursive:true});const browser=await chromium.launch({channel:'chrome',headless:true}),checks=[],errors=[];
+const out=process.env.REVIEW_OUT||'deliverables/support-review';fs.mkdirSync(out,{recursive:true});const browser=await chromium.launch({channel:'chrome',headless:true}),checks=[],errors=[];
 const state={progress:[],favorites:[],attempts:[],preferences:{},recommendedLevels:['A1']},runs=new Map();
 const questions=r=>r.body.kind==='guide'?[r.body.question]:['conversation','practice'].includes(r.body.kind)?r.body.questions:r.body.kind==='game'?r.body.questionIds.map(id=>bank.find(q=>q.id===id)):[];
 try{

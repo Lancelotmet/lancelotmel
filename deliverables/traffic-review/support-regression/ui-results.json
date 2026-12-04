@@ -1,0 +1,30 @@
+{
+  "checks": [
+    "catalog layout 360",
+    "catalog layout 768",
+    "catalog layout 1440",
+    "guide wrong, hints, retry and assisted finish",
+    "verb search, review card, entry favorite",
+    "family selection and resume",
+    "family fill and resume",
+    "family drag and resume",
+    "family order and resume",
+    "family match and resume",
+    "family classify and resume",
+    "family listen and resume",
+    "family dialogue and resume",
+    "conversation manual navigation, speed and bilingual preferences resume",
+    "complete 6 rounds game-circuits",
+    "complete 6 rounds game-identities",
+    "complete 6 rounds game-runner",
+    "complete 6 rounds game-archive",
+    "complete 6 rounds game-doors",
+    "complete 6 rounds game-particles",
+    "complete 6 rounds game-inventory",
+    "complete 6 rounds game-radio"
+  ],
+  "errors": [],
+  "attempts": 58,
+  "completed": 9,
+  "scope": "Local browser fixtures; real DB and API tests are separate."
+}

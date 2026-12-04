@@ -1,0 +1,18 @@
+{
+  "checks": [
+    "six portal views, example selection and responsive layout 360",
+    "six portal views, example selection and responsive layout 768",
+    "six portal views, example selection and responsive layout 1440",
+    "portal tabs: arrows, End, selected state and keyboard focus",
+    "real product screenshot loads publicly without student data or private files",
+    "public to be: explanation, wrong answer, hint, correct answer and reset",
+    "audio: no autoplay, real event handlers highlight both languages, pause, repeat, speed and manual fallback",
+    "all enrollment CTAs preserve selected B1, campaign, source and shift",
+    "existing public game demo opens, starts, pauses and closes without portal writes (smoke check)",
+    "prices, access policies and section links; no private API or Supabase requests"
+  ],
+  "errors": [],
+  "privateTraffic": [],
+  "audioScope": "Controlled browser speech events; device voice quality depends on browser.",
+  "base": "http://127.0.0.1:3022"
+}

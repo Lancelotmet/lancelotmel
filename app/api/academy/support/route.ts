@@ -2,15 +2,15 @@ import {NextRequest,NextResponse} from 'next/server';
 import {z} from 'zod';
 import {randomUUID} from 'node:crypto';
 import {AcademyError,checked,db,failure,required,rpc,sameOrigin} from '@/lib/academy/server';
-import {learnerState,metadata,publishedCatalog,publishedResource,resourceQuestions,supportIdentity} from '@/lib/support/server';
+import {learnerState,metadata,publishedCatalog,publishedResource,resourceQuestions,supportIdentity,supportLabels} from '@/lib/support/server';
 import {taxonomy} from '@/lib/support/schema';
 import {grade} from '@/lib/support/grading';
 const headers={'Cache-Control':'private, no-store'};
 export async function GET(req:NextRequest){try{
  const user=await supportIdentity(req);const id=req.nextUrl.searchParams.get('id');
  if(id){const resource=await publishedResource(id);const questions=await resourceQuestions(resource);return NextResponse.json({resource,questions},{headers});}
- const [catalog,state,tags]=await Promise.all([publishedCatalog(),learnerState(user.id),db().from('lm_support_taxonomy').select('*').eq('active',true).order('id')]);
- const labels=checked(tags)||[];const label=(axis:string,id:string,fallback:string)=>labels.find((t:any)=>t.id===axis+'-'+id)?.label||fallback;
+ const [catalog,state,labels]=await Promise.all([publishedCatalog(),learnerState(user.id),supportLabels()]);
+ const label=(axis:string,id:string,fallback:string)=>labels.find((t:any)=>t.id===axis+'-'+id)?.label||fallback;
  const displayTaxonomy={...taxonomy,topics:taxonomy.topics.map(t=>({...t,label:label('topic',t.id,t.label)})),situations:taxonomy.situations.map(t=>({...t,label:label('situation',t.id,t.label)})),formats:taxonomy.formats.map(([id,name])=>[id,label('format',id,name)]),skills:taxonomy.skills.map(([id,name])=>[id,label('skill',id,name)]),collections:taxonomy.collections.map(([id,name])=>[id,label('collection',id,name)])};
  return NextResponse.json({catalog:catalog.map(metadata),state,taxonomy:displayTaxonomy,labels,audioProvider:'browser-speech-synthesis',user:{id:user.id,name:user.email?.split('@')[0]}},{headers});
 }catch(e){return failure(e);}}
@@ -37,8 +37,8 @@ export async function POST(req:NextRequest){try{
  }
  if(!v.runId)throw new AcademyError('Abre el recurso para iniciar tu práctica.');
  const run=required(await db().from('lm_support_runs').select('*').eq('id',v.runId).eq('user_id',user.id).eq('resource_id',resource.id).eq('version',resource.contentVersion).maybeSingle());
- const questions=await resourceQuestions(resource);
  if(v.action==='position'){checked(await db().from('lm_support_progress').update({position:{...v.position,runId:run.id},updated_at:new Date().toISOString()}).eq('user_id',user.id).eq('resource_id',resource.id).eq('version',resource.contentVersion));return NextResponse.json({saved:true},{headers});}
+ const questions=await resourceQuestions(resource);
  if(v.action==='finish'){
   const attempts=checked(await db().from('lm_support_attempts').select('question_id').eq('run_id',run.id).eq('user_id',user.id).eq('correct',true));
   if(questions.some(q=>!attempts?.some(a=>a.question_id===q.id)))throw new AcademyError('Completa las comprobaciones de este recurso antes de cerrar la práctica.',409);

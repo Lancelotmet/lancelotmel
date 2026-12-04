@@ -1,0 +1,16 @@
+{
+  "verifiedAt": "2026-12-04T16:42:06.449Z",
+  "source": "lm_support_published",
+  "accessPolicy": "SUPPORT_ON_ENROLLMENT",
+  "counts": {
+    "resources": 93,
+    "guides": 24,
+    "verbs": 120,
+    "phrasalVerbs": 60,
+    "conversations": 24,
+    "practiceSeries": 24,
+    "uniqueQuestions": 240,
+    "games": 8,
+    "downloads": 8
+  }
+}

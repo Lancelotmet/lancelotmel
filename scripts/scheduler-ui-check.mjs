@@ -34,7 +34,7 @@ try{
   let data=fixture(),requests=[],failNext=false;
   const page=await browser.newPage({viewport:{width,height:1000},reducedMotion:'reduce'});
   page.on('pageerror',e=>errors.push(e.message));
-  await page.route('**/api/academy/dashboard',route=>route.fulfill({json:data}));
+  await page.route('**/api/academy/dashboard*',route=>route.fulfill({json:data}));
   await page.route('**/api/academy/action',async route=>{
    const body=route.request().postDataJSON();requests.push(body);
    if(failNext){failNext=false;data.sessions.find(s=>s.id===body.sessionIds[0]).occupied=20;return route.fulfill({status:409,json:{error:'Esta sesión está completa. Tu reserva anterior se conserva.'}});}

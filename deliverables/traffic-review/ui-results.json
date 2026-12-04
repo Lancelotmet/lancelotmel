@@ -1,0 +1,88 @@
+{
+  "checks": [
+    "eight refresh clicks: only one extra catalog request",
+    "search and combined filters: zero additional requests",
+    "favorite: one write, zero catalog reloads",
+    "back and reopen: cached catalog and resource, fresh practice start only",
+    "six audio jumps and three preferences: two grouped writes flushed on exit",
+    "seven portal tabs and profile save: zero full dashboard reloads",
+    "two idle minutes: zero polling requests",
+    "explicit refresh still fetches current server data"
+  ],
+  "requests": [
+    {
+      "method": "GET",
+      "path": "/api/academy/support"
+    },
+    {
+      "method": "GET",
+      "path": "/api/academy/support/media/study"
+    },
+    {
+      "method": "GET",
+      "path": "/api/academy/support"
+    },
+    {
+      "method": "POST",
+      "path": "/api/academy/support",
+      "action": "favorite"
+    },
+    {
+      "method": "GET",
+      "path": "/api/academy/support?id=reference-verbs"
+    },
+    {
+      "method": "POST",
+      "path": "/api/academy/support",
+      "action": "start"
+    },
+    {
+      "method": "POST",
+      "path": "/api/academy/support",
+      "action": "favorite"
+    },
+    {
+      "method": "POST",
+      "path": "/api/academy/support",
+      "action": "start"
+    },
+    {
+      "method": "GET",
+      "path": "/api/academy/support?id=conversation-meet-neighbours"
+    },
+    {
+      "method": "POST",
+      "path": "/api/academy/support",
+      "action": "start"
+    },
+    {
+      "method": "GET",
+      "path": "/api/academy/support/media/welcome"
+    },
+    {
+      "method": "POST",
+      "path": "/api/academy/support",
+      "action": "position"
+    },
+    {
+      "method": "POST",
+      "path": "/api/academy/support",
+      "action": "preferences"
+    },
+    {
+      "method": "GET",
+      "path": "/api/academy/dashboard"
+    },
+    {
+      "method": "POST",
+      "path": "/api/academy/action",
+      "action": "profile"
+    },
+    {
+      "method": "GET",
+      "path": "/api/academy/dashboard"
+    }
+  ],
+  "errors": [],
+  "scope": "Real React components with local network fixtures; no production traffic or accounts"
+}

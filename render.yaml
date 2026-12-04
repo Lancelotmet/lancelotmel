@@ -44,9 +44,9 @@ services:
       - key: MERCADO_PAGO_ACCESS_TOKEN
         sync: false
       - key: MERCADO_PAGO_USE_SANDBOX
-        value: "true"
+        sync: false
       - key: ACADEMY_PAYMENTS_ENABLED
-        value: "false"
+        sync: false
       - key: MERCADO_PAGO_COLLECTOR_ID
         sync: false
       - key: MERCADO_PAGO_WEBHOOK_SECRET
@@ -54,6 +54,8 @@ services:
       - key: DEMO_WEBHOOK_SECRET
         sync: false
       - key: RESEND_API_KEY
+        sync: false
+      - key: RESEND_FROM_EMAIL
         sync: false
       - key: EMAIL_PROVIDER_KEY
         sync: false

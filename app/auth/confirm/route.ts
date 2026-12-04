@@ -6,6 +6,9 @@ export async function GET(req:NextRequest) {
  const code=req.nextUrl.searchParams.get('code');
  if(code) { const {error}=await client.auth.exchangeCodeForSession(code); if(!error) return res; }
  const token=req.nextUrl.searchParams.get('token_hash');
- if(token) {const {error}=await client.auth.verifyOtp({token_hash:token,type:'magiclink'}); if(!error)return res;}
+ // Email tokens cover both the signup link created for a new student and
+ // the magic link created for an existing account. Never trust a return URL
+ // or an email address as proof of identity.
+ if(token) {const {error}=await client.auth.verifyOtp({token_hash:token,type:'email'}); if(!error)return res;}
  return NextResponse.redirect(new URL('/login?next=/portal/academico',req.url));
 }

@@ -15,11 +15,15 @@ begin
  o:=lm_create_order(e);first_period:=(o->>'period_id')::uuid;
  perform pg_temp.ok((o->>'amount')::int=155000 and (o->>'enrollment_fee')::int=35000,'initial 155000 with separate enrollment fee');
  perform pg_temp.ok((select starts_on='2027-01-05' from lm_periods where id=first_period),'prepayment covers January academic period');
+ begin perform lm_apply_payment((o->>'id')::uuid,'test-wrong-amount','approved',1,now()); raise exception 'FAIL wrong amount'; exception when raise_exception then if sqlerrm='FAIL wrong amount' then raise; end if; end;
+ perform pg_temp.ok(not exists(select 1 from lm_payments where provider_id='test-wrong-amount') and (select status='pending' from lm_enrollments where id=e),'wrong amount cannot record payment or activate enrollment');
  perform lm_apply_payment((o->>'id')::uuid,'test-payment','pending',155000,now());
  perform pg_temp.ok((select status='pending' from lm_enrollments where id=e),'pending payment does not activate enrollment');
  perform lm_apply_payment((o->>'id')::uuid,'test-payment','rejected',155000,now()+interval '1 second');
+ perform pg_temp.ok((select status='pending' from lm_enrollments where id=e),'rejected payment does not activate enrollment');
  perform pg_temp.ok((select count(*)=1 from lm_orders where enrollment_id=e),'rejection does not duplicate enrollment or order');
  perform lm_apply_payment((o->>'id')::uuid,'test-payment','approved',155000,now()+interval '2 seconds');
+ perform pg_temp.ok((select status='active' and email_status='pending' from lm_enrollments where id=e),'approved payment activates enrollment and queues access delivery');
  perform lm_apply_payment((o->>'id')::uuid,'test-payment','approved',155000,now()+interval '2 seconds');
  perform lm_apply_payment((o->>'id')::uuid,'test-payment','pending',155000,now());
  perform pg_temp.ok((select status='approved' from lm_orders where id=(o->>'id')::uuid),'duplicate and stale webhook preserve approved state');

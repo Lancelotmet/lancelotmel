@@ -1,0 +1,689 @@
+{
+  "brand": "LANCELOT MET",
+  "version": "2026-12-04",
+  "design": {
+    "modules_per_level": 6,
+    "units_per_level": 24,
+    "unique_classes_per_unit": 3,
+    "class_minutes": 60,
+    "unique_live_hours_per_level": 72
+  },
+  "courses": [
+    {
+      "level": "A1",
+      "title": "Mi primera vida en inglés",
+      "tagline": "Tu nombre, tu gente, tus planes: empieza a hacerlos posibles en inglés.",
+      "entry": "Empiezas desde cero o con conocimientos sueltos. El diagnóstico inicial permite reconocer lo que ya puedes hacer y el apoyo que necesitas.",
+      "exit": "Al cerrar el recorrido podrás presentarte, compartir información de tu vida, entender mensajes muy breves y resolver intercambios cotidianos sencillos con una persona que hable claro, despacio y te ayude cuando lo necesites.",
+      "support": "Se permiten imágenes, pausas, repetición, un pequeño banco de expresiones y ayuda del interlocutor. La dificultad crece por la combinación de acciones conocidas.",
+      "baseline": "Graba tu primer saludo, completa una ficha personal y reconoce información sencilla en un audio. Conserva esta primera muestra para compararla con tu misión final.",
+      "practice": "Entre clases, realiza cuatro prácticas de 10 a 15 minutos por semana con recursos de las clases ya vistas: escuchar, recuperar una expresión, grabarte y usarla en otra situación.",
+      "modules": [
+        {
+          "title": "Aparece en el mapa",
+          "goal": "Podrás entrar en contacto con otra persona, compartir tus datos y pedir la ayuda necesaria para mantener un intercambio breve.",
+          "badge": "Ya puedo entrar en contacto",
+          "mindset": "Mi voz se entrena usándola.",
+          "transfer": "Elige otra habilidad que estés aprendiendo. Realiza una primera versión pequeña y anota una mejora para el próximo intento.",
+          "checkpoint": "Completa una bienvenida en pareja: intercambia cuatro datos, confirma uno y pide una aclaración cuando la necesites.",
+          "units": [
+            {
+              "title": "¡Estoy aquí!",
+              "can": "Saludar, decir tu nombre y de dónde eres, preguntar el nombre de otra persona y despedirte de forma sencilla.",
+              "game": "La puerta de entrada: tu saludo y tu respuesta permiten conocer a los personajes de una pequeña comunidad digital.",
+              "evidence": "Audio de 20 a 30 segundos y un intercambio breve con un compañero.",
+              "number": 1,
+              "code": "A1-U01"
+            },
+            {
+              "title": "Mi nombre no se pierde",
+              "can": "Dar y confirmar tu nombre, correo o teléfono con apoyo; reconocer números y pedir que repitan un dato.",
+              "game": "Central de contactos: corrige fichas de personajes después de escuchar sus mensajes.",
+              "evidence": "Ficha de contacto completada y dos datos confirmados oralmente.",
+              "number": 2,
+              "code": "A1-U02"
+            },
+            {
+              "title": "El botón de ayuda",
+              "can": "Decir que no entiendes, pedir que hablen más despacio y seguir instrucciones cortas acompañadas de una demostración.",
+              "game": "Mando de rescate: el equipo avanza cuando solicita la pista que necesita y sigue la instrucción.",
+              "evidence": "Dos peticiones de ayuda y una secuencia de tres instrucciones realizadas.",
+              "number": 3,
+              "code": "A1-U03"
+            },
+            {
+              "title": "Mi primer encuentro",
+              "can": "Mantener una conversación muy breve sobre quién eres y a qué te dedicas, respondiendo preguntas conocidas con ayuda.",
+              "game": "Encuentros relámpago: descubre con quién compartes un dato y presenta a esa persona.",
+              "evidence": "Conversación de cinco turnos con apoyo visual y una ficha sobre tu compañero.",
+              "number": 4,
+              "code": "A1-U04"
+            }
+          ],
+          "number": 1,
+          "start_week": 1,
+          "end_week": 4
+        },
+        {
+          "title": "Mi universo de bolsillo",
+          "goal": "Podrás mostrar quiénes y qué forman parte de tu vida y describir lugares cercanos con mensajes cortos.",
+          "badge": "Ya puedo compartir mi mundo",
+          "mindset": "Conecto lo que aprendo con algo que me importa.",
+          "transfer": "Asocia una idea nueva de otro aprendizaje con un objeto, una persona o un lugar de tu vida y explícasela a alguien.",
+          "checkpoint": "Abre tu museo personal: presenta una persona, un objeto y un rincón de tu casa; encuentra información equivalente en el museo de un compañero.",
+          "units": [
+            {
+              "title": "Esta es mi gente",
+              "can": "Presentar a personas cercanas y decir su relación contigo y dos características sencillas de cada una.",
+              "game": "Álbum con pistas: identifica a las personas a partir de presentaciones breves y fotografías.",
+              "evidence": "Álbum de tres personas con frases cortas y presentación oral.",
+              "number": 5,
+              "code": "A1-U05"
+            },
+            {
+              "title": "Los objetos cuentan",
+              "can": "Identificar objetos de uso diario, decir cuáles son tuyos y preguntar de quién es algo en un intercambio guiado.",
+              "game": "Objetos extraviados: devuelve cada pertenencia a su dueño mediante preguntas sencillas.",
+              "evidence": "Una devolución simulada y una lista breve de tus objetos esenciales.",
+              "number": 6,
+              "code": "A1-U06"
+            },
+            {
+              "title": "Aquí vivo yo",
+              "can": "Nombrar espacios de tu casa y decir dónde están algunos objetos con ayuda de un plano o una imagen.",
+              "game": "La habitación cambió: descubre dónde quedaron los objetos y ayuda a ordenarlos.",
+              "evidence": "Plano sencillo y cuatro o cinco frases sobre tu espacio.",
+              "number": 7,
+              "code": "A1-U07"
+            },
+            {
+              "title": "Mi lugar favorito",
+              "can": "Mostrar un lugar conocido, decir dónde está y mencionar qué hay allí usando fotografías y expresiones breves.",
+              "game": "Postales sin nombre: escucha pistas y encuentra el lugar de cada compañero.",
+              "evidence": "Postal propia y audio de 30 a 45 segundos con apoyo de imágenes.",
+              "number": 8,
+              "code": "A1-U08"
+            }
+          ],
+          "number": 2,
+          "start_week": 5,
+          "end_week": 8
+        },
+        {
+          "title": "Dale play a tu día",
+          "goal": "Podrás compartir cómo transcurre tu vida, leer una agenda sencilla y expresar gustos y habilidades.",
+          "badge": "Ya puedo contar mi día",
+          "mindset": "Recupero lo aprendido antes de mirar la respuesta.",
+          "transfer": "Antes de consultar tus notas de otra actividad, intenta recordar tres pasos y luego comprueba cuáles faltaban.",
+          "checkpoint": "Encuentra una actividad que puedas compartir con otra persona: compara gustos, habilidades y dos horarios visibles.",
+          "units": [
+            {
+              "title": "Así arranca mi vida",
+              "can": "Contar cuatro o cinco acciones de tu día y decir a qué hora suceden con apoyo de una línea de tiempo.",
+              "game": "Un día fuera de orden: organiza escenas después de escuchar la rutina de un personaje.",
+              "evidence": "Línea de tiempo personal y una descripción oral breve.",
+              "number": 9,
+              "code": "A1-U09"
+            },
+            {
+              "title": "Mi semana en una pantalla",
+              "can": "Leer días y horas en una agenda simple, decir cuándo tienes una actividad y confirmar una hora.",
+              "game": "La agenda cruzada: encuentra qué cita corresponde a cada persona a partir de pistas cortas.",
+              "evidence": "Agenda semanal y tres respuestas sobre días y horas.",
+              "number": 10,
+              "code": "A1-U10"
+            },
+            {
+              "title": "Lo mío tiene nombre",
+              "can": "Expresar lo que te gusta y lo que no, y preguntar por las preferencias de otra persona en temas conocidos.",
+              "game": "Club de coincidencias: encuentra a alguien con dos gustos compartidos.",
+              "evidence": "Mini perfil de gustos y un intercambio de preguntas y respuestas.",
+              "number": 11,
+              "code": "A1-U11"
+            },
+            {
+              "title": "Sí puedo",
+              "can": "Decir qué actividades sabes hacer y preguntar por las habilidades de otra persona con expresiones sencillas.",
+              "game": "Equipo para una misión: reúne personajes según las habilidades que anuncian.",
+              "evidence": "Tarjeta de tres habilidades y elección de un compañero para una tarea simple.",
+              "number": 12,
+              "code": "A1-U12"
+            }
+          ],
+          "number": 3,
+          "start_week": 9,
+          "end_week": 12
+        },
+        {
+          "title": "Misión calle",
+          "goal": "Podrás localizar lugares y datos prácticos, preguntar precios y pedir ayuda para necesidades inmediatas.",
+          "badge": "Ya puedo moverme con apoyo",
+          "mindset": "Pedir una aclaración también me hace avanzar.",
+          "transfer": "Cuando una instrucción de otra actividad no esté clara, identifica el paso dudoso y formula una pregunta concreta.",
+          "checkpoint": "Recorre un barrio simulado: localiza un lugar, consulta un precio y pide ayuda para recuperar un objeto.",
+          "units": [
+            {
+              "title": "Radar de lugares",
+              "can": "Preguntar dónde está un lugar cercano y seguir una indicación de uno o dos pasos con un mapa y repetición.",
+              "game": "Mapa cooperativo: cada integrante tiene una pista necesaria para llegar al punto de encuentro.",
+              "evidence": "Ruta marcada y un intercambio corto para localizar un lugar.",
+              "number": 13,
+              "code": "A1-U13"
+            },
+            {
+              "title": "Lo que cuesta conseguirlo",
+              "can": "Preguntar cuánto cuesta un producto, indicar una cantidad sencilla y confirmar el precio.",
+              "game": "Mercado de bolsillo: completa una compra básica con etiquetas y precios visibles.",
+              "evidence": "Compra simulada de dos productos y registro de los precios.",
+              "number": 14,
+              "code": "A1-U14"
+            },
+            {
+              "title": "Próxima parada",
+              "can": "Encontrar destino y hora en un horario simple y pedir un boleto usando expresiones preparadas y apoyo visual.",
+              "game": "El boleto correcto: relaciona anuncios cortos, destinos y horas antes de elegir.",
+              "evidence": "Boleto completado y una solicitud breve en ventanilla.",
+              "number": 15,
+              "code": "A1-U15"
+            },
+            {
+              "title": "Algo no aparece",
+              "can": "Decir que buscas un objeto, describirlo de forma básica y comprender una respuesta corta con ayuda.",
+              "game": "Misterio en recepción: reúne las pistas que permiten identificar una pertenencia perdida.",
+              "evidence": "Diálogo guiado y descripción de un objeto con dos características.",
+              "number": 16,
+              "code": "A1-U16"
+            }
+          ],
+          "number": 4,
+          "start_week": 13,
+          "end_week": 16
+        },
+        {
+          "title": "Hazte entender y conecta",
+          "goal": "Podrás expresar necesidades y preferencias, responder a una invitación sencilla y actuar en situaciones sociales conocidas.",
+          "badge": "Ya puedo decir lo que necesito",
+          "mindset": "Practico para entender y hacerme entender.",
+          "transfer": "Explica una necesidad concreta en otra situación de tu vida y comprueba que la otra persona entendió lo que pedías.",
+          "checkpoint": "Resuelve una salida sencilla: elige del menú, confirma una invitación y comunica una necesidad.",
+          "units": [
+            {
+              "title": "Una mesa para mí",
+              "can": "Reconocer opciones en un menú corto, pedir comida o bebida y solicitar la cuenta con expresiones conocidas.",
+              "game": "Café de los encuentros: atiende o realiza un pedido usando un menú visual.",
+              "evidence": "Pedido de dos elementos y una interacción breve de cliente y anfitrión.",
+              "number": 17,
+              "code": "A1-U17"
+            },
+            {
+              "title": "Me pasa esto",
+              "can": "Decir cómo te sientes, expresar una necesidad inmediata y pedir ayuda con frases básicas.",
+              "game": "Estación de ayuda: escucha a un personaje y elige qué ayuda está pidiendo.",
+              "evidence": "Tres mensajes sencillos sobre estado o necesidad y una petición de ayuda.",
+              "number": 18,
+              "code": "A1-U18"
+            },
+            {
+              "title": "Nos vemos allí",
+              "can": "Invitar a una actividad conocida, aceptar o declinar brevemente y confirmar lugar, día y hora con apoyo.",
+              "game": "Invitación en piezas: reúne los datos que faltan para completar un encuentro.",
+              "evidence": "Invitación de tres o cuatro frases y confirmación oral de los datos.",
+              "number": 19,
+              "code": "A1-U19"
+            },
+            {
+              "title": "El clima también decide",
+              "can": "Comprender un reporte del tiempo muy sencillo y decir qué ropa o elementos necesitas con apoyo de imágenes.",
+              "game": "La maleta del día: selecciona objetos a partir de un reporte breve y explica tu elección con frases cortas.",
+              "evidence": "Selección de tres elementos y dos o tres frases comprensibles.",
+              "number": 20,
+              "code": "A1-U20"
+            }
+          ],
+          "number": 5,
+          "start_week": 17,
+          "end_week": 20
+        },
+        {
+          "title": "Tu mundo ya responde",
+          "goal": "Podrás combinar lo aprendido para enviar mensajes útiles, recibir a alguien y resolver varias tareas sencillas de una misma situación.",
+          "badge": "Ya puedo vivir mis primeras escenas en inglés",
+          "mindset": "Reconozco mi avance y elijo mi siguiente paso.",
+          "transfer": "Compara tu primer intento en otra habilidad con uno reciente. Describe una mejora observable y decide una práctica pequeña.",
+          "checkpoint": "Completa la misión final con escenas nuevas pero familiares y compara el resultado con tu primera grabación del semestre.",
+          "units": [
+            {
+              "title": "Tu mensaje llega",
+              "can": "Escribir un mensaje muy breve que comunique quién eres, dónde estás o a qué hora ocurre algo, con una plantilla.",
+              "game": "Mensajería con propósito: envía el dato que otro personaje necesita para continuar.",
+              "evidence": "Dos mensajes de tres o cuatro frases y una respuesta adecuada.",
+              "number": 21,
+              "code": "A1-U21"
+            },
+            {
+              "title": "Tu plan de bolsillo",
+              "can": "Reunir datos de un mapa, un horario y un precio para elegir una salida sencilla y decir sus datos principales.",
+              "game": "La tarde posible: arma una salida con opciones visibles y un presupuesto sencillo.",
+              "evidence": "Tarjeta con lugar, hora y costo, más una explicación breve.",
+              "number": 22,
+              "code": "A1-U22"
+            },
+            {
+              "title": "Anfitrión por un ratito",
+              "can": "Recibir a una persona, presentarle a alguien y mostrarle un lugar usando expresiones cortas y apoyo visual.",
+              "game": "La visita llegó: en parejas alternan los papeles de visitante y anfitrión.",
+              "evidence": "Escena de uno a dos minutos con ayuda y preguntas previsibles.",
+              "number": 23,
+              "code": "A1-U23"
+            },
+            {
+              "title": "Tu primer día en inglés",
+              "can": "Combinar presentación, lectura de datos, mensajes y peticiones sencillas para completar un recorrido guiado.",
+              "game": "Pasaporte desbloqueado: supera estaciones de contacto, orientación, compra y encuentro.",
+              "evidence": "Portafolio final con una interacción, una lectura, una escucha y un mensaje propio.",
+              "number": 24,
+              "code": "A1-U24"
+            }
+          ],
+          "number": 6,
+          "start_week": 21,
+          "end_week": 24
+        }
+      ],
+      "dimensions": [
+        [
+          "Entiendo lo que escucho",
+          "Reconoce datos esenciales en mensajes breves y lentos sobre personas, horas, lugares o necesidades; pide repetición cuando la necesita."
+        ],
+        [
+          "Encuentro información escrita",
+          "Localiza datos concretos en un menú, una agenda, una ficha o un aviso breve con apoyo visual."
+        ],
+        [
+          "Me hago entender al hablar",
+          "Comunica información personal y necesidades con expresiones simples; las pausas y errores no impiden comprender el mensaje principal."
+        ],
+        [
+          "Converso con otra persona",
+          "Pregunta y responde en intercambios muy breves con una persona colaboradora."
+        ],
+        [
+          "Escribo para lograr algo",
+          "Completa datos y redacta mensajes muy cortos que permiten al destinatario hacer algo concreto."
+        ],
+        [
+          "Me recupero cuando me bloqueo",
+          "Pide repetición o ayuda y confirma un dato para continuar el intercambio."
+        ]
+      ],
+      "final_title": "Pasaporte desbloqueado",
+      "final_story": "Una persona nueva llega a tu comunidad. Tu misión es ayudarle a dar sus primeros pasos mientras compartes algo de tu propia vida.",
+      "final_steps": [
+        [
+          "La bienvenida",
+          "Intercambia datos personales y completa una ficha a partir de lo que escuchas."
+        ],
+        [
+          "La ciudad te habla",
+          "Encuentra un lugar y extrae información de un aviso, mapa o precio."
+        ],
+        [
+          "Café de los encuentros",
+          "Realiza un pedido sencillo y responde a una pregunta previsible."
+        ],
+        [
+          "El mensaje necesario",
+          "Envía un mensaje breve con el lugar y la hora de un encuentro."
+        ],
+        [
+          "Mi mundo en una pantalla",
+          "Presenta personas, gustos o hábitos de tu vida con fotografías y frases cortas."
+        ]
+      ],
+      "final_outputs": "Una presentación breve con apoyo visual; un intercambio guiado de cinco o seis turnos; una ficha de escucha y lectura; y un mensaje de tres o cuatro frases. Las evidencias se recogen durante las tres clases de la unidad 24 y en el portal.",
+      "progression": "La revisión final determina si el desempeño A1 está suficientemente consolidado para iniciar A2.",
+      "standard_note": "Referencia de alcance: en A1 se priorizan necesidades inmediatas, información personal e intercambios breves con apoyo del interlocutor. Los nombres de módulos, misiones, evidencias y criterios operativos de este programa son una propuesta original para LANCELOT MET.",
+      "morning": "7:00–8:00 a. m.",
+      "night": "6:00–7:00 p. m.",
+      "saturday": "2:00–3:00 p. m."
+    },
+    {
+      "level": "B1",
+      "title": "Tu voz mueve cosas",
+      "tagline": "Cuenta lo que has vivido, explica lo que piensas y participa en lo que quieres hacer.",
+      "entry": "Llegas con una base A2 funcional. Un diagnóstico de conversación, escucha, lectura y escritura permite ajustar los apoyos iniciales.",
+      "exit": "Al cerrar el recorrido podrás desenvolverte con mayor autonomía en situaciones familiares, contar experiencias, explicar decisiones, resolver imprevistos cotidianos y participar en proyectos sencillos con otras personas.",
+      "support": "Se trabaja con asuntos familiares, habla clara y tiempo razonable para planear. Puedes pedir aclaraciones y reformular; la autonomía crece sin exigir una actuación propia de niveles superiores.",
+      "baseline": "Cuenta una experiencia breve, interpreta un mensaje cotidiano y escribe una solicitud sencilla. Conserva las muestras para comparar cómo conectas ideas y sostienes el intercambio al final.",
+      "practice": "Entre clases, realiza cuatro prácticas de 15 a 20 minutos por semana con recursos ya vistos: reconstruir una historia, escuchar para localizar lo esencial, redactar y revisar o grabar una explicación.",
+      "modules": [
+        {
+          "title": "Entra en la conversación",
+          "goal": "Podrás participar en conversaciones de temas familiares, compartir algo relevante de tu vida y recuperar el intercambio cuando aparezca una dificultad.",
+          "badge": "Ya puedo hacerme parte de la conversación",
+          "mindset": "Puedo avanzar con lo que tengo y completar lo que me falta.",
+          "transfer": "En otra habilidad, identifica una tarea que ya puedas resolver parcialmente y ensaya una estrategia para el punto que falta.",
+          "checkpoint": "Participa en una conversación de tres minutos: aporta información, haz preguntas de seguimiento y resuelve una aclaración.",
+          "units": [
+            {
+              "title": "Más allá de decir tu nombre",
+              "can": "Presentarte de manera significativa, hablar de intereses y experiencias cercanas y hacer preguntas para conocer mejor a otra persona.",
+              "game": "Conexiones improbables: encuentra una experiencia o un interés común con perfiles diferentes.",
+              "evidence": "Presentación de un minuto y conversación con tres preguntas de seguimiento.",
+              "number": 1,
+              "code": "B1-U01"
+            },
+            {
+              "title": "La vida que llevo y la que elijo",
+              "can": "Describir tu forma de vivir, comparar hábitos conocidos y explicar qué te funciona o qué quieres cambiar con razones sencillas.",
+              "game": "Dos vidas posibles: escucha testimonios y elige una rutina que encaje con una necesidad.",
+              "evidence": "Audio de 90 segundos y respuesta a dos preguntas de un compañero.",
+              "number": 2,
+              "code": "B1-U02"
+            },
+            {
+              "title": "Si no sale la palabra",
+              "can": "Explicar una idea con otras palabras, dar un ejemplo y pedir precisión para resolver un malentendido cotidiano.",
+              "game": "Mensaje reconstruido: el equipo debe recuperar una instrucción incompleta sin usar una palabra clave.",
+              "evidence": "Dos reformulaciones y un intercambio que termine con el significado confirmado.",
+              "number": 3,
+              "code": "B1-U03"
+            },
+            {
+              "title": "Lo que me importa",
+              "can": "Explicar una elección personal sobre estudio, trabajo o tiempo libre y responder preguntas sobre tus motivos.",
+              "game": "La decisión del personaje: relaciona prioridades y opciones y justifica una elección.",
+              "evidence": "Opinión breve con dos razones y una respuesta espontánea de seguimiento.",
+              "number": 4,
+              "code": "B1-U04"
+            }
+          ],
+          "number": 1,
+          "start_week": 1,
+          "end_week": 4
+        },
+        {
+          "title": "Historias que se quedan",
+          "goal": "Podrás narrar experiencias en un orden comprensible, transmitir reacciones y comprender la secuencia principal de historias claras.",
+          "badge": "Ya puedo darle forma a una historia",
+          "mindset": "Las ideas se sostienen mejor cuando encuentro cómo se conectan.",
+          "transfer": "Organiza un aprendizaje de otra área en una secuencia de situación, acción y resultado; luego explícalo con tus palabras.",
+          "checkpoint": "Publica una historia breve que permita reconocer qué ocurrió, en qué orden y por qué te importó; responde preguntas de la audiencia.",
+          "units": [
+            {
+              "title": "Ese día pasó algo",
+              "can": "Contar una experiencia con un inicio, una secuencia y un desenlace comprensibles, y mencionar cómo te sentiste.",
+              "game": "Historia en fragmentos: reconstruye lo ocurrido a partir de audios, imágenes y mensajes.",
+              "evidence": "Relato de dos minutos y una línea de tiempo de cinco momentos.",
+              "number": 5,
+              "code": "B1-U05"
+            },
+            {
+              "title": "Yo estaba allí",
+              "can": "Explicar qué ocurrió en un incidente cotidiano, distinguir información relevante y responder preguntas sobre los hechos.",
+              "game": "El objeto desaparecido: compara testimonios claros y reconstruye una versión posible.",
+              "evidence": "Reporte breve de un incidente simulado y respuestas a tres preguntas.",
+              "number": 6,
+              "code": "B1-U06"
+            },
+            {
+              "title": "Te recomiendo esta historia",
+              "can": "Contar lo esencial de una película, un juego o un relato conocido y explicar tu reacción sin necesitar reproducirlo todo.",
+              "game": "Club de recomendaciones: identifica qué historia encaja con los gustos de cada integrante.",
+              "evidence": "Reseña de 100 a 130 palabras y recomendación oral breve.",
+              "number": 7,
+              "code": "B1-U07"
+            },
+            {
+              "title": "Historias al aire",
+              "can": "Escuchar el hilo principal de una historia clara y crear una versión propia que otra persona pueda seguir.",
+              "game": "Radio LANCELOT: graba una historia y responde preguntas de tus oyentes.",
+              "evidence": "Audio de dos o tres minutos y comprobación de comprensión con un compañero.",
+              "number": 8,
+              "code": "B1-U08"
+            }
+          ],
+          "number": 2,
+          "start_week": 5,
+          "end_week": 8
+        },
+        {
+          "title": "Resuelve la jugada",
+          "goal": "Podrás explicar problemas cotidianos, comparar alternativas y acordar una solución sencilla cuando un plan cambia.",
+          "badge": "Ya puedo actuar cuando el plan cambia",
+          "mindset": "Un obstáculo me da información para ajustar mi estrategia.",
+          "transfer": "Frente a una dificultad de otro aprendizaje, describe qué pasó, qué probaste y qué alternativa vas a intentar.",
+          "checkpoint": "Resuelve en pareja un imprevisto de viaje o servicio: explica el problema, pregunta por alternativas y confirma la solución acordada.",
+          "units": [
+            {
+              "title": "Esto no era lo que pedí",
+              "can": "Explicar un problema con una compra o servicio, solicitar una solución con cortesía y comprobar lo que te ofrecen.",
+              "game": "Mesa de soluciones: atiende casos cotidianos con información diferente para cliente y servicio.",
+              "evidence": "Diálogo de reclamación sencilla y mensaje de confirmación.",
+              "number": 9,
+              "code": "B1-U09"
+            },
+            {
+              "title": "El plan cambió",
+              "can": "Comprender información clara sobre un cambio de viaje o actividad, preguntar por otra opción y explicar tu decisión.",
+              "game": "Ruta alterada: una noticia modifica el recorrido y el grupo debe elegir entre opciones disponibles.",
+              "evidence": "Nuevo itinerario breve y explicación de la alternativa elegida.",
+              "number": 10,
+              "code": "B1-U10"
+            },
+            {
+              "title": "Mi siguiente paso",
+              "can": "Explicar una meta cercana, anticipar una dificultad posible y describir un plan con una alternativa.",
+              "game": "Mapa de decisiones: elige acciones según situaciones posibles y explica sus consecuencias inmediatas.",
+              "evidence": "Plan personal de una página breve y conversación sobre un obstáculo.",
+              "number": 11,
+              "code": "B1-U11"
+            },
+            {
+              "title": "Pongámonos de acuerdo",
+              "can": "Expresar una preferencia, comprender otra y llegar a un acuerdo sencillo sobre una actividad compartida.",
+              "game": "La salida posible: combina restricciones de tiempo, presupuesto y gustos para acordar una opción.",
+              "evidence": "Conversación en equipo y mensaje con el acuerdo final.",
+              "number": 12,
+              "code": "B1-U12"
+            }
+          ],
+          "number": 3,
+          "start_week": 9,
+          "end_week": 12
+        },
+        {
+          "title": "Ideas que tienen peso",
+          "goal": "Podrás expresar puntos de vista sobre asuntos cercanos, sostenerlos con razones sencillas y responder a otras perspectivas.",
+          "badge": "Ya puedo explicar por qué pienso así",
+          "mindset": "Una razón se vuelve más clara cuando la acompaño de un ejemplo.",
+          "transfer": "Elige una decisión de otra área y explica qué eliges, por qué y qué ejemplo permite entender tu razón.",
+          "checkpoint": "Participa en un intercambio sobre un asunto familiar: presenta una idea, añade una razón y un ejemplo y responde respetuosamente.",
+          "units": [
+            {
+              "title": "Tengo una idea y una razón",
+              "can": "Expresar una opinión comprensible sobre un tema conocido y sostenerla con razones y ejemplos sencillos.",
+              "game": "El consejo del barrio: elige una propuesta práctica y explica por qué serviría.",
+              "evidence": "Intervención de 90 segundos y respuesta a una pregunta de la audiencia.",
+              "number": 13,
+              "code": "B1-U13"
+            },
+            {
+              "title": "Lo esencial entre tanto ruido",
+              "can": "Identificar las ideas principales de un texto o audio claro sobre un asunto conocido y compartir qué información te resulta útil.",
+              "game": "Radar de información: selecciona los datos que necesita una persona para tomar una decisión cotidiana.",
+              "evidence": "Resumen de cuatro o cinco ideas con referencia al mensaje original.",
+              "number": 14,
+              "code": "B1-U14"
+            },
+            {
+              "title": "Podemos pensar distinto",
+              "can": "Mostrar acuerdo o desacuerdo con cortesía, pedir una explicación y responder al punto principal de otra persona.",
+              "game": "La mesa de opciones: compara propuestas cercanas y encuentra un punto de coincidencia.",
+              "evidence": "Intercambio de dos o tres minutos y breve registro de acuerdos y diferencias.",
+              "number": 15,
+              "code": "B1-U15"
+            },
+            {
+              "title": "Un mensaje que logra algo",
+              "can": "Escribir una solicitud o propuesta clara, explicar su motivo y especificar qué respuesta necesitas.",
+              "game": "Bandeja de entrada: decide qué información falta y redacta el mensaje que permite avanzar.",
+              "evidence": "Correo de 120 a 150 palabras, revisado según su propósito y destinatario.",
+              "number": 16,
+              "code": "B1-U16"
+            }
+          ],
+          "number": 4,
+          "start_week": 13,
+          "end_week": 16
+        },
+        {
+          "title": "Hagamos que pase",
+          "goal": "Podrás colaborar en una tarea de objetivo claro, explicar pasos y contribuir a una decisión compartida con apoyo de información visible.",
+          "badge": "Ya puedo contribuir a un proyecto compartido",
+          "mindset": "Compruebo lo que entendí antes de dar el siguiente paso.",
+          "transfer": "En una tarea con otra persona, resume el acuerdo y confirma quién hará qué y para cuándo.",
+          "checkpoint": "Participa en el diseño de una actividad sencilla: explica una tarea, pide una aclaración y confirma un acuerdo del equipo.",
+          "units": [
+            {
+              "title": "Tu idea necesita compañía",
+              "can": "Presentar una actividad sencilla, proponer cómo colaborar y preguntar qué puede aportar cada integrante.",
+              "game": "Equipo en construcción: combina intereses y habilidades para una actividad de objetivo definido.",
+              "evidence": "Ficha de proyecto y conversación con distribución sencilla de aportes.",
+              "number": 17,
+              "code": "B1-U17"
+            },
+            {
+              "title": "Muéstrame cómo se hace",
+              "can": "Explicar los pasos de un proceso conocido y comprobar si la otra persona pudo seguir tus instrucciones.",
+              "game": "Manual a prueba: un compañero ejecuta tu explicación y te avisa dónde necesita una aclaración.",
+              "evidence": "Tutorial breve de cinco pasos y una versión mejorada después de probarlo.",
+              "number": 18,
+              "code": "B1-U18"
+            },
+            {
+              "title": "Escuchar también mueve ideas",
+              "can": "Hacer preguntas sencillas para conocer preferencias y resumir las respuestas que ayudan a una decisión del grupo.",
+              "game": "El equipo pregunta: recoge opiniones sobre dos o tres opciones concretas.",
+              "evidence": "Encuesta corta y resumen oral de los resultados principales.",
+              "number": 19,
+              "code": "B1-U19"
+            },
+            {
+              "title": "La prueba del mundo real",
+              "can": "Explicar cómo va una actividad compartida, describir una dificultad y proponer un ajuste sencillo.",
+              "game": "El evento cambió: una condición nueva exige revisar parte del plan y comunicar el acuerdo.",
+              "evidence": "Actualización del proyecto y mensaje del equipo con el cambio acordado.",
+              "number": 20,
+              "code": "B1-U20"
+            }
+          ],
+          "number": 5,
+          "start_week": 17,
+          "end_week": 20
+        },
+        {
+          "title": "Tu voz deja huella",
+          "goal": "Podrás integrar historias, información y opiniones para participar con mayor autonomía en situaciones personales, académicas o laborales familiares.",
+          "badge": "Ya puedo aportar mi voz a una situación real",
+          "mindset": "Reconozco qué estrategia me funcionó y decido dónde volver a usarla.",
+          "transfer": "Elige una estrategia que te ayudó este semestre y diseña una prueba pequeña para usarla en otro aprendizaje.",
+          "checkpoint": "Presenta una propuesta cercana a tu vida, responde preguntas y ayuda a otra persona a comprender la información necesaria para participar.",
+          "units": [
+            {
+              "title": "Una oportunidad para mí",
+              "can": "Hablar de experiencias y habilidades relevantes para una oportunidad concreta y responder preguntas previsibles en una entrevista sencilla.",
+              "game": "Encuentro de oportunidades: relaciona perfiles con actividades y realiza entrevistas de práctica.",
+              "evidence": "Perfil breve y entrevista simulada de tres minutos.",
+              "number": 21,
+              "code": "B1-U21"
+            },
+            {
+              "title": "Cuéntamelo, que yo lo explico",
+              "can": "Transmitir a otra persona la información principal de un aviso o mensaje claro y comprobar si comprendió qué debe hacer.",
+              "game": "Puente de información: tu compañero necesita datos de un recurso que solo tú puedes consultar.",
+              "evidence": "Nota con información esencial y explicación oral adaptada al destinatario.",
+              "number": 22,
+              "code": "B1-U22"
+            },
+            {
+              "title": "Tu idea encuentra equipo",
+              "can": "Presentar una propuesta sencilla, explicar sus beneficios y límites y responder preguntas de posibles participantes.",
+              "game": "La feria de ideas: cada equipo comparte una propuesta y recibe preguntas de otros grupos.",
+              "evidence": "Presentación de dos o tres minutos y respuestas a dos preguntas.",
+              "number": 23,
+              "code": "B1-U23"
+            },
+            {
+              "title": "El festival de tu voz",
+              "can": "Combinar una experiencia, un problema, una propuesta y un acuerdo en una tarea compartida sobre un tema familiar.",
+              "game": "Festival LANCELOT: convierte una idea en un plan comprensible y ayuda a que otros participen.",
+              "evidence": "Portafolio final con comprensión, relato, interacción, propuesta escrita y mediación.",
+              "number": 24,
+              "code": "B1-U24"
+            }
+          ],
+          "number": 6,
+          "start_week": 21,
+          "end_week": 24
+        }
+      ],
+      "dimensions": [
+        [
+          "Entiendo lo que escucho",
+          "Reconoce ideas principales y datos relevantes en mensajes claros sobre asuntos familiares, incluso cuando necesita alguna aclaración."
+        ],
+        [
+          "Encuentro información escrita",
+          "Localiza y relaciona información útil de textos claros para cumplir un propósito cotidiano."
+        ],
+        [
+          "Me hago entender al hablar",
+          "Conecta ideas para narrar, explicar o expresar una opinión con razones comprensibles, aunque haya pausas y errores."
+        ],
+        [
+          "Converso con otra persona",
+          "Sostiene un intercambio sobre temas familiares, hace preguntas de seguimiento y responde a lo que dice el interlocutor."
+        ],
+        [
+          "Escribo para lograr algo",
+          "Produce un texto conectado que permite comprender una experiencia, solicitud o propuesta y actuar sobre ella."
+        ],
+        [
+          "Me recupero cuando me bloqueo",
+          "Reformula, pide precisión y transmite información principal a otra persona para mantener el propósito compartido."
+        ]
+      ],
+      "final_title": "El festival de tu voz",
+      "final_story": "Tu equipo quiere realizar una actividad que mejore algo de su entorno: un club, una salida, una muestra o un pequeño evento. Debes ayudar a que otras personas comprendan la idea y puedan participar.",
+      "final_steps": [
+        [
+          "Una historia que importa",
+          "Cuenta una experiencia que explique por qué elegiste esa actividad."
+        ],
+        [
+          "La información que decide",
+          "Escucha un mensaje claro y consulta un texto para localizar condiciones relevantes."
+        ],
+        [
+          "El problema y la alternativa",
+          "Explica un imprevisto cotidiano y conversa sobre una solución posible."
+        ],
+        [
+          "La propuesta que llega",
+          "Escribe una invitación o propuesta conectada y transmite a otra persona la información que necesita."
+        ],
+        [
+          "Preguntas que hacen avanzar",
+          "Presenta el plan y responde preguntas, solicitando una aclaración cuando la necesites."
+        ]
+      ],
+      "final_outputs": "Un relato o presentación de dos o tres minutos; interacción con preguntas de seguimiento; lectura y escucha de materiales claros; una propuesta de 130 a 180 palabras; y una explicación breve para otra persona. Se recoge durante las tres clases de la unidad 24 y en el portal.",
+      "progression": "La revisión final determina si el desempeño B1 está suficientemente consolidado para iniciar B2.",
+      "standard_note": "Referencia de alcance: en B1 se priorizan asuntos familiares, experiencias, información principal, razones sencillas e interacción con creciente autonomía. Los nombres de módulos, misiones, evidencias y criterios operativos de este programa son una propuesta original para LANCELOT MET.",
+      "morning": "8:00–9:00 a. m.",
+      "night": "7:00–8:00 p. m.",
+      "saturday": "3:00–4:00 p. m."
+    }
+  ]
+}

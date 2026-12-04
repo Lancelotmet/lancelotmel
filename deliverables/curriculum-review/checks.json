@@ -1,0 +1,23 @@
+{
+  "base": "http://127.0.0.1:3017",
+  "checkedAt": "2026-12-04T12:31:37.140Z",
+  "checks": [
+    "360px A1: six modules, 24 units with all fields, mindsets, supports, final mission, downloads and all CTAs",
+    "360px B1: six modules, 24 units with all fields, mindsets, supports, final mission, downloads and all CTAs",
+    "360px: keyboard activation and visible focus",
+    "360px: real enrollment form receives B1 and attribution",
+    "390px A1: six modules, 24 units with all fields, mindsets, supports, final mission, downloads and all CTAs",
+    "390px B1: six modules, 24 units with all fields, mindsets, supports, final mission, downloads and all CTAs",
+    "390px: keyboard activation and visible focus",
+    "390px: real enrollment form receives B1 and attribution",
+    "768px A1: six modules, 24 units with all fields, mindsets, supports, final mission, downloads and all CTAs",
+    "768px B1: six modules, 24 units with all fields, mindsets, supports, final mission, downloads and all CTAs",
+    "768px: keyboard activation and visible focus",
+    "768px: real enrollment form receives B1 and attribution",
+    "1440px A1: six modules, 24 units with all fields, mindsets, supports, final mission, downloads and all CTAs",
+    "1440px B1: six modules, 24 units with all fields, mindsets, supports, final mission, downloads and all CTAs",
+    "1440px: keyboard activation and visible focus",
+    "1440px: real enrollment form receives B1 and attribution"
+  ],
+  "errors": []
+}

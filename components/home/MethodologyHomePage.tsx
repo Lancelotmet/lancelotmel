@@ -254,8 +254,7 @@ export function MethodologyHomePage() {
           <Link href="#empresas" onClick={close}>Empresas</Link>
           <Link href="#manifiesto" onClick={close}>Manifiesto</Link>
           <Link href="/filosofia" onClick={close}>Filosofía</Link>
-          <Link href={STUDENT_PORTAL} onClick={close}>Portal</Link>
-          <ButtonPrimary href={STUDENT_PORTAL}>Ingresar</ButtonPrimary>
+          <a className="home-button home-button-primary" href={STUDENT_PORTAL} onClick={close}>Ingresar <span aria-hidden="true">→</span></a>
         </div>
       </div>
     </nav>
@@ -269,7 +268,7 @@ export function MethodologyHomePage() {
           <p className="hero-lead">Aprender no es llenarse de información. Es descubrir capacidades, construir autonomía y transformar la relación con el conocimiento.</p>
           <div className="home-actions">
             <ButtonPrimary href="#contacto">Conocer</ButtonPrimary>
-            <ButtonSecondary href={STUDENT_PORTAL}>Entrar al portal</ButtonSecondary>
+            <ButtonSecondary href="#portal">Conocer el portal</ButtonSecondary>
           </div>
           <dl className="lti-proof-row" aria-label="Principios centrales">
             <div><dt>01</dt><dd>Metacognición activa</dd></div>
@@ -441,7 +440,7 @@ export function MethodologyHomePage() {
           <h2>Tus clases, tus materiales y tu avance, en un mismo lugar.</h2>
           <p>Si ya estás matriculado, entra con el correo de tu inscripción. Programa tus clases, consulta los enlaces de Meet, abre los materiales habilitados por asistencia, presenta tus exámenes y administra tus pagos.</p>
         </div>
-        <Link className="home-button home-button-primary" href={STUDENT_PORTAL}>Entrar al portal <b aria-hidden="true">→</b></Link>
+        <p>Abre tu cuenta desde <strong>Ingresar</strong>, en el menú principal.</p>
       </div>
     </section>
 
@@ -470,7 +469,7 @@ export function MethodologyHomePage() {
           <Link href="#empresas">Empresas</Link>
           <Link href="#manifiesto">Manifiesto</Link>
           <Link href="/filosofia">Filosofía</Link>
-          <Link href={STUDENT_PORTAL}>Portal</Link>
+          <Link href="#portal">El portal de alumnos</Link>
         </nav>
         <p>© 2026 LANCELOT. Todos los derechos reservados.</p>
       </div>

@@ -1,0 +1,1 @@
+export default function Loading(){return <main style={{minHeight:'100vh',background:'#0b0c12',color:'#e8cb95',display:'grid',placeItems:'center',fontFamily:'Arial'}}><p role="status">Preparando tu experiencia LANCELOT…</p></main>;}

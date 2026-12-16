@@ -15,12 +15,12 @@ export default function LoginPage() {
       </header>
       <main className="ac-container ac-login">
         <section className="ac-login-intro" aria-labelledby="login-heading">
-          <p className="ac-eyebrow">TU PORTAL ACADÉMICO · PROM2027</p>
+          <p className="ac-eyebrow">LANCELOT · ENGLISH SCREEN</p>
           <h1 id="login-heading">Tu inglés continúa aquí.</h1>
-          <p>Entra con el correo de tu matrícula para organizar tus clases y continuar tu aprendizaje con LANCELOT MET.</p>
+          <p>Entra con tu cuenta LANCELOT para explorar historias, escuchar conversaciones y practicar inglés a tu ritmo.</p>
           <ul className="ac-login-features">
             <li><strong>Agenda y clases en vivo</strong><span>Reserva tus sesiones y consulta el acceso a Google Meet desde 24 horas antes.</span></li>
-            <li><strong>Material, actividades y exámenes</strong><span>Encuentra los recursos habilitados por tu asistencia y tus evaluaciones.</span></li>
+            <li><strong>Inglés dentro de una historia</strong><span>Listening, grammar, conversación, lectura, vocabulario y misiones con el arte de Frecuencia Muerta.</span></li>
             <li><strong>Matrícula y pagos</strong><span>Consulta los períodos cubiertos y administra tu renovación automática.</span></li>
           </ul>
           <p className="ac-note">Desde el ser para el saber.</p>
@@ -28,7 +28,7 @@ export default function LoginPage() {
         <section className="ac-card ac-login-card" aria-labelledby="access-heading">
           <p className="ac-eyebrow">BIENVENIDO A LANCELOT MET</p>
           <h2 id="access-heading">Ingresa a tu cuenta.</h2>
-          <p>Usa el mismo correo con el que realizaste tu inscripción.</p>
+          <p>Usa el correo y la contraseña de tu cuenta.</p>
           <Suspense fallback={<p role="status">Preparando acceso…</p>}>
             <LoginClient />
           </Suspense>

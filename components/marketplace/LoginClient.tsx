@@ -23,7 +23,7 @@ export function LoginClient() {
     async function resume() {
       try {
         const { data: { user } } = await createSupabaseBrowserClient().auth.getUser();
-        if (mounted && academic && user?.email_confirmed_at) router.replace(destination);
+        if (mounted && academic && user?.email_confirmed_at) window.location.replace(destination);
       } catch { /* Keep the form available if the session check fails. */ }
     }
     void resume();
@@ -47,13 +47,15 @@ export function LoginClient() {
         const code = result.error.code;
         setStatus(code === 'invalid_credentials' ? 'El correo o la contraseña no coinciden. Revisa tus datos o recupera tu acceso.'
           : code === 'email_not_confirmed' ? 'Confirma tu correo con el enlace de acceso antes de ingresar.'
-          : 'No se pudo completar el acceso. Revisa tus datos e inténtalo nuevamente.');
+          : result.error.status === 0 || (result.error.status ?? 0) >= 500 ? 'El servicio de acceso no está disponible en este momento. Inténtalo de nuevo más tarde; no necesitas cambiar tu contraseña.'
+          : 'No se pudo completar el acceso. Inténtalo nuevamente o contacta al centro.');
         return;
       }
 
       if (academic || mode === "login") {
-        router.replace(destination);
-        router.refresh();
+        // Read the newly established cookie on a fresh server request, avoiding
+        // a previously prefetched anonymous redirect in the client router cache.
+        window.location.replace(destination);
         return;
       }
       setStatus("Cuenta creada. Revisa tu correo si la confirmación está activada.");

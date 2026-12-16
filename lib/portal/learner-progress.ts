@@ -1,4 +1,4 @@
-export type LearnerProgressKey = "grammar_play" | "spelling_lab";
+export type LearnerProgressKey = "grammar_play" | "spelling_lab" | "english_screen";
 
 const BUCKET = "learner-progress";
 
@@ -11,16 +11,21 @@ function config() {
 function objectPath(userId: string, key: LearnerProgressKey) { return `${userId}/${key}.json`; }
 function headers(secret: string, extra: HeadersInit = {}) { return { apikey: secret, authorization: `Bearer ${secret}`, ...extra }; }
 
-export async function readLearnerProgress(userId: string, key: LearnerProgressKey): Promise<unknown> {
+export async function readLearnerProgress(userId: string, key: LearnerProgressKey, strict = false): Promise<unknown> {
   const settings = config();
-  if (!settings) return null;
+  if (!settings) { if(strict) throw new Error('Progress persistence is not configured.'); return null; }
   try {
-    const response = await fetch(`${settings.url}/storage/v1/object/${BUCKET}/${objectPath(userId, key)}`, { headers: headers(settings.secret) });
+    const response = await fetch(`${settings.url}/storage/v1/object/${BUCKET}/${objectPath(userId, key)}`, { headers: headers(settings.secret), cache:'no-store' });
     if (response.status === 404) return null;
-    if (!response.ok) return null;
+    if (!response.ok) {
+      const error = await response.json().catch(()=>null);
+      if (String(error?.statusCode)==='404' || error?.error==='not_found') return null;
+      if (strict) throw new Error('Could not load learner progress.');
+      return null;
+    }
     const payload = await response.json() as { progress?: unknown };
     return payload.progress ?? null;
-  } catch { return null; }
+  } catch(error) { if(strict) throw error; return null; }
 }
 
 export async function saveLearnerProgress(userId: string, key: LearnerProgressKey, progress: unknown) {

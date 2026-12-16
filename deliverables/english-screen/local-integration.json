@@ -1,0 +1,14 @@
+{
+  "base": "http://127.0.0.1:3031",
+  "login": true,
+  "anonymousRedirect": true,
+  "authenticatedCatalogue": true,
+  "unauthorizedSaveRejected": true,
+  "invalidKeyRejected": true,
+  "privateProgressSaved": true,
+  "ownerChosenFromVerifiedToken": true,
+  "progressLoadedOnReturn": true,
+  "publicProgressBlocked": true,
+  "academicDashboard": true,
+  "originalProgressRestored": true
+}

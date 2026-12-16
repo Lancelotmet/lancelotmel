@@ -1,7 +1,8 @@
 import { NextRequest, NextResponse } from "next/server";
 import { LearnerProgressKey, saveLearnerProgress } from "@/lib/portal/learner-progress";
+import {parseProgress} from '@/lib/stream/content';
 
-const validKeys = new Set<LearnerProgressKey>(["grammar_play", "spelling_lab"]);
+const validKeys = new Set<LearnerProgressKey>(["grammar_play", "spelling_lab", "english_screen"]);
 
 export async function POST(request: NextRequest) {
   const authorization = request.headers.get("authorization");
@@ -15,7 +16,7 @@ export async function POST(request: NextRequest) {
     if (!userResponse.ok) return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
     const user = await userResponse.json() as { id?: string };
     if (!user.id) return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
-    await saveLearnerProgress(user.id, body.key, body.progress);
+    await saveLearnerProgress(user.id, body.key, body.key==='english_screen'?parseProgress(body.progress):body.progress);
     return NextResponse.json({ ok: true });
   } catch {
     return NextResponse.json({ error: "Could not save progress" }, { status: 500 });

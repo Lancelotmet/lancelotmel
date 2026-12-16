@@ -1,0 +1,36 @@
+{
+  "legacyGateVerified": true,
+  "base": "http://127.0.0.1:3031",
+  "verifiedAt": "2026-12-16T21:13:24.975Z",
+  "unauthenticatedSaveRejected": true,
+  "engines": [
+    {
+      "engine": "pairs",
+      "lessonGateResumeCompletedAndReset": true
+    },
+    {
+      "engine": "order",
+      "lessonGateResumeCompletedAndReset": true
+    },
+    {
+      "engine": "repair",
+      "lessonGateResumeCompletedAndReset": true
+    },
+    {
+      "engine": "sort",
+      "lessonGateResumeCompletedAndReset": true
+    },
+    {
+      "engine": "dialogue",
+      "lessonGateResumeCompletedAndReset": true
+    },
+    {
+      "engine": "evidence",
+      "lessonGateResumeCompletedAndReset": true
+    },
+    {
+      "engine": "listening",
+      "lessonGateResumeCompletedAndReset": true
+    }
+  ]
+}

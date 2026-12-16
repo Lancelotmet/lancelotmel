@@ -7,7 +7,7 @@ import {useLessonAudio} from './useLessonAudio';
 import s from './screen.module.css';
 type Progress=ScreenProgress['episodes'][string];
 export default function ArcadePlayer({mission:m,state,onProgress,onRestart,onClose,onNext}:{mission:ArcadeMission;state?:Progress;onProgress:(patch:Partial<Progress>)=>void;onRestart:()=>void;onClose:()=>void;onNext:()=>void}){
- const [started,setStarted]=useState(!!state?.solved.length),[solved,setSolved]=useState(state?.solved||[]),[index,setIndex]=useState(()=>{const next=m.tasks.findIndex((_,i)=>!state?.solved.includes(i));return next<0?0:next;}),[picked,setPicked]=useState<number|null>(null),[pieces,setPieces]=useState<number[]>([]),[feedback,setFeedback]=useState(''),[correct,setCorrect]=useState(false),[hint,setHint]=useState(false),[revealed,setRevealed]=useState(false),[heard,setHeard]=useState(false),[speed,setSpeed]=useState('1');
+ const [started,setStarted]=useState(true),[solved,setSolved]=useState(state?.solved||[]),[index,setIndex]=useState(()=>{const next=m.tasks.findIndex((_,i)=>!state?.solved.includes(i));return next<0?0:next;}),[picked,setPicked]=useState<number|null>(null),[pieces,setPieces]=useState<number[]>([]),[feedback,setFeedback]=useState(''),[correct,setCorrect]=useState(false),[hint,setHint]=useState(false),[revealed,setRevealed]=useState(false),[heard,setHeard]=useState(false),[speed,setSpeed]=useState('1');
  const audio=useLessonAudio(),heading=useRef<HTMLHeadingElement>(null),board=useRef<HTMLElement>(null),engine=engines[m.engine],task=m.tasks[index],complete=solved.length===m.tasks.length;
  const original=task.audio?episodes.find(e=>e.id===task.audio![0])?.lines[task.audio[1]]:undefined;
  const clip=task.audio?clipForLine(task.audio[0],task.audio[1]):undefined;

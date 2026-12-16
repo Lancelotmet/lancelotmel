@@ -7,3 +7,5 @@ export const arcadeUrl=url(compile('lib/stream/arcade.ts'));
 export const contentUrl=url(compile('lib/stream/content.ts').replace("'./arcade'",JSON.stringify(arcadeUrl)));
 export const practiceUrl=url(compile('lib/stream/practice.ts').replace("'./content'",JSON.stringify(contentUrl)));
 export const arcade=await import(arcadeUrl),content=await import(contentUrl),practice=await import(practiceUrl);
+
+export const lessons=await import(url(compile('lib/stream/lessons.ts')));

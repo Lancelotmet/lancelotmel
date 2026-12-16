@@ -11,7 +11,7 @@ export async function POST(request: NextRequest) {
   if (!authorization || !url || !key) return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
   try {
     const body = await request.json() as { key?: LearnerProgressKey; progress?: unknown };
-    if (!body.key || !validKeys.has(body.key) || JSON.stringify(body.progress ?? null).length > 150_000) return NextResponse.json({ error: "Invalid progress payload" }, { status: 400 });
+    if (!body.key || !validKeys.has(body.key) || JSON.stringify(body.progress ?? null).length > (body.key === "english_screen" ? 512_000 : 150_000)) return NextResponse.json({ error: "Invalid progress payload" }, { status: 400 });
     const userResponse = await fetch(`${url}/auth/v1/user`, { headers: { apikey: key, authorization } });
     if (!userResponse.ok) return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
     const user = await userResponse.json() as { id?: string };

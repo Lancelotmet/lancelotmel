@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {content,lessons,practice} from '../scripts/load-stream-modules.mjs';
 
 test('Every catalogue experience teaches meaning, structure, bilingual examples and recap before practice',()=>{
- assert.equal(content.catalogue.length,54);
+ assert.equal(content.catalogue.length,110);
  for(const entry of content.catalogue){
   const lesson=lessons.lessonFor(entry,content.episodes);
   assert.ok(lesson.intro.length>55,entry.id+' explanation');
@@ -12,7 +12,7 @@ test('Every catalogue experience teaches meaning, structure, bilingual examples 
   for(const example of lesson.examples){assert.ok(example.en.trim().split(/\s+/).length>=2,entry.id);assert.ok(example.es.trim().length>5,entry.id);assert.ok(example.note.length>25,entry.id);}
   assert.ok(lesson.tips.length>=2);
   if(entry.engine==='pairs')assert.deepEqual(lesson.words,entry.tasks.map(t=>({en:t.prompt,es:t.answer})));
-  if(entry.engine==='listening')assert.ok(lesson.examples.every(e=>e.episode&&Number.isInteger(e.line)));
+  if(entry.engine==='listening'&&entry.tasks[0].audio)assert.ok(lesson.examples.every(e=>e.episode&&Number.isInteger(e.line)));
  }
 });
 test('Chapters must be covered in order; reviewing does not skip ahead or remove progress',()=>{

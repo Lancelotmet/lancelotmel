@@ -1,6 +1,8 @@
+import {advancedMissions} from './advanced';
+import type {Lesson} from './lessons';
 export type Engine = 'pairs'|'order'|'repair'|'sort'|'dialogue'|'evidence'|'listening';
-export type Task = {prompt:string;answer:string;why:string;hint:string;options?:string[];tokens?:string[];errorIndex?:number;source?:string[];audio?:[string,number]};
-export type ArcadeMission = {id:string;title:string;subtitle:string;skill:'Game';topic:string;level:'A1'|'A2'|'B1';minutes:number;image:string;color:string;objective:string;context:string;engine:Engine;tasks:Task[]};
+export type Task = {prompt:string;answer:string;why:string;hint:string;options?:string[];tokens?:string[];errorIndex?:number;source?:string[];audio?:[string,number];spoken?:{speaker:string;en:string;es:string}[]};
+export type ArcadeMission = {id:string;title:string;subtitle:string;skill:'Game';topic:string;level:'A1'|'A2'|'B1'|'B2'|'C1';minutes:number;image:string;color:string;objective:string;context:string;engine:Engine;tasks:Task[];lesson?:Lesson;transfer?:{prompt:string;model:string;checklist:string[]}};
 export const engines:Record<Engine,{name:string;icon:string;instruction:string;goal:string}>={
  pairs:{name:'Conecta palabras',icon:'↔',instruction:'Elige una palabra en inglés y luego su significado. Las parejas correctas quedan conectadas; puedes volver a intentar las demás.',goal:'Relacionar vocabulario con su significado.'},
  order:{name:'Construye la señal',icon:'▤',instruction:'Toca las piezas para construir una frase. Toca una pieza colocada para devolverla. Comprueba antes de transmitir.',goal:'Ordenar las partes de una frase en inglés.'},
@@ -120,6 +122,7 @@ export const arcadeMissions:ArcadeMission[]=[
  [0,'La radio funcionaba antes de la tormenta.',['La radio dejó de funcionar antes de la tormenta.','La radio empezó a funcionar durante la tormenta.'],'Worked before the storm sitúa el funcionamiento antes de la tormenta.'],[1,'Las luces fallaron, pero la batería estaba llena.',['La batería estaba vacía y por eso fallaron las luces.','Las luces funcionaban aunque no había batería.'],'Although introduce un contraste: fallaron las luces, se mantuvo llena la batería.'],[2,'Encontraron un cable roto afuera.',['Repararon una batería adentro.','Encontraron una radio nueva afuera.'],'Found a broken cable outside identifica objeto, estado y lugar.'],[3,'La señal regresó después de que el equipo reparó el cable.',['La señal volvió antes de cualquier reparación.','El equipo reparó el cable, pero la señal no volvió.'],'Repaired it and the signal returned conecta la reparación con el regreso de la señal.']])),
  mission('listening',5,'Radar: permiso para pasar','Listening · condiciones y obligación','Distingue condición, hecho, obligación y permiso en la ruta de medianoche.',listen('midnight-route',[
  [0,'Si el puente está cerrado, hay que tomar el túnel.',['Siempre hay que cruzar el puente.','Está prohibido usar el túnel.'],'If introduce la condición; take the tunnel indica la acción.'],[1,'El puente está cerrado esta noche.',['El puente abrirá en cinco minutos.','El puente está abierto toda la noche.'],'Is closed tonight expresa un hecho de esta noche.'],[2,'Es obligatorio mostrar el pase en la entrada.',['Es opcional comprar una radio.','Está prohibido mostrar el pase.'],'Must show expresa obligación.'],[3,'Se puede entrar después de la revisión del guardia.',['Se puede entrar antes de la revisión.','Se puede entrar sin pase.'],'Can enter da permiso; after the guard checks it fija la condición temporal.']]))
+,...advancedMissions
 ];
 
 export const taskCount=(entry:{tasks:Task[]}|{questions:unknown[]})=>'tasks'in entry?entry.tasks.length:entry.questions.length;

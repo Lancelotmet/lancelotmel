@@ -2,10 +2,11 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {arcade,content,practice} from '../scripts/load-stream-modules.mjs';
-const {arcadeMissions:missions,engines,attemptMission,shuffledIndices}=arcade;
+const {arcadeMissions:allMissions,engines,attemptMission,shuffledIndices}=arcade;
 const {catalogue,episodes,parseProgress}=content;
+const missions=allMissions.filter(m=>m.id.startsWith("arcade-"));
 test('42 distinct missions cover seven mechanics and all levels, with 204 authored tasks',()=>{
- assert.equal(missions.length,42);assert.equal(catalogue.length,54);assert.equal(new Set(catalogue.map(m=>m.id)).size,54);assert.equal(new Set(missions.map(m=>m.title)).size,42);
+ assert.equal(missions.length,42);assert.equal(catalogue.length,110);assert.equal(new Set(catalogue.map(m=>m.id)).size,110);assert.equal(new Set(missions.map(m=>m.title)).size,42);
  assert.equal(missions.reduce((n,m)=>n+m.tasks.length,0),204);
  for(const engine of Object.keys(engines))for(const level of ['A1','A2','B1'])assert.equal(missions.filter(m=>m.engine===engine&&m.level===level).length,2);
  for(const m of missions){assert.ok(fs.existsSync('public'+m.image));assert.ok(m.context.length>35);assert.ok(m.objective.length>30);assert.ok(engines[m.engine].instruction.length>70);for(const t of m.tasks){assert.ok(t.why.length>20);assert.ok(t.hint.length>20);assert.ok(t.answer);if(t.options){assert.equal(new Set(t.options).size,t.options.length);assert.ok(t.options.includes(t.answer));}if(m.engine==='order')assert.equal(t.tokens.join(' '),t.answer);if(m.engine==='repair'){assert.ok(t.errorIndex>=0&&t.errorIndex<t.tokens.length);assert.notEqual(t.tokens[t.errorIndex],t.answer);}if(m.engine==='evidence')assert.ok(t.source[Number(t.answer)]);}}

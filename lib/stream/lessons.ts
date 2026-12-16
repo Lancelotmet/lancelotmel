@@ -84,6 +84,7 @@ const topics:Record<string,Topic>={
 };
 
 export function lessonFor(entry:CatalogueEntry,originals:Episode[]):Lesson {
+ if('engine'in entry&&entry.lesson)return entry.lesson;
  const source='engine'in entry&&entry.engine==='listening'?originals.find(e=>e.id===entry.tasks[0].audio?.[0]):!('engine'in entry)?entry:undefined;
  if(source){
   const words=new Map<string,string>();

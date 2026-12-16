@@ -1,0 +1,92 @@
+{
+  "legacyGateVerified": true,
+  "base": "http://127.0.0.1:3031",
+  "verifiedAt": "2026-12-16T23:46:14.100Z",
+  "unauthenticatedSaveRejected": true,
+  "engines": [
+    {
+      "level": "B2",
+      "engine": "pairs",
+      "draftPersistsAndResets": true,
+      "lessonGateResumeCompletedAndReset": true
+    },
+    {
+      "level": "B2",
+      "engine": "order",
+      "draftPersistsAndResets": true,
+      "lessonGateResumeCompletedAndReset": true
+    },
+    {
+      "level": "B2",
+      "engine": "repair",
+      "draftPersistsAndResets": true,
+      "lessonGateResumeCompletedAndReset": true
+    },
+    {
+      "level": "B2",
+      "engine": "sort",
+      "draftPersistsAndResets": true,
+      "lessonGateResumeCompletedAndReset": true
+    },
+    {
+      "level": "B2",
+      "engine": "dialogue",
+      "draftPersistsAndResets": true,
+      "lessonGateResumeCompletedAndReset": true
+    },
+    {
+      "level": "B2",
+      "engine": "evidence",
+      "draftPersistsAndResets": true,
+      "lessonGateResumeCompletedAndReset": true
+    },
+    {
+      "level": "B2",
+      "engine": "listening",
+      "draftPersistsAndResets": true,
+      "lessonGateResumeCompletedAndReset": true
+    },
+    {
+      "level": "C1",
+      "engine": "pairs",
+      "draftPersistsAndResets": true,
+      "lessonGateResumeCompletedAndReset": true
+    },
+    {
+      "level": "C1",
+      "engine": "order",
+      "draftPersistsAndResets": true,
+      "lessonGateResumeCompletedAndReset": true
+    },
+    {
+      "level": "C1",
+      "engine": "repair",
+      "draftPersistsAndResets": true,
+      "lessonGateResumeCompletedAndReset": true
+    },
+    {
+      "level": "C1",
+      "engine": "sort",
+      "draftPersistsAndResets": true,
+      "lessonGateResumeCompletedAndReset": true
+    },
+    {
+      "level": "C1",
+      "engine": "dialogue",
+      "draftPersistsAndResets": true,
+      "lessonGateResumeCompletedAndReset": true
+    },
+    {
+      "level": "C1",
+      "engine": "evidence",
+      "draftPersistsAndResets": true,
+      "lessonGateResumeCompletedAndReset": true
+    },
+    {
+      "level": "C1",
+      "engine": "listening",
+      "draftPersistsAndResets": true,
+      "lessonGateResumeCompletedAndReset": true
+    }
+  ]
+}

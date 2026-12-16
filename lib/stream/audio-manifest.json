@@ -1,0 +1,1638 @@
+{
+  "version": 1,
+  "voices": {
+    "vera": {
+      "name": "Chelsey - Friendly & Casual",
+      "kind": "recorded",
+      "voiceId": "69b871e5770542cba2312098d46f7718",
+      "speakers": [
+        "Vera"
+      ],
+      "duration": 29.194739229024943
+    },
+    "nico": {
+      "name": "Calm Carlos",
+      "kind": "recorded",
+      "voiceId": "3b2a59d6edb54e79a40b29726a12d1c3",
+      "speakers": [
+        "Nico"
+      ],
+      "duration": 25.81113378684807
+    },
+    "control": {
+      "name": "English voice available on the device",
+      "kind": "browser",
+      "speakers": [
+        "Control",
+        "Estación"
+      ]
+    },
+    "narrator": {
+      "name": "Cecily - Warm & Friendly",
+      "kind": "recorded",
+      "voiceId": "41f17b4ebd334ac99a91c2aada5f86d7",
+      "speakers": [
+        "La nota",
+        "Informe"
+      ],
+      "duration": 16.198072562358277
+    }
+  },
+  "clips": {
+    "first-signal-1": {
+      "src": "/stream/audio/vera.wav",
+      "voice": "vera",
+      "speaker": "Vera",
+      "text": "Yes, I am at the station.",
+      "from": 0.196,
+      "to": 1.751,
+      "words": [
+        {
+          "text": "Yes,",
+          "start": 0.256,
+          "end": 0.469
+        },
+        {
+          "text": "I",
+          "start": 0.768,
+          "end": 0.9387
+        },
+        {
+          "text": "am",
+          "start": 0.981,
+          "end": 1.195
+        },
+        {
+          "text": "at",
+          "start": 1.237,
+          "end": 1.28
+        },
+        {
+          "text": "the",
+          "start": 1.323,
+          "end": 1.408
+        },
+        {
+          "text": "station.",
+          "start": 1.451,
+          "end": 1.621
+        }
+      ]
+    },
+    "first-signal-3": {
+      "src": "/stream/audio/vera.wav",
+      "voice": "vera",
+      "speaker": "Vera",
+      "text": "The map is on the desk.",
+      "from": 2.201,
+      "to": 3.501,
+      "words": [
+        {
+          "text": "The",
+          "start": 2.261,
+          "end": 2.389
+        },
+        {
+          "text": "map",
+          "start": 2.432,
+          "end": 2.6027
+        },
+        {
+          "text": "is",
+          "start": 2.688,
+          "end": 2.773
+        },
+        {
+          "text": "on",
+          "start": 2.816,
+          "end": 2.901
+        },
+        {
+          "text": "the",
+          "start": 2.944,
+          "end": 3.029
+        },
+        {
+          "text": "desk.",
+          "start": 3.072,
+          "end": 3.371
+        }
+      ]
+    },
+    "who-is-there-0": {
+      "src": "/stream/audio/vera.wav",
+      "voice": "vera",
+      "speaker": "Vera",
+      "text": "Hi, I am Vera.",
+      "from": 3.78,
+      "to": 4.951,
+      "words": [
+        {
+          "text": "Hi,",
+          "start": 3.84,
+          "end": 4.053
+        },
+        {
+          "text": "I",
+          "start": 4.352,
+          "end": 4.523
+        },
+        {
+          "text": "am",
+          "start": 4.565,
+          "end": 4.608
+        },
+        {
+          "text": "Vera.",
+          "start": 4.693,
+          "end": 4.821
+        }
+      ]
+    },
+    "who-is-there-2": {
+      "src": "/stream/audio/vera.wav",
+      "voice": "vera",
+      "speaker": "Vera",
+      "text": "Are you the new reporter?",
+      "from": 5.316000000000001,
+      "to": 6.317,
+      "words": [
+        {
+          "text": "Are",
+          "start": 5.376,
+          "end": 5.504
+        },
+        {
+          "text": "you",
+          "start": 5.547,
+          "end": 5.632
+        },
+        {
+          "text": "the",
+          "start": 5.675,
+          "end": 5.717
+        },
+        {
+          "text": "new",
+          "start": 5.76,
+          "end": 5.845
+        },
+        {
+          "text": "reporter?",
+          "start": 5.888,
+          "end": 6.187
+        }
+      ]
+    },
+    "identity-code-1": {
+      "src": "/stream/audio/vera.wav",
+      "voice": "vera",
+      "speaker": "Vera",
+      "text": "She is our editor.",
+      "from": 6.852,
+      "to": 7.639,
+      "words": [
+        {
+          "text": "She",
+          "start": 6.912,
+          "end": 7.083
+        },
+        {
+          "text": "is",
+          "start": 7.125,
+          "end": 7.168
+        },
+        {
+          "text": "our",
+          "start": 7.211,
+          "end": 7.3387
+        },
+        {
+          "text": "editor.",
+          "start": 7.381,
+          "end": 7.509
+        }
+      ]
+    },
+    "identity-code-3": {
+      "src": "/stream/audio/vera.wav",
+      "voice": "vera",
+      "speaker": "Vera",
+      "text": "The radio is not ready.",
+      "from": 8.046999999999999,
+      "to": 9.218,
+      "words": [
+        {
+          "text": "The",
+          "start": 8.107,
+          "end": 8.2347
+        },
+        {
+          "text": "radio",
+          "start": 8.277,
+          "end": 8.533
+        },
+        {
+          "text": "is",
+          "start": 8.619,
+          "end": 8.661
+        },
+        {
+          "text": "not",
+          "start": 8.747,
+          "end": 8.8747
+        },
+        {
+          "text": "ready.",
+          "start": 8.917,
+          "end": 9.088
+        }
+      ]
+    },
+    "city-objects-0": {
+      "src": "/stream/audio/vera.wav",
+      "voice": "vera",
+      "speaker": "Vera",
+      "text": "The shop is on the corner.",
+      "from": 9.369,
+      "to": 10.498000000000001,
+      "words": [
+        {
+          "text": "The",
+          "start": 9.429,
+          "end": 9.5147
+        },
+        {
+          "text": "shop",
+          "start": 9.557,
+          "end": 9.771
+        },
+        {
+          "text": "is",
+          "start": 9.856,
+          "end": 9.899
+        },
+        {
+          "text": "on",
+          "start": 9.941,
+          "end": 10.027
+        },
+        {
+          "text": "the",
+          "start": 10.069,
+          "end": 10.1547
+        },
+        {
+          "text": "corner.",
+          "start": 10.197,
+          "end": 10.368
+        }
+      ]
+    },
+    "city-objects-2": {
+      "src": "/stream/audio/vera.wav",
+      "voice": "vera",
+      "speaker": "Vera",
+      "text": "The window is open.",
+      "from": 10.735,
+      "to": 11.65,
+      "words": [
+        {
+          "text": "The",
+          "start": 10.795,
+          "end": 10.9227
+        },
+        {
+          "text": "window",
+          "start": 10.965,
+          "end": 11.0507
+        },
+        {
+          "text": "is",
+          "start": 11.264,
+          "end": 11.3067
+        },
+        {
+          "text": "open.",
+          "start": 11.349,
+          "end": 11.52
+        }
+      ]
+    },
+    "last-train-1": {
+      "src": "/stream/audio/vera.wav",
+      "voice": "vera",
+      "speaker": "Vera",
+      "text": "Does it stop near the bridge?",
+      "from": 12.014999999999999,
+      "to": 13.229000000000001,
+      "words": [
+        {
+          "text": "Does",
+          "start": 12.075,
+          "end": 12.203
+        },
+        {
+          "text": "it",
+          "start": 12.245,
+          "end": 12.3307
+        },
+        {
+          "text": "stop",
+          "start": 12.373,
+          "end": 12.5867
+        },
+        {
+          "text": "near",
+          "start": 12.672,
+          "end": 12.757
+        },
+        {
+          "text": "the",
+          "start": 12.8,
+          "end": 12.885
+        },
+        {
+          "text": "bridge?",
+          "start": 12.928,
+          "end": 13.099
+        }
+      ]
+    },
+    "ask-for-help-1": {
+      "src": "/stream/audio/vera.wav",
+      "voice": "vera",
+      "speaker": "Vera",
+      "text": "Of course. What do you need?",
+      "from": 13.679,
+      "to": 15.181000000000001,
+      "words": [
+        {
+          "text": "Of",
+          "start": 13.739,
+          "end": 13.781
+        },
+        {
+          "text": "course.",
+          "start": 13.824,
+          "end": 14.037
+        },
+        {
+          "text": "What",
+          "start": 14.496,
+          "end": 14.709
+        },
+        {
+          "text": "do",
+          "start": 14.752,
+          "end": 14.795
+        },
+        {
+          "text": "you",
+          "start": 14.837,
+          "end": 14.88
+        },
+        {
+          "text": "need?",
+          "start": 14.923,
+          "end": 15.051
+        }
+      ]
+    },
+    "ask-for-help-3": {
+      "src": "/stream/audio/vera.wav",
+      "voice": "vera",
+      "speaker": "Vera",
+      "text": "Go straight and turn left.",
+      "from": 15.545,
+      "to": 17.058,
+      "words": [
+        {
+          "text": "Go",
+          "start": 15.605,
+          "end": 15.776
+        },
+        {
+          "text": "straight",
+          "start": 15.819,
+          "end": 16.16
+        },
+        {
+          "text": "and",
+          "start": 16.331,
+          "end": 16.416
+        },
+        {
+          "text": "turn",
+          "start": 16.459,
+          "end": 16.629
+        },
+        {
+          "text": "left.",
+          "start": 16.715,
+          "end": 16.928
+        }
+      ]
+    },
+    "what-happened-0": {
+      "src": "/stream/audio/vera.wav",
+      "voice": "vera",
+      "speaker": "Vera",
+      "text": "I found the message yesterday.",
+      "from": 17.508000000000003,
+      "to": 18.637,
+      "words": [
+        {
+          "text": "I",
+          "start": 17.568,
+          "end": 17.653
+        },
+        {
+          "text": "found",
+          "start": 17.696,
+          "end": 17.8667
+        },
+        {
+          "text": "the",
+          "start": 17.909,
+          "end": 17.9947
+        },
+        {
+          "text": "message",
+          "start": 18.037,
+          "end": 18.1227
+        },
+        {
+          "text": "yesterday.",
+          "start": 18.293,
+          "end": 18.507
+        }
+      ]
+    },
+    "what-happened-2": {
+      "src": "/stream/audio/vera.wav",
+      "voice": "vera",
+      "speaker": "Vera",
+      "text": "Yes, but they did not answer.",
+      "from": 19.172,
+      "to": 20.642,
+      "words": [
+        {
+          "text": "Yes,",
+          "start": 19.232,
+          "end": 19.445
+        },
+        {
+          "text": "but",
+          "start": 19.744,
+          "end": 19.872
+        },
+        {
+          "text": "they",
+          "start": 19.915,
+          "end": 20
+        },
+        {
+          "text": "did",
+          "start": 20.043,
+          "end": 20.128
+        },
+        {
+          "text": "not",
+          "start": 20.171,
+          "end": 20.341
+        },
+        {
+          "text": "answer.",
+          "start": 20.384,
+          "end": 20.512
+        }
+      ]
+    },
+    "newsroom-map-1": {
+      "src": "/stream/audio/vera.wav",
+      "voice": "vera",
+      "speaker": "Vera",
+      "text": "The chair is near the desk.",
+      "from": 21.135,
+      "to": 22.519,
+      "words": [
+        {
+          "text": "The",
+          "start": 21.195,
+          "end": 21.28
+        },
+        {
+          "text": "chair",
+          "start": 21.323,
+          "end": 21.536
+        },
+        {
+          "text": "is",
+          "start": 21.664,
+          "end": 21.749
+        },
+        {
+          "text": "near",
+          "start": 21.792,
+          "end": 21.92
+        },
+        {
+          "text": "the",
+          "start": 21.963,
+          "end": 22.048
+        },
+        {
+          "text": "desk.",
+          "start": 22.091,
+          "end": 22.389
+        }
+      ]
+    },
+    "newsroom-map-3": {
+      "src": "/stream/audio/vera.wav",
+      "voice": "vera",
+      "speaker": "Vera",
+      "text": "The papers are on the desk.",
+      "from": 22.917,
+      "to": 24.301,
+      "words": [
+        {
+          "text": "The",
+          "start": 22.977,
+          "end": 23.1048
+        },
+        {
+          "text": "papers",
+          "start": 23.147,
+          "end": 23.446
+        },
+        {
+          "text": "are",
+          "start": 23.531,
+          "end": 23.574
+        },
+        {
+          "text": "on",
+          "start": 23.617,
+          "end": 23.745
+        },
+        {
+          "text": "the",
+          "start": 23.787,
+          "end": 23.83
+        },
+        {
+          "text": "desk.",
+          "start": 23.873,
+          "end": 24.171
+        }
+      ]
+    },
+    "midnight-route-0": {
+      "src": "/stream/audio/vera.wav",
+      "voice": "vera",
+      "speaker": "Vera",
+      "text": "If the bridge is closed, take the tunnel.",
+      "from": 24.538,
+      "to": 26.648,
+      "words": [
+        {
+          "text": "If",
+          "start": 24.598,
+          "end": 24.726
+        },
+        {
+          "text": "the",
+          "start": 24.769,
+          "end": 24.854
+        },
+        {
+          "text": "bridge",
+          "start": 24.897,
+          "end": 25.067
+        },
+        {
+          "text": "is",
+          "start": 25.11,
+          "end": 25.195
+        },
+        {
+          "text": "closed,",
+          "start": 25.238,
+          "end": 25.494
+        },
+        {
+          "text": "take",
+          "start": 25.963,
+          "end": 26.134
+        },
+        {
+          "text": "the",
+          "start": 26.177,
+          "end": 26.3048
+        },
+        {
+          "text": "tunnel.",
+          "start": 26.347,
+          "end": 26.518
+        }
+      ]
+    },
+    "midnight-route-2": {
+      "src": "/stream/audio/vera.wav",
+      "voice": "vera",
+      "speaker": "Vera",
+      "text": "You must show your pass at the gate.",
+      "from": 27.055,
+      "to": 28.781,
+      "words": [
+        {
+          "text": "You",
+          "start": 27.115,
+          "end": 27.243
+        },
+        {
+          "text": "must",
+          "start": 27.286,
+          "end": 27.4568
+        },
+        {
+          "text": "show",
+          "start": 27.585,
+          "end": 27.755
+        },
+        {
+          "text": "your",
+          "start": 27.798,
+          "end": 27.883
+        },
+        {
+          "text": "pass",
+          "start": 27.926,
+          "end": 28.182
+        },
+        {
+          "text": "at",
+          "start": 28.267,
+          "end": 28.3528
+        },
+        {
+          "text": "the",
+          "start": 28.395,
+          "end": 28.4808
+        },
+        {
+          "text": "gate.",
+          "start": 28.481,
+          "end": 28.651
+        }
+      ]
+    },
+    "first-signal-0": {
+      "src": "/stream/audio/nico.wav",
+      "voice": "nico",
+      "speaker": "Nico",
+      "text": "Hello, can you hear me?",
+      "from": 0.196,
+      "to": 1.581,
+      "words": [
+        {
+          "text": "Hello,",
+          "start": 0.256,
+          "end": 0.469
+        },
+        {
+          "text": "can",
+          "start": 0.896,
+          "end": 1.024
+        },
+        {
+          "text": "you",
+          "start": 1.067,
+          "end": 1.152
+        },
+        {
+          "text": "hear",
+          "start": 1.195,
+          "end": 1.28
+        },
+        {
+          "text": "me?",
+          "start": 1.323,
+          "end": 1.451
+        }
+      ]
+    },
+    "first-signal-2": {
+      "src": "/stream/audio/nico.wav",
+      "voice": "nico",
+      "speaker": "Nico",
+      "text": "I need a map.",
+      "from": 1.689,
+      "to": 2.477,
+      "words": [
+        {
+          "text": "I",
+          "start": 1.749,
+          "end": 1.877
+        },
+        {
+          "text": "need",
+          "start": 1.92,
+          "end": 2.048
+        },
+        {
+          "text": "a",
+          "start": 2.091,
+          "end": 2.133
+        },
+        {
+          "text": "map.",
+          "start": 2.176,
+          "end": 2.347
+        }
+      ]
+    },
+    "who-is-there-1": {
+      "src": "/stream/audio/nico.wav",
+      "voice": "nico",
+      "speaker": "Nico",
+      "text": "Hello, my name is Nico.",
+      "from": 2.884,
+      "to": 4.354,
+      "words": [
+        {
+          "text": "Hello,",
+          "start": 2.944,
+          "end": 3.157
+        },
+        {
+          "text": "my",
+          "start": 3.584,
+          "end": 3.712
+        },
+        {
+          "text": "name",
+          "start": 3.755,
+          "end": 3.883
+        },
+        {
+          "text": "is",
+          "start": 3.925,
+          "end": 3.968
+        },
+        {
+          "text": "Nico.",
+          "start": 4.011,
+          "end": 4.224
+        }
+      ]
+    },
+    "who-is-there-3": {
+      "src": "/stream/audio/nico.wav",
+      "voice": "nico",
+      "speaker": "Nico",
+      "text": "Yes, I am. Nice to meet you.",
+      "from": 4.633,
+      "to": 6.786,
+      "words": [
+        {
+          "text": "Yes,",
+          "start": 4.693,
+          "end": 4.907
+        },
+        {
+          "text": "I",
+          "start": 5.163,
+          "end": 5.248
+        },
+        {
+          "text": "am.",
+          "start": 5.291,
+          "end": 5.461
+        },
+        {
+          "text": "Nice",
+          "start": 5.888,
+          "end": 6.144
+        },
+        {
+          "text": "to",
+          "start": 6.229,
+          "end": 6.3147
+        },
+        {
+          "text": "meet",
+          "start": 6.357,
+          "end": 6.485
+        },
+        {
+          "text": "you.",
+          "start": 6.528,
+          "end": 6.656
+        }
+      ]
+    },
+    "identity-code-0": {
+      "src": "/stream/audio/nico.wav",
+      "voice": "nico",
+      "speaker": "Nico",
+      "text": "I am a reporter.",
+      "from": 6.852,
+      "to": 7.895,
+      "words": [
+        {
+          "text": "I",
+          "start": 6.912,
+          "end": 7.168
+        },
+        {
+          "text": "am",
+          "start": 7.211,
+          "end": 7.253
+        },
+        {
+          "text": "a",
+          "start": 7.296,
+          "end": 7.381
+        },
+        {
+          "text": "reporter.",
+          "start": 7.424,
+          "end": 7.765
+        }
+      ]
+    },
+    "identity-code-2": {
+      "src": "/stream/audio/nico.wav",
+      "voice": "nico",
+      "speaker": "Nico",
+      "text": "We are ready.",
+      "from": 8.088999999999999,
+      "to": 8.834000000000001,
+      "words": [
+        {
+          "text": "We",
+          "start": 8.149,
+          "end": 8.3627
+        },
+        {
+          "text": "are",
+          "start": 8.405,
+          "end": 8.4907
+        },
+        {
+          "text": "ready.",
+          "start": 8.533,
+          "end": 8.704
+        }
+      ]
+    },
+    "city-objects-1": {
+      "src": "/stream/audio/nico.wav",
+      "voice": "nico",
+      "speaker": "Nico",
+      "text": "A car is in the street.",
+      "from": 9.027999999999999,
+      "to": 10.285,
+      "words": [
+        {
+          "text": "A",
+          "start": 9.088,
+          "end": 9.216
+        },
+        {
+          "text": "car",
+          "start": 9.259,
+          "end": 9.472
+        },
+        {
+          "text": "is",
+          "start": 9.557,
+          "end": 9.643
+        },
+        {
+          "text": "in",
+          "start": 9.685,
+          "end": 9.728
+        },
+        {
+          "text": "the",
+          "start": 9.771,
+          "end": 9.856
+        },
+        {
+          "text": "street.",
+          "start": 9.899,
+          "end": 10.155
+        }
+      ]
+    },
+    "city-objects-3": {
+      "src": "/stream/audio/nico.wav",
+      "voice": "nico",
+      "speaker": "Nico",
+      "text": "The bridge is near the shop.",
+      "from": 10.520999999999999,
+      "to": 11.778,
+      "words": [
+        {
+          "text": "The",
+          "start": 10.581,
+          "end": 10.709
+        },
+        {
+          "text": "bridge",
+          "start": 10.752,
+          "end": 10.965
+        },
+        {
+          "text": "is",
+          "start": 11.008,
+          "end": 11.093
+        },
+        {
+          "text": "near",
+          "start": 11.136,
+          "end": 11.264
+        },
+        {
+          "text": "the",
+          "start": 11.307,
+          "end": 11.392
+        },
+        {
+          "text": "shop.",
+          "start": 11.435,
+          "end": 11.648
+        }
+      ]
+    },
+    "signal-rescue-3": {
+      "src": "/stream/audio/nico.wav",
+      "voice": "nico",
+      "speaker": "Nico",
+      "text": "We are back on air!",
+      "from": 12.014999999999999,
+      "to": 13.101,
+      "words": [
+        {
+          "text": "We",
+          "start": 12.075,
+          "end": 12.245
+        },
+        {
+          "text": "are",
+          "start": 12.288,
+          "end": 12.3307
+        },
+        {
+          "text": "back",
+          "start": 12.373,
+          "end": 12.5867
+        },
+        {
+          "text": "on",
+          "start": 12.672,
+          "end": 12.757
+        },
+        {
+          "text": "air!",
+          "start": 12.843,
+          "end": 12.971
+        }
+      ]
+    },
+    "last-train-3": {
+      "src": "/stream/audio/nico.wav",
+      "voice": "nico",
+      "speaker": "Nico",
+      "text": "Then we need to leave now.",
+      "from": 13.379999999999999,
+      "to": 14.551,
+      "words": [
+        {
+          "text": "Then",
+          "start": 13.44,
+          "end": 13.568
+        },
+        {
+          "text": "we",
+          "start": 13.611,
+          "end": 13.696
+        },
+        {
+          "text": "need",
+          "start": 13.739,
+          "end": 13.824
+        },
+        {
+          "text": "to",
+          "start": 13.867,
+          "end": 13.952
+        },
+        {
+          "text": "leave",
+          "start": 13.995,
+          "end": 14.1227
+        },
+        {
+          "text": "now.",
+          "start": 14.251,
+          "end": 14.421
+        }
+      ]
+    },
+    "ask-for-help-0": {
+      "src": "/stream/audio/nico.wav",
+      "voice": "nico",
+      "speaker": "Nico",
+      "text": "Could you help me, please?",
+      "from": 14.684,
+      "to": 15.685,
+      "words": [
+        {
+          "text": "Could",
+          "start": 14.744,
+          "end": 14.872
+        },
+        {
+          "text": "you",
+          "start": 14.915,
+          "end": 15
+        },
+        {
+          "text": "help",
+          "start": 15.043,
+          "end": 15.171
+        },
+        {
+          "text": "me,",
+          "start": 15.214,
+          "end": 15.342
+        },
+        {
+          "text": "please?",
+          "start": 15.427,
+          "end": 15.555
+        }
+      ]
+    },
+    "ask-for-help-2": {
+      "src": "/stream/audio/nico.wav",
+      "voice": "nico",
+      "speaker": "Nico",
+      "text": "How do I get to the port?",
+      "from": 16.05,
+      "to": 17.177999999999997,
+      "words": [
+        {
+          "text": "How",
+          "start": 16.11,
+          "end": 16.28
+        },
+        {
+          "text": "do",
+          "start": 16.323,
+          "end": 16.3657
+        },
+        {
+          "text": "I",
+          "start": 16.408,
+          "end": 16.494
+        },
+        {
+          "text": "get",
+          "start": 16.536,
+          "end": 16.579
+        },
+        {
+          "text": "to",
+          "start": 16.622,
+          "end": 16.707
+        },
+        {
+          "text": "the",
+          "start": 16.75,
+          "end": 16.792
+        },
+        {
+          "text": "port?",
+          "start": 16.835,
+          "end": 17.048
+        }
+      ]
+    },
+    "what-happened-1": {
+      "src": "/stream/audio/nico.wav",
+      "voice": "nico",
+      "speaker": "Nico",
+      "text": "Did you call the station?",
+      "from": 17.458000000000002,
+      "to": 18.416,
+      "words": [
+        {
+          "text": "Did",
+          "start": 17.518,
+          "end": 17.688
+        },
+        {
+          "text": "you",
+          "start": 17.731,
+          "end": 17.7737
+        },
+        {
+          "text": "call",
+          "start": 17.816,
+          "end": 17.944
+        },
+        {
+          "text": "the",
+          "start": 17.987,
+          "end": 18.072
+        },
+        {
+          "text": "station?",
+          "start": 18.115,
+          "end": 18.286
+        }
+      ]
+    },
+    "what-happened-3": {
+      "src": "/stream/audio/nico.wav",
+      "voice": "nico",
+      "speaker": "Nico",
+      "text": "We checked the radio together.",
+      "from": 18.994,
+      "to": 20.208,
+      "words": [
+        {
+          "text": "We",
+          "start": 19.054,
+          "end": 19.096
+        },
+        {
+          "text": "checked",
+          "start": 19.139,
+          "end": 19.352
+        },
+        {
+          "text": "the",
+          "start": 19.395,
+          "end": 19.48
+        },
+        {
+          "text": "radio",
+          "start": 19.523,
+          "end": 19.736
+        },
+        {
+          "text": "together.",
+          "start": 19.822,
+          "end": 20.078
+        }
+      ]
+    },
+    "newsroom-map-0": {
+      "src": "/stream/audio/nico.wav",
+      "voice": "nico",
+      "speaker": "Nico",
+      "text": "The lamp is above the desk.",
+      "from": 20.53,
+      "to": 22.041999999999998,
+      "words": [
+        {
+          "text": "The",
+          "start": 20.59,
+          "end": 20.7177
+        },
+        {
+          "text": "lamp",
+          "start": 20.76,
+          "end": 20.931
+        },
+        {
+          "text": "is",
+          "start": 21.016,
+          "end": 21.1017
+        },
+        {
+          "text": "above",
+          "start": 21.187,
+          "end": 21.3577
+        },
+        {
+          "text": "the",
+          "start": 21.443,
+          "end": 21.528
+        },
+        {
+          "text": "desk.",
+          "start": 21.571,
+          "end": 21.912
+        }
+      ]
+    },
+    "newsroom-map-2": {
+      "src": "/stream/audio/nico.wav",
+      "voice": "nico",
+      "speaker": "Nico",
+      "text": "The window is behind the desk.",
+      "from": 22.236,
+      "to": 23.791999999999998,
+      "words": [
+        {
+          "text": "The",
+          "start": 22.296,
+          "end": 22.339
+        },
+        {
+          "text": "window",
+          "start": 22.382,
+          "end": 22.552
+        },
+        {
+          "text": "is",
+          "start": 22.723,
+          "end": 22.808
+        },
+        {
+          "text": "behind",
+          "start": 22.851,
+          "end": 22.979
+        },
+        {
+          "text": "the",
+          "start": 23.235,
+          "end": 23.32
+        },
+        {
+          "text": "desk.",
+          "start": 23.363,
+          "end": 23.662
+        }
+      ]
+    },
+    "midnight-route-1": {
+      "src": "/stream/audio/nico.wav",
+      "voice": "nico",
+      "speaker": "Nico",
+      "text": "The bridge is closed tonight.",
+      "from": 24.028000000000002,
+      "to": 25.285,
+      "words": [
+        {
+          "text": "The",
+          "start": 24.088,
+          "end": 24.1737
+        },
+        {
+          "text": "bridge",
+          "start": 24.216,
+          "end": 24.4297
+        },
+        {
+          "text": "is",
+          "start": 24.515,
+          "end": 24.5577
+        },
+        {
+          "text": "closed",
+          "start": 24.643,
+          "end": 24.856
+        },
+        {
+          "text": "tonight.",
+          "start": 25.027,
+          "end": 25.155
+        }
+      ]
+    },
+    "night-note-0": {
+      "src": "/stream/audio/narrator.wav",
+      "voice": "narrator",
+      "speaker": "La nota",
+      "text": "Nico, the meeting is at nine.",
+      "from": 0.239,
+      "to": 2.05,
+      "words": [
+        {
+          "text": "Nico,",
+          "start": 0.299,
+          "end": 0.555
+        },
+        {
+          "text": "the",
+          "start": 1.067,
+          "end": 1.152
+        },
+        {
+          "text": "meeting",
+          "start": 1.195,
+          "end": 1.28
+        },
+        {
+          "text": "is",
+          "start": 1.493,
+          "end": 1.536
+        },
+        {
+          "text": "at",
+          "start": 1.579,
+          "end": 1.664
+        },
+        {
+          "text": "nine.",
+          "start": 1.707,
+          "end": 1.92
+        }
+      ]
+    },
+    "night-note-1": {
+      "src": "/stream/audio/narrator.wav",
+      "voice": "narrator",
+      "speaker": "La nota",
+      "text": "We are in the newsroom.",
+      "from": 2.372,
+      "to": 3.415,
+      "words": [
+        {
+          "text": "We",
+          "start": 2.432,
+          "end": 2.56
+        },
+        {
+          "text": "are",
+          "start": 2.603,
+          "end": 2.645
+        },
+        {
+          "text": "in",
+          "start": 2.688,
+          "end": 2.731
+        },
+        {
+          "text": "the",
+          "start": 2.773,
+          "end": 2.8587
+        },
+        {
+          "text": "newsroom.",
+          "start": 2.901,
+          "end": 3.285
+        }
+      ]
+    },
+    "night-note-2": {
+      "src": "/stream/audio/narrator.wav",
+      "voice": "narrator",
+      "speaker": "La nota",
+      "text": "Your map is under the lamp.",
+      "from": 3.652,
+      "to": 4.951,
+      "words": [
+        {
+          "text": "Your",
+          "start": 3.712,
+          "end": 3.84
+        },
+        {
+          "text": "map",
+          "start": 3.883,
+          "end": 4.053
+        },
+        {
+          "text": "is",
+          "start": 4.181,
+          "end": 4.224
+        },
+        {
+          "text": "under",
+          "start": 4.309,
+          "end": 4.3947
+        },
+        {
+          "text": "the",
+          "start": 4.523,
+          "end": 4.608
+        },
+        {
+          "text": "lamp.",
+          "start": 4.651,
+          "end": 4.821
+        }
+      ]
+    },
+    "night-note-3": {
+      "src": "/stream/audio/narrator.wav",
+      "voice": "narrator",
+      "speaker": "La nota",
+      "text": "Please bring your radio.",
+      "from": 5.188000000000001,
+      "to": 6.359,
+      "words": [
+        {
+          "text": "Please",
+          "start": 5.248,
+          "end": 5.504
+        },
+        {
+          "text": "bring",
+          "start": 5.589,
+          "end": 5.717
+        },
+        {
+          "text": "your",
+          "start": 5.76,
+          "end": 5.888
+        },
+        {
+          "text": "radio.",
+          "start": 5.931,
+          "end": 6.229
+        }
+      ]
+    },
+    "the-evidence-0": {
+      "src": "/stream/audio/narrator.wav",
+      "voice": "narrator",
+      "speaker": "Informe",
+      "text": "The radio worked before the storm.",
+      "from": 6.681,
+      "to": 8.493,
+      "words": [
+        {
+          "text": "The",
+          "start": 6.741,
+          "end": 6.869
+        },
+        {
+          "text": "radio",
+          "start": 6.912,
+          "end": 7.168
+        },
+        {
+          "text": "worked",
+          "start": 7.253,
+          "end": 7.509
+        },
+        {
+          "text": "before",
+          "start": 7.637,
+          "end": 7.7227
+        },
+        {
+          "text": "the",
+          "start": 7.893,
+          "end": 7.9787
+        },
+        {
+          "text": "storm.",
+          "start": 8.021,
+          "end": 8.363
+        }
+      ]
+    },
+    "the-evidence-1": {
+      "src": "/stream/audio/narrator.wav",
+      "voice": "narrator",
+      "speaker": "Informe",
+      "text": "Although the lights failed, the battery was full.",
+      "from": 8.558,
+      "to": 11.052000000000001,
+      "words": [
+        {
+          "text": "Although",
+          "start": 8.618,
+          "end": 8.916
+        },
+        {
+          "text": "the",
+          "start": 8.959,
+          "end": 9.044
+        },
+        {
+          "text": "lights",
+          "start": 9.087,
+          "end": 9.172
+        },
+        {
+          "text": "failed,",
+          "start": 9.343,
+          "end": 9.556
+        },
+        {
+          "text": "the",
+          "start": 10.026,
+          "end": 10.111
+        },
+        {
+          "text": "battery",
+          "start": 10.154,
+          "end": 10.452
+        },
+        {
+          "text": "was",
+          "start": 10.538,
+          "end": 10.623
+        },
+        {
+          "text": "full.",
+          "start": 10.708,
+          "end": 10.922
+        }
+      ]
+    },
+    "the-evidence-2": {
+      "src": "/stream/audio/narrator.wav",
+      "voice": "narrator",
+      "speaker": "Informe",
+      "text": "We found a broken cable outside.",
+      "from": 11.459,
+      "to": 12.929,
+      "words": [
+        {
+          "text": "We",
+          "start": 11.519,
+          "end": 11.604
+        },
+        {
+          "text": "found",
+          "start": 11.647,
+          "end": 11.818
+        },
+        {
+          "text": "a",
+          "start": 11.86,
+          "end": 11.903
+        },
+        {
+          "text": "broken",
+          "start": 11.946,
+          "end": 12.116
+        },
+        {
+          "text": "cable",
+          "start": 12.287,
+          "end": 12.543
+        },
+        {
+          "text": "outside.",
+          "start": 12.671,
+          "end": 12.799
+        }
+      ]
+    },
+    "the-evidence-3": {
+      "src": "/stream/audio/narrator.wav",
+      "voice": "narrator",
+      "speaker": "Informe",
+      "text": "The team repaired it and the signal returned.",
+      "from": 13.549999999999999,
+      "to": 15.489,
+      "words": [
+        {
+          "text": "The",
+          "start": 13.61,
+          "end": 13.695
+        },
+        {
+          "text": "team",
+          "start": 13.738,
+          "end": 13.908
+        },
+        {
+          "text": "repaired",
+          "start": 13.951,
+          "end": 14.2497
+        },
+        {
+          "text": "it",
+          "start": 14.378,
+          "end": 14.463
+        },
+        {
+          "text": "and",
+          "start": 14.591,
+          "end": 14.804
+        },
+        {
+          "text": "the",
+          "start": 14.847,
+          "end": 14.932
+        },
+        {
+          "text": "signal",
+          "start": 14.975,
+          "end": 15.231
+        },
+        {
+          "text": "returned.",
+          "start": 15.274,
+          "end": 15.359
+        }
+      ]
+    }
+  }
+}

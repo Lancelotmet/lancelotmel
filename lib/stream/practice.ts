@@ -1,7 +1,7 @@
-import {episodes,normalizeAnswer,type ScreenProgress,type Episode} from './content';
+import {catalogue,normalizeAnswer,type ScreenProgress,type Episode} from './content';
 
 export function restartEpisode(progress:ScreenProgress,id:string,now=new Date().toISOString()):ScreenProgress {
- if(!episodes.some(e=>e.id===id))return progress;
+ if(!catalogue.some(e=>e.id===id))return progress;
  return {...progress,episodes:{...progress.episodes,[id]:{line:0,solved:[],completed:false,updatedAt:now}}};
 }
 export function nextUnsolved(episode:Episode,solved:number[]){const index=episode.questions.findIndex((_,i)=>!solved.includes(i));return index<0?0:index;}

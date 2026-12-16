@@ -1,0 +1,35 @@
+{
+  "base": "http://127.0.0.1:3031",
+  "verifiedAt": "2026-12-16T20:09:28.281Z",
+  "unauthenticatedSaveRejected": true,
+  "engines": [
+    {
+      "engine": "pairs",
+      "completedAndReset": true
+    },
+    {
+      "engine": "order",
+      "completedAndReset": true
+    },
+    {
+      "engine": "repair",
+      "completedAndReset": true
+    },
+    {
+      "engine": "sort",
+      "completedAndReset": true
+    },
+    {
+      "engine": "dialogue",
+      "completedAndReset": true
+    },
+    {
+      "engine": "evidence",
+      "completedAndReset": true
+    },
+    {
+      "engine": "listening",
+      "completedAndReset": true
+    }
+  ]
+}

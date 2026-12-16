@@ -1,3 +1,4 @@
+import {arcadeMissions,taskCount,type ArcadeMission} from './arcade';
 export type Skill = 'Listening' | 'Grammar' | 'Conversation' | 'Reading' | 'Vocabulary' | 'Game';
 export type Word = { text: string; meaning: string };
 export type Line = { speaker: string; en: string; es: string; words: Word[] };
@@ -116,6 +117,8 @@ export const episodes: Episode[] = [
   questions:[q('El puente está cerrado. ¿Qué ruta respeta la instrucción?',['Take the bridge.','Take the tunnel.','Wait on the bridge.'],'Take the tunnel.','La condición se cumple: debes tomar el túnel. Has llegado a la entrada.','Aplica la cláusula que empieza con If.'),q('En la entrada, ¿qué es obligatorio?',['Show your pass.','Buy a new radio.','Close the tunnel.'],'Show your pass.','Must show indica la acción obligatoria: mostrar tu pase.','Busca la instrucción con must.'),q('¿Cuándo puedes entrar?',['Before the guard checks the pass.','After the guard checks the pass.','Without showing the pass.'],'After the guard checks the pass.','After establece la secuencia: primero revisión, después entrada. ¡Mensaje entregado!','El permiso depende de una acción anterior.')],words:[]
  }
 ];
+export type CatalogueEntry=Episode|ArcadeMission;
+export const catalogue:CatalogueEntry[]=[...episodes,...arcadeMissions];
 export const skills: Skill[] = ['Listening','Grammar','Conversation','Reading','Vocabulary','Game'];
 export type ScreenProgress = { favorites:string[]; episodes:Record<string,{line:number; solved:number[]; completed:boolean; updatedAt:string}> };
 export function normalizeAnswer(value:string){return value.trim().toLowerCase().replace(/[.,!?]/g,'').replace(/\s+/g,' ');}
@@ -123,7 +126,7 @@ export function parseProgress(value:unknown):ScreenProgress {
  const result:ScreenProgress={favorites:[],episodes:{}};
  if(!value||typeof value!=='object')return result;
  const v=value as Partial<ScreenProgress>;
- result.favorites=Array.isArray(v.favorites)?[...new Set(v.favorites.filter(id=>episodes.some(e=>e.id===id)))]:[];
- for(const e of episodes){const p=v.episodes?.[e.id];if(!p||typeof p!=='object')continue;const solved=Array.isArray(p.solved)?[...new Set(p.solved.filter(i=>Number.isInteger(i)&&i>=0&&i<e.questions.length))]:[];result.episodes[e.id]={line:Number.isInteger(p.line)?Math.max(0,Math.min(e.lines.length-1,p.line)):0,solved,completed:solved.length===e.questions.length,updatedAt:typeof p.updatedAt==='string'?p.updatedAt:''};}
+ result.favorites=Array.isArray(v.favorites)?[...new Set(v.favorites.filter(id=>catalogue.some(e=>e.id===id)))]:[];
+ for(const e of catalogue){const p=v.episodes?.[e.id];if(!p||typeof p!=='object')continue;const total=taskCount(e),positions='engine'in e?total:e.lines.length;const solved=Array.isArray(p.solved)?[...new Set(p.solved.filter(i=>Number.isInteger(i)&&i>=0&&i<total))]:[];result.episodes[e.id]={line:Number.isInteger(p.line)?Math.max(0,Math.min(positions-1,p.line)):0,solved,completed:solved.length===total,updatedAt:typeof p.updatedAt==='string'?p.updatedAt:''};}
  return result;
 }

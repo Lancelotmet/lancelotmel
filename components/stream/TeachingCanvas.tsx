@@ -4,6 +4,7 @@ import type {UnitSpec} from '@/lib/stream/learning-types';
 import {teachingGuide} from '@/lib/stream/teaching-guides';
 import LearningIllustration from './LearningIllustration';
 import EvidenceDiagram from './EvidenceDiagram';
+import {spokenText} from '@/lib/stream/voice-selection';
 import s from './learning.module.css';
 
 export function UnitOrientation({unit}:{unit:UnitSpec}){
@@ -18,7 +19,7 @@ export function TeachingCanvas({unit,onPlay}:{unit:UnitSpec;onPlay?:(text:string
  const notes=guide?.notes||[concept&&'text'in concept?concept.text:unit.goal,model&&'text'in model?model.text:unit.learningGoal,unit.activities.at(-1)?.items[0]?.prompt||unit.learningGoal];
  return <section className={s.teachingCanvas} aria-label="Mapa de la idea"><p className={s.eyebrow}>{unit.kind==='english'?'Inglés en contexto':'Mira cómo se conecta'}</p><h3>{guide?.question||'Una idea, una prueba y una aplicación'}</h3><p>{unit.kind==='english'?'Compara la forma, escucha el ejemplo y úsalo en las actividades.':'Abre cada decisión para entender qué debes observar.'}</p><div className={s.decisionRail}>{labels.map((label,i)=><button key={label} type="button" aria-pressed={selected===i} aria-controls={'decision-'+unit.id} onClick={()=>setSelected(i)}><span>{i+1}</span><strong>{label}</strong></button>)}</div><div id={'decision-'+unit.id} className={s.decisionDetail} role="status"><span className={s.badge}>{labels[selected]}</span><p>{notes[selected]}</p></div>
  {examples.length>0&&<div className={s.exampleExplorer}><div className={s.actions}>{examples.map((_,i)=><button className={s.button} type="button" aria-pressed={example===i} key={i} onClick={()=>{setExample(i);setVisible(true);}}>Ejemplo {i+1}</button>)}<button className={s.button} type="button" onClick={()=>setVisible(!visible)}>{visible?'Ocultar para recordar':'Volver a ver el ejemplo'}</button></div>{visible?<><p className={s.exampleSentence} lang="en">{examples[example].en}</p><p>{examples[example].es}</p></>:<p className={s.recallPrompt}>Intenta decir o escribir mentalmente qué comunica el ejemplo. Después vuelve a mostrarlo y compara. Esta pausa no califica tu memoria.</p>}</div>}
- {unit.kind==='english'&&visible&&examples[example]&&onPlay&&<button className={s.button} type="button" onClick={()=>onPlay(examples[example].en.replace(/\s\/\s/g,'. '))}>Escuchar ejemplo en inglés</button>}
+ {unit.kind==='english'&&visible&&examples[example]&&onPlay&&<button className={s.button} type="button" onClick={()=>onPlay(spokenText(examples[example].en))}>Escuchar ejemplo en inglés</button>}
  {guide&&<dl className={s.glossary}>{guide.glossary.map(([en,es])=><div key={en}><dt lang="en">{en}</dt><dd>{es}</dd></div>)}</dl>}
  {unit.id==='C1-03'&&<EvidenceDiagram/>}</section>;
 }

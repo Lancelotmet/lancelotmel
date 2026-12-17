@@ -10,7 +10,8 @@ for(const [name,partUrl] of advancedParts)advancedCode=advancedCode.replace("'./
 const advancedUrl=url(advancedCode);
 export const arcadeUrl=url(compile('lib/stream/arcade.ts').replace("'./advanced'",JSON.stringify(advancedUrl)));
 export const contentUrl=url(compile('lib/stream/content.ts').replace("'./arcade'",JSON.stringify(arcadeUrl)));
-export const practiceUrl=url(compile('lib/stream/practice.ts').replace("'./content'",JSON.stringify(contentUrl)));
+const voiceUrl=url(compile('lib/stream/voice-selection.ts'));
+export const practiceUrl=url(compile('lib/stream/practice.ts').replace("'./content'",JSON.stringify(contentUrl)).replace("'./voice-selection'",JSON.stringify(voiceUrl)));
 export const arcade=await import(arcadeUrl),content=await import(contentUrl),practice=await import(practiceUrl);
 
 export const lessons=await import(url(compile('lib/stream/lessons.ts')));

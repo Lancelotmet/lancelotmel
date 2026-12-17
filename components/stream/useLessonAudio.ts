@@ -1,48 +1,77 @@
 'use client';
-import {useEffect,useRef,useState} from 'react';
-import {wordAtTime,type AudioClip} from '@/lib/stream/audio';
-import {chooseBrowserVoice} from '@/lib/stream/practice';
+import {useCallback,useEffect,useRef,useState} from 'react';
+import {clipForText,wordAtTime,type AudioClip} from '@/lib/stream/audio';
+import {chooseBrowserVoice,spokenText,speechChunks,voiceQuality} from '@/lib/stream/voice-selection';
 
+export type AudioRequest={clip?:AudioClip;text:string;speaker:string;speed:number;onEnd?:()=>void;onStart?:()=>void;lang?:string;browserOnly?:boolean};
+let cancelActive:(()=>void)|null=null;
+export const voicePreferenceKey=(lang:string)=>'lancelot:voice:'+lang.split('-')[0];
 export function useLessonAudio(){
- const [playing,setPlaying]=useState(false),[paused,setPaused]=useState(false),[wordIndex,setWordIndex]=useState(-1),[status,setStatus]=useState(''),[voices,setVoices]=useState<SpeechSynthesisVoice[]>([]);
- const source=useRef<'file'|'tts'>('tts');
- const audio=useRef<HTMLAudioElement|null>(null),epoch=useRef(0),frame=useRef(0),gap=useRef<ReturnType<typeof setTimeout>|null>(null),utterance=useRef<SpeechSynthesisUtterance|null>(null),watchdog=useRef<ReturnType<typeof setTimeout>|null>(null);
- function stop(){
-  epoch.current++;if(gap.current)clearTimeout(gap.current);if(watchdog.current)clearTimeout(watchdog.current);gap.current=null;cancelAnimationFrame(frame.current);
-  if(audio.current){audio.current.onended=null;audio.current.onerror=null;audio.current.pause();}
-  window.speechSynthesis?.cancel();setPlaying(false);setPaused(false);setWordIndex(-1);
+ const [playing,setPlaying]=useState(false),[paused,setPaused]=useState(false),[loading,setLoading]=useState(false),[failed,setFailed]=useState(false),[wordIndex,setWordIndex]=useState(-1),[status,setStatus]=useState(''),[voices,setVoices]=useState<SpeechSynthesisVoice[]>([]);
+ const audio=useRef<HTMLAudioElement|null>(null),epoch=useRef(0),frame=useRef(0),timer=useRef<ReturnType<typeof setTimeout>|null>(null),source=useRef<'file'|'tts'>('tts'),utterance=useRef<SpeechSynthesisUtterance|null>(null),last=useRef<AudioRequest|null>(null),preferences=useRef<Record<string,string>>({});
+ const stop=useCallback(()=>{
+  epoch.current++;if(timer.current)clearTimeout(timer.current);cancelAnimationFrame(frame.current);
+  if(audio.current){audio.current.onended=null;audio.current.onerror=null;audio.current.onplaying=null;audio.current.onwaiting=null;audio.current.pause();}
+  if(cancelActive===stop){cancelActive=null;window.speechSynthesis?.cancel();}
+  setLoading(false);setPlaying(false);setPaused(false);setFailed(false);setWordIndex(-1);setStatus('Audio detenido. Puedes repetirlo.');
+ },[]);
+ useEffect(()=>{
+  const refresh=()=>setVoices(window.speechSynthesis?.getVoices()||[]);refresh();
+  const hidden=()=>{if(document.hidden)stop();};
+  window.speechSynthesis?.addEventListener('voiceschanged',refresh);document.addEventListener('visibilitychange',hidden);
+  return()=>{stop();window.speechSynthesis?.removeEventListener('voiceschanged',refresh);document.removeEventListener('visibilitychange',hidden);};
+ },[stop]);
+ function pause(){if(!playing)return;if(source.current==='file')audio.current?.pause();else window.speechSynthesis?.pause();setPlaying(false);setPaused(true);setStatus('Audio en pausa. Puedes continuar o repetir.');}
+ function resume(){
+  if(!paused)return;
+  if(source.current==='file')void audio.current?.play().then(()=>{setPlaying(true);setPaused(false);setStatus('Reproduciendo el audio.');}).catch(()=>{setStatus('No se pudo continuar. Pulsa Repetir o usa el texto.');});
+  else{window.speechSynthesis?.resume();setPlaying(true);setPaused(false);setStatus('Reproduciendo la frase.');}
  }
- function pause(){if(!playing)return;if(source.current==='file')audio.current?.pause();else window.speechSynthesis?.pause();setPlaying(false);setPaused(true);setStatus('Audio en pausa. Puedes continuar o repetir el segmento.');}
- function resume(){if(!paused)return;if(source.current==='file'){void audio.current?.play().then(()=>{setPlaying(true);setPaused(false);setStatus('Reproduciendo el segmento.');}).catch(()=>setStatus('No se pudo continuar. Puedes repetir el segmento o leer el texto.'));}else{window.speechSynthesis?.resume();setPlaying(true);setPaused(false);setStatus('Reproduciendo con la voz del navegador.');}}
- useEffect(()=>{const refresh=()=>setVoices(window.speechSynthesis?.getVoices()||[]);refresh();window.speechSynthesis?.addEventListener('voiceschanged',refresh);return()=>{epoch.current++;if(gap.current)clearTimeout(gap.current);cancelAnimationFrame(frame.current);audio.current?.pause();window.speechSynthesis?.cancel();window.speechSynthesis?.removeEventListener('voiceschanged',refresh);};},[]);
- useEffect(()=>{const hidden=()=>{if(document.hidden)stop();};document.addEventListener('visibilitychange',hidden);return()=>{document.removeEventListener('visibilitychange',hidden);if(watchdog.current)clearTimeout(watchdog.current);};},[]);
- function play({clip,text,speaker,speed,onEnd,onStart,lang='en-US'}:{clip?:AudioClip;text:string;speaker:string;speed:number;onEnd?:()=>void;onStart?:()=>void;lang?:string}){
-  stop();const token=epoch.current;
-  const finish=()=>{if(token!==epoch.current)return;if(watchdog.current)clearTimeout(watchdog.current);audio.current?.pause();cancelAnimationFrame(frame.current);setPlaying(false);setWordIndex(-1);setStatus('Frase terminada. Puedes repetirla.');if(onEnd)gap.current=setTimeout(()=>{if(token===epoch.current)onEnd();},280);};
-  watchdog.current=setTimeout(()=>{if(token===epoch.current){stop();setStatus('El audio no respondió a tiempo. Puedes reintentar o leer el texto.');}},15000);
-  const started=()=>{if(watchdog.current)clearTimeout(watchdog.current);onStart?.();};
+ function play(request:AudioRequest){
+  cancelActive?.();stop();cancelActive=stop;last.current=request;
+  const {speaker,onEnd,onStart,lang='en-US',browserOnly=false}=request,text=spokenText(request.text,lang),speed=Math.min(1.5,Math.max(.65,request.speed));
+  const token=epoch.current,valid=()=>token===epoch.current;let hasStarted=false;
+  const fail=(message:string)=>{if(!valid())return;stop();setFailed(true);setStatus(message);};
+  const finish=()=>{if(!valid())return;if(timer.current)clearTimeout(timer.current);audio.current?.pause();cancelAnimationFrame(frame.current);setPlaying(false);setPaused(false);setLoading(false);setWordIndex(-1);setStatus('Audio terminado. Puedes repetirlo.');if(onEnd)timer.current=setTimeout(()=>{if(valid())onEnd();},280);};
+  const started=()=>{if(!valid())return;if(timer.current)clearTimeout(timer.current);setLoading(false);setPlaying(true);if(!hasStarted){hasStarted=true;onStart?.();}};
+  const waiting=()=>{if(timer.current)clearTimeout(timer.current);timer.current=setTimeout(()=>fail('El audio no respondió a tiempo. Reintenta o usa el texto; tu respuesta se conserva.'),15000);};
+  setLoading(true);setStatus('Preparando el audio…');waiting();
+  const clip=browserOnly?undefined:request.clip||(lang.startsWith('en')?clipForText(text):undefined);
   if(clip){
    source.current='file';
-   const a=audio.current??(audio.current=new Audio());a.preload='auto';a.playbackRate=speed;a.preservesPitch=true;
-   a.src=clip.src;a.currentTime=clip.from;
-   let finished=false;
-   const end=()=>{if(finished)return;finished=true;finish();};
-   const tick=()=>{if(token!==epoch.current)return;if(a.currentTime>=clip.to){end();return;}setWordIndex(wordAtTime(clip.words,a.currentTime));frame.current=requestAnimationFrame(tick);};
-   a.onended=end;a.onerror=()=>{if(token!==epoch.current)return;cancelAnimationFrame(frame.current);setPlaying(false);setWordIndex(-1);setStatus('No se pudo cargar el audio. Revisa tu conexión y pulsa reproducir de nuevo.');};
-   setStatus('Cargando la voz de '+speaker+'…');
-   void a.play().then(()=>{if(token!==epoch.current)return;started();setPlaying(true);setStatus('Escuchando a '+speaker+' · voz natural grabada');frame.current=requestAnimationFrame(tick);}).catch(()=>{if(token!==epoch.current)return;setPlaying(false);setStatus('Pulsa reproducir para habilitar el audio en este navegador.');});
-  }else{
-   source.current='tts';
-   if(!window.speechSynthesis){if(watchdog.current)clearTimeout(watchdog.current);setStatus('La voz de este personaje necesita un navegador con síntesis de voz. El texto sigue disponible.');return;}
-   const u=new SpeechSynthesisUtterance(text);utterance.current=u;u.lang=lang;u.rate=speed;
-   const available=window.speechSynthesis.getVoices();u.voice=lang.startsWith('en')?chooseBrowserVoice(available,speaker):available.find(v=>v.lang.startsWith(lang.slice(0,2)))||null;
-   if(!u.voice||!u.voice.lang.startsWith(lang.slice(0,2))){if(watchdog.current)clearTimeout(watchdog.current);setStatus('No hay una voz disponible en este idioma. Puedes reintentar o leer el texto.');return;}
-   u.lang=u.voice.lang;
-   u.onstart=()=>{if(token!==epoch.current)return;started();setPlaying(true);setStatus('Escuchando a '+speaker+' · voz del navegador');};
-   u.onboundary=event=>{if(token===epoch.current&&event.name==='word')setWordIndex(text.slice(0,event.charIndex).split(' ').length-1);};
-   u.onend=finish;u.onerror=()=>{if(token!==epoch.current)return;setPlaying(false);setWordIndex(-1);setStatus('La voz del navegador no respondió. Puedes volver a intentarlo o leer la intervención.');};
-   window.speechSynthesis.speak(u);
+   const a=audio.current??(audio.current=new Audio());a.preload='auto';a.playbackRate=speed;a.preservesPitch=true;a.src=clip.src;a.currentTime=clip.from;
+   let finished=false;const end=()=>{if(finished)return;finished=true;finish();};
+   const tick=()=>{if(!valid())return;if(a.currentTime>=clip.to){end();return;}setWordIndex(wordAtTime(clip.words,a.currentTime));frame.current=requestAnimationFrame(tick);};
+   a.onended=end;a.onerror=()=>fail('No se pudo cargar el audio preparado. Reintenta o elige la voz de respaldo; el texto sigue disponible.');
+   a.onwaiting=()=>{if(valid()){setLoading(true);setStatus('Esperando el audio. Puedes detenerlo o usar el texto.');waiting();}};
+   a.onplaying=()=>{if(!valid())return;started();setStatus('Reproduciendo audio preparado · voz generada de '+clip.speaker);};
+   void a.play().then(()=>{if(valid())frame.current=requestAnimationFrame(tick);}).catch(()=>fail('No se pudo iniciar el audio. Reintenta o usa el texto.'));
+   return;
   }
+  source.current='tts';
+  if(!window.speechSynthesis){fail('Este navegador no ofrece voz. Puedes seguir con el texto.');return;}
+  let preferred:string|undefined=preferences.current[lang.split('-')[0]];if(preferred===undefined)try{preferred=localStorage.getItem(voicePreferenceKey(lang))||undefined;}catch{}
+  // Voice lists may arrive after the first click. Wait briefly without inventing a playback event.
+  const speak=()=>{
+   if(!valid())return;
+   const available=window.speechSynthesis.getVoices(),voice=chooseBrowserVoice(available,speaker,lang,preferred);
+   if(!voice){fail('No hay una voz disponible en este idioma. Reintenta o usa el texto.');return;}
+   setVoices(available);
+   const chunks=speechChunks(text);let offset=0;
+   const say=(index:number)=>{
+    if(!valid())return;if(index>=chunks.length){finish();return;}
+    const chunk=chunks[index],start=text.indexOf(chunk,offset);offset=start+chunk.length;
+    const u=new SpeechSynthesisUtterance(chunk);utterance.current=u;u.voice=voice;u.lang=voice.lang;u.rate=speed;u.pitch=1;u.volume=1;waiting();
+    u.onstart=()=>{if(!valid())return;started();setStatus('Reproduciendo · '+voice.name+(voiceQuality(voice)<2?' · calidad del dispositivo':''));};
+    u.onboundary=event=>{if(valid()&&event.name==='word')setWordIndex(text.slice(0,start+event.charIndex).trim().split(/\s+/).filter(Boolean).length);};
+    u.onend=()=>{if(valid())say(index+1);};
+    u.onerror=()=>fail('La voz no respondió. Puedes elegir otra voz, reintentar o usar el texto.');
+    window.speechSynthesis.speak(u);
+   };say(0);
+  };
+  if(window.speechSynthesis.getVoices().length)speak();else{if(timer.current)clearTimeout(timer.current);timer.current=setTimeout(speak,700);}
  }
- return {playing,paused,wordIndex,status,setStatus,play,stop,pause,resume,voices};
+ function retryWithBrowser(){if(last.current)play({...last.current,browserOnly:true});}
+ function selectVoice(lang:string,uri:string){stop();preferences.current[lang]=uri;try{localStorage.setItem(voicePreferenceKey(lang),uri);setStatus('Voz seleccionada. Pulsa Probar voz para escucharla.');}catch{setStatus('Voz seleccionada para esta pantalla; no se pudo guardar la preferencia.');}}
+ return {playing,paused,loading,failed,wordIndex,status,setStatus,play,stop,pause,resume,voices,retryWithBrowser,selectVoice,canRetry:!!last.current};
 }

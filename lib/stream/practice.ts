@@ -12,12 +12,4 @@ export function dictationTarget(episode:Episode,index:number){
 }
 export function isDialogueOrderCorrect(order:number[],length:number){return order.length===length&&order.every((value,i)=>value===i);}
 
-export type VoiceChoice={name:string;lang:string;voiceURI:string};
-// Stable casting even while the operating system asynchronously loads its voices.
-export function chooseBrowserVoice<T extends VoiceChoice>(voices:T[],speaker:string):T|null {
- const english=voices.filter(v=>/^en(?:-|_)/i.test(v.lang));
- const ranked=[...english].sort((a,b)=>Number(/natural|online|google|neural/i.test(b.name))-Number(/natural|online|google|neural/i.test(a.name))||a.voiceURI.localeCompare(b.voiceURI));
- const identities=['Vera','Nico','Control','Estación','La nota','Informe'];
- const index=Math.max(0,identities.indexOf(speaker));
- return ranked.length?ranked[index%ranked.length]:null;
-}
+export {chooseBrowserVoice,type VoiceChoice} from './voice-selection';

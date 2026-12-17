@@ -1,0 +1,13 @@
+'use client';
+import {useEffect,useState} from 'react';
+import {chooseBrowserVoice,voiceQuality,voicesForLanguage} from '@/lib/stream/voice-selection';
+import {useLessonAudio,voicePreferenceKey} from './useLessonAudio';
+import s from './voice-controls.module.css';
+
+export default function VoiceControls({audio,spanish=false}:{audio:ReturnType<typeof useLessonAudio>;spanish?:boolean}){
+ const [selected,setSelected]=useState<Record<string,string>>({});
+ useEffect(()=>{try{setSelected({en:localStorage.getItem(voicePreferenceKey('en'))||'',es:localStorage.getItem(voicePreferenceKey('es'))||''});}catch{}},[]);
+ return <details className={s.settings}><summary>Voz y reproducción</summary><p>Usamos el audio preparado cuando existe para esta frase. Para las demás, puedes elegir una voz de tu dispositivo. La preferencia se guarda en este navegador.</p>
+ {(spanish?['en','es']:['en']).map(lang=>{const options=voicesForLanguage(audio.voices,lang),chosen=chooseBrowserVoice(options,'LANCELOT',lang,selected[lang]);return <div className={s.row} key={lang}><label>Voz de respaldo · {lang==='en'?'inglés':'español'}<select aria-label={'Voz de respaldo · '+(lang==='en'?'inglés':'español')} value={options.some(v=>v.voiceURI===selected[lang])?selected[lang]:''} onChange={e=>{const value=e.target.value;setSelected(current=>({...current,[lang]:value}));audio.selectVoice(lang,value);}}><option value="">Automática · mejor calidad disponible</option>{options.map(v=><option key={v.voiceURI} value={v.voiceURI}>{v.name} · {v.lang}{voiceQuality(v)>=2?' · calidad preferida':''}</option>)}</select></label><button type="button" onClick={()=>audio.play({text:lang==='en'?'Would you like to try another example? Take your time.':'Puedes repetir el ejemplo o continuar a tu ritmo.',speaker:'LANCELOT',speed:1,lang,browserOnly:true})}>Probar voz {lang==='en'?'inglesa':'española'}</button>{!chosen?<p>No se ha cargado una voz en este idioma. La alternativa escrita sigue disponible.</p>:voiceQuality(chosen)<2&&<p>La voz disponible puede sonar robótica. Si tu dispositivo ofrece una voz natural o mejorada, selecciónala aquí; también puedes usar el texto.</p>}</div>;})}
+ <button type="button" disabled={!audio.canRetry} onClick={audio.retryWithBrowser}>Repetir último audio con voz de respaldo</button><button type="button" disabled={!audio.playing&&!audio.paused} onClick={audio.paused?audio.resume:audio.pause}>{audio.paused?'Continuar reproducción':'Pausar reproducción'}</button><button type="button" disabled={!audio.playing&&!audio.loading&&!audio.paused} onClick={audio.stop}>Detener reproducción</button><p>El último audio se puede repetir después de escucharlo o intentar reproducirlo. La prueba de voz no evalúa tu pronunciación.</p></details>;
+}

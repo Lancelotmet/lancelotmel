@@ -1,0 +1,102 @@
+▲ Next.js 16.2.9 (Turbopack)
+- Environments: .env.local
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 11.5s
+  Running TypeScript ...
+  Finished TypeScript in 12.6s ...
+  Collecting page data using 7 workers ...
+  Generating static pages using 7 workers (0/59) ...
+  Generating static pages using 7 workers (14/59)
+  Generating static pages using 7 workers (29/59)
+  Generating static pages using 7 workers (44/59)
+✓ Generating static pages using 7 workers (59/59) in 21.7s
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ƒ /admin/academia
+├ ƒ /admin/academia/apoyo
+├ ○ /admin/citas
+├ ○ /admin/marketplace
+├ ○ /admin/marketplace/bookings
+├ ○ /admin/marketplace/experiences
+├ ○ /admin/marketplace/products
+├ ○ /admin/products
+├ ƒ /admin/products/[id]/edit
+├ ƒ /admin/products/[id]/files
+├ ƒ /admin/products/[id]/preview
+├ ƒ /admin/products/[id]/publish
+├ ○ /admin/products/new
+├ ƒ /api/academy/action
+├ ƒ /api/academy/admin
+├ ƒ /api/academy/admin/upload
+├ ƒ /api/academy/checkout
+├ ƒ /api/academy/dashboard
+├ ƒ /api/academy/register
+├ ƒ /api/academy/resource/[id]
+├ ƒ /api/academy/status
+├ ƒ /api/academy/subscription
+├ ƒ /api/academy/support
+├ ƒ /api/academy/support/admin
+├ ƒ /api/academy/support/media/[id]
+├ ƒ /api/academy/webhook
+├ ƒ /api/admin/availability
+├ ƒ /api/admin/products
+├ ƒ /api/admin/products/[id]
+├ ƒ /api/admin/products/[id]/archive
+├ ƒ /api/admin/products/[id]/duplicate
+├ ƒ /api/admin/products/[id]/publish
+├ ƒ /api/admin/products/register-file
+├ ƒ /api/admin/products/upload-url
+├ ƒ /api/admin/resend-test
+├ ƒ /api/admin/storage/cleanup-orphans
+├ ƒ /api/appointments
+├ ƒ /api/appointments/[id]
+├ ƒ /api/availability
+├ ƒ /api/bookings/hold
+├ ƒ /api/checkout
+├ ƒ /api/contact
+├ ƒ /api/download/request
+├ ƒ /api/events
+├ ƒ /api/learner-progress
+├ ƒ /api/learning-events
+├ ƒ /api/learning-placement
+├ ƒ /api/payment/simulate
+├ ƒ /api/support
+├ ƒ /api/version
+├ ƒ /api/webhooks/payment
+├ ƒ /auth/confirm
+├ ○ /cart
+├ ○ /checkout
+├ ƒ /checkout/success
+├ ○ /citas
+├ ○ /cuenta/acceso
+├ ƒ /filosofia
+├ ○ /icon
+├ ○ /idiomas
+├ ƒ /legal/[slug]
+├ ○ /login
+├ ○ /marketplace
+├ ƒ /marketplace/[...slug]
+├ ƒ /matricula
+├ ƒ /matricula/resultado
+├ ƒ /my-bookings
+├ ○ /my-library
+├ ○ /orientacion
+├ ○ /portal
+├ ƒ /portal/academico
+├ ƒ /portal/apoyo
+├ ƒ /portal/apoyo/[id]
+├ ƒ /portal/grammar
+├ ƒ /portal/grammar/capsule/[slug]
+├ ƒ /portal/the-small-trip/spelling-lab
+├ ○ /prom2027
+└ ○ /sound-sprint
+
+
+ƒ Proxy (Middleware)
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand

@@ -8,5 +8,5 @@ export default async function GrammarPage({ searchParams }: { searchParams: Prom
   const params = await searchParams;
   const learner = await authenticatedLearner(`/portal/grammar${params.level ? `?level=${encodeURIComponent(params.level)}` : ""}`);
   const initialLevel = grammarLevels.includes(params.level as GrammarLevel) ? params.level as GrammarLevel : undefined;
-  return <GrammarCatalog {...learner} initialLevel={initialLevel} block={params.block} />;
+  return <GrammarCatalog key={learner.learnerId} {...learner} initialLevel={initialLevel} block={params.block} />;
 }

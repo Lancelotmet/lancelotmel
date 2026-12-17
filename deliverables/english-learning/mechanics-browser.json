@@ -1,0 +1,10 @@
+{
+  "at": "2026-12-17T15:03:40.014Z",
+  "base": "http://127.0.0.1:3034",
+  "results": [
+    "map orientation survives reload",
+    "map has keyboard controls and fits 360px with reduced motion",
+    "placement checks four separate tasks through authenticated server",
+    "capsule English explanation and optional C1 example"
+  ]
+}

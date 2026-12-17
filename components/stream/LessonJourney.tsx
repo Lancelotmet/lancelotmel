@@ -4,6 +4,7 @@ import {episodes,type CatalogueEntry,type ScreenProgress} from '@/lib/stream/con
 import {lessonFor,lessonReady,nextLessonStep,LESSON_STEPS} from '@/lib/stream/lessons';
 import {clipForLine} from '@/lib/stream/audio';
 import {useLessonAudio} from './useLessonAudio';
+import LearningStrategyCard from './LearningStrategyCard';
 import s from './screen.module.css';
 
 const chapters=[['01','Comprende','Significado y contexto'],['02','Construye','La estructura, paso a paso'],['03','Escucha y observa','Ejemplos con traducción'],['04','Conecta las ideas','Repaso antes de practicar']];
@@ -26,6 +27,7 @@ export default function LessonJourney({entry,state,onProgress,onRestart,onClose,
  {practice?children:<main id="screen-content" className={s.lessonPage} style={{'--accent':entry.color} as React.CSSProperties}>
   <div className={s.playerTop}><button className={s.back} onClick={()=>{audio.stop();onClose();}}>← Volver al catálogo</button><p>{entry.level} · LECCIÓN + PRÁCTICA</p><button className={s.restartButton} onClick={()=>{audio.stop();onRestart();}}>↻ Empezar desde cero</button></div>
   <header className={s.lessonHeader}><div><p className={s.eyebrow}>LANCELOT ORIGINAL · TU AULA EN PANTALLA</p><h1>{entry.title}</h1><p>{lesson.title}</p></div><span>Aprende primero.<br/><b>Luego hazlo tuyo.</b></span></header>
+  {chapter===0&&<LearningStrategyCard entry={entry}/>}
   <div className={s.lessonLayout}><section className={s.lessonStage} aria-label="Contenido de la lección"><img className={s.lessonBackdrop} src={entry.image} alt=""/><div className={s.lessonCanvas}>
    <div className={s.lessonKicker}><span>CAPÍTULO {chapter+1} / {LESSON_STEPS}</span><span>{entry.level} · {chapters[chapter][2]}</span></div>
    <h2 ref={heading} tabIndex={-1}>{chapter===0?lesson.title:chapters[chapter][1]}</h2>

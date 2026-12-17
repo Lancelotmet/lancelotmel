@@ -1,0 +1,20 @@
+{
+  "at": "2026-12-17T14:55:40.021Z",
+  "base": "http://127.0.0.1:3034",
+  "results": [
+    "idempotency, independent accounts and forged result rejected",
+    "deep link, start, step save, mode switch and reload",
+    "A1-06 full browser journey: 26 responses, lab predictions, written audio alternative, open draft, 5/6 checkpoint including both transfers",
+    "360px: no horizontal overflow",
+    "768px: no horizontal overflow",
+    "24 capsule cards, no browser runtime errors",
+    "C1 direct access without completing earlier collections",
+    "failed network keeps local event, real retry confirms storage, reload resumes",
+    "C1-03 full browser journey: evidence selection, claim lab, open revisions, scenario and bounded checkpoint",
+    "B1-01 full browser journey: event time and perspective, dictation fallback, writing and checkpoint"
+  ],
+  "limitations": [
+    "Does not constitute full 60-unit editorial review",
+    "No microphone or external-video playback validation"
+  ]
+}

@@ -4,6 +4,7 @@ import { redirect } from "next/navigation";
 import { LearnerProgressKey, readLearnerProgress } from "@/lib/portal/learner-progress";
 
 export type AuthenticatedLearner = {
+  learnerId: string;
   learnerName: string;
   learnerEmail: string;
   savedProgress: unknown;
@@ -21,6 +22,7 @@ export async function authenticatedLearner(nextPath: string, progressKey: Learne
     const { data: { user } } = await supabase.auth.getUser();
     if (!user) redirect(`/login?next=${encodeURIComponent(nextPath)}`);
     return {
+      learnerId: user.id,
       learnerName: String(user.user_metadata?.full_name || user.email?.split("@")[0] || "Aprendiz"),
       learnerEmail: user.email || "",
       savedProgress: await readLearnerProgress(user.id, progressKey)

@@ -7,5 +7,5 @@ export default async function GrammarCapsulePage({ params }: { params: Promise<{
   const { slug } = await params;
   if (!capsuleBySlug(slug)) notFound();
   const learner = await authenticatedLearner(`/portal/grammar/capsule/${encodeURIComponent(slug)}`);
-  return <GrammarCapsulePlayer {...learner} slug={slug} />;
+  return <GrammarCapsulePlayer key={learner.learnerId} {...learner} slug={slug} />;
 }

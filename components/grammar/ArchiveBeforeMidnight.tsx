@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import {accountStorageKey} from "@/lib/portal/account-storage";
 import { useEffect, useRef, useState } from "react";
 import { ARCHIVE_MISSIONS, ARCHIVE_CAPSULE_ID, ArchiveMission, archiveFeedback } from "@/lib/grammar/archive-before-midnight";
 import { archiveGame, completeArchiveGame, moveArchiveMission, recordArchiveAttempt, recordArchiveHint, restartArchiveGame, startArchiveGame } from "@/lib/grammar/archive-engine";
@@ -12,26 +13,27 @@ import { saveLearnerProgress } from "@/lib/portal/learner-progress-client";
 
 const PROGRESS_KEY = "lancelot_grammar_play_v1";
 type SaveState = "saving" | "saved" | "local";
-type Props = { learnerName: string; learnerEmail: string; savedProgress: unknown };
+type Props = { learnerId: string; learnerName: string; learnerEmail: string; savedProgress: unknown };
 
-function useArchiveProgress(savedProgress: unknown) {
+function useArchiveProgress(savedProgress: unknown, learnerId:string) {
+  const storageKey=accountStorageKey(PROGRESS_KEY,learnerId);
   const [progress, setProgress] = useState<GrammarProgress>(() => isGrammarProgress(savedProgress) ? savedProgress : emptyGrammarProgress());
   const [saveState, setSaveState] = useState<SaveState>("saved");
   const initialized = useRef(false);
   useEffect(() => {
     if (!isGrammarProgress(savedProgress) && !initialized.current) {
       initialized.current = true;
-      try { const local = JSON.parse(window.localStorage.getItem(PROGRESS_KEY) ?? "null"); if (isGrammarProgress(local)) setProgress(local); } catch { /* remote profile remains the source of truth */ }
+      try { const local = JSON.parse(window.localStorage.getItem(storageKey) ?? "null"); if (isGrammarProgress(local)) setProgress(local); } catch { /* remote profile remains the source of truth */ }
     }
   }, [savedProgress]);
   useEffect(() => {
     setSaveState("saving");
     const timer = window.setTimeout(async () => {
       try {
-        await saveLearnerProgress("grammar_play", progress);
+        await saveLearnerProgress("grammar_play", progress, learnerId);
         setSaveState("saved");
       } catch {
-        window.localStorage.setItem(PROGRESS_KEY, JSON.stringify(progress));
+        window.localStorage.setItem(storageKey, JSON.stringify(progress));
         setSaveState("local");
       }
     }, 650);
@@ -59,8 +61,8 @@ function TokenBuilder({ tokens, onSubmit, disabled, requiredCount = 7 }: { token
   return <div className="archive-builder"><div className="archive-builder-answer" aria-live="polite">{chosen.length ? chosen.join(" ") : "Construye el informe con las fichas."}</div><div className="archive-token-bank">{available.map((token) => <button disabled={disabled} key={token} onClick={() => setChosen((items) => [...items, token])} type="button">{token}</button>)}</div><div className="archive-builder-actions"><button disabled={!chosen.length || disabled} onClick={() => setChosen((items) => items.slice(0, -1))} type="button">Deshacer</button><button className="archive-primary" disabled={chosen.length !== requiredCount || disabled} onClick={() => { onSubmit(chosen.join(" ")); setChosen([]); }} type="button">Sellar informe →</button></div></div>;
 }
 
-export function ArchiveBeforeMidnight({ learnerName, learnerEmail, savedProgress }: Props) {
-  const { progress, setProgress, saveState } = useArchiveProgress(savedProgress);
+export function ArchiveBeforeMidnight({ learnerId, learnerName, learnerEmail, savedProgress }: Props) {
+  const { progress, setProgress, saveState } = useArchiveProgress(savedProgress, learnerId);
   const game = archiveGame(progress);
   const [started, setStarted] = useState(game.status !== "not-started");
   const [variant, setVariant] = useState(false);

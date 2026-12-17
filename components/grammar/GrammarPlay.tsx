@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import {accountStorageKey} from "@/lib/portal/account-storage";
 import { FormEvent, useEffect, useMemo, useRef, useState } from "react";
 import { GRAMMAR_CAPSULES, GRAMMAR_LEVELS, GRAMMAR_SKILLS, capsuleBySlug, skillById } from "@/lib/grammar/curriculum";
 import { emptyGrammarProgress, isGrammarAnswerCorrect, isGrammarProgress, moveGrammarCapsule, recommendedCapsules, recordGrammarAttempt, startGrammarCapsule } from "@/lib/grammar/engine";
@@ -12,7 +13,7 @@ import { ARCHIVE_SLUG } from "@/lib/grammar/archive-before-midnight";
 
 const PROGRESS_KEY = "lancelot_grammar_play_v1";
 type SaveState = "saving" | "saved" | "local";
-type LearnerProps = { learnerName: string; learnerEmail: string; savedProgress: unknown };
+type LearnerProps = { learnerId: string; learnerName: string; learnerEmail: string; savedProgress: unknown };
 const PORTAL_BLOCK_TO_GRAMMAR_BLOCK: Record<string, string> = {
   "a1-first-day": "first-day", "a1-coffee": "coffee-please", "a1-city": "city-signals", "a1-people": "people-around", "a1-weekend": "my-weekend",
   "a2-trip": "the-small-trip", "a2-home": "home-stories", "a2-health": "feeling-better",
@@ -21,13 +22,14 @@ const PORTAL_BLOCK_TO_GRAMMAR_BLOCK: Record<string, string> = {
   "advanced-accuracy": "advanced-accuracy"
 };
 
-function useGrammarProgress(savedProgress: unknown) {
+function useGrammarProgress(savedProgress: unknown, learnerId:string) {
+  const storageKey=accountStorageKey(PROGRESS_KEY,learnerId);
   const remote = useRef(savedProgress);
   const [progress, setProgress] = useState<GrammarProgress>(() => {
     if (isGrammarProgress(savedProgress)) return savedProgress;
     if (typeof window === "undefined") return emptyGrammarProgress();
     try {
-      const local = JSON.parse(window.localStorage.getItem(PROGRESS_KEY) ?? "null");
+      const local = JSON.parse(window.localStorage.getItem(storageKey) ?? "null");
       return isGrammarProgress(local) ? local : emptyGrammarProgress();
     } catch { return emptyGrammarProgress(); }
   });
@@ -39,10 +41,10 @@ function useGrammarProgress(savedProgress: unknown) {
     setSaveState("saving");
     const timer = window.setTimeout(async () => {
       try {
-        await saveLearnerProgress("grammar_play", progress);
+        await saveLearnerProgress("grammar_play", progress, learnerId);
         setSaveState("saved");
       } catch {
-        window.localStorage.setItem(PROGRESS_KEY, JSON.stringify(progress));
+        window.localStorage.setItem(storageKey, JSON.stringify(progress));
         setSaveState("local");
       }
     }, 650);
@@ -76,8 +78,8 @@ function Rail({ title, caption, capsules, progress }: { title: string; caption: 
   return <section className="grammar-rail"><header><div><p className="grammar-kicker">Grammar Play</p><h2>{title}</h2></div><span>{caption}</span></header><div className="grammar-rail-track">{capsules.map((capsule) => <CapsuleCard key={capsule.id} capsule={capsule} progress={progress} />)}</div></section>;
 }
 
-export function GrammarCatalog({ learnerName, learnerEmail, savedProgress, initialLevel, block }: LearnerProps & { initialLevel?: GrammarLevel; block?: string }) {
-  const { progress, saveState } = useGrammarProgress(savedProgress);
+export function GrammarCatalog({ learnerId, learnerName, learnerEmail, savedProgress, initialLevel, block }: LearnerProps & { initialLevel?: GrammarLevel; block?: string }) {
+  const { progress, saveState } = useGrammarProgress(savedProgress, learnerId);
   const [level, setLevel] = useState<GrammarLevel | "ALL">(initialLevel ?? "ALL");
   const [query, setQuery] = useState("");
   const [format, setFormat] = useState<CapsuleFormat | "ALL">("ALL");
@@ -107,9 +109,9 @@ function Ordering({ interaction, onAnswer }: { interaction: GrammarInteraction; 
   return <div className="grammar-ordering"><div className="grammar-order-answer" aria-live="polite">{selected.length ? selected.join(" ") : "Toca las fichas para construir la frase."}</div><div className="grammar-token-bank">{tokens.map((token, index) => <button disabled={selected.filter((item) => item === token).length > tokens.slice(0, index).filter((item) => item === token).length} key={`${token}-${index}`} onClick={() => setSelected((items) => [...items, token])} type="button">{token}</button>)}</div><div className="grammar-order-actions"><button onClick={() => setSelected((items) => items.slice(0, -1))} type="button">Deshacer</button><button onClick={() => { onAnswer(selected.join(" ")); setSelected([]); }} type="button">Comprobar orden →</button></div></div>;
 }
 
-function GenericGrammarCapsulePlayer({ learnerName, learnerEmail, savedProgress, slug }: LearnerProps & { slug: string }) {
+function GenericGrammarCapsulePlayer({ learnerId, learnerName, learnerEmail, savedProgress, slug }: LearnerProps & { slug: string }) {
   const capsule = capsuleBySlug(slug);
-  const { progress, setProgress, saveState } = useGrammarProgress(savedProgress);
+  const { progress, setProgress, saveState } = useGrammarProgress(savedProgress, learnerId);
   const saved = capsule ? progress.capsules[capsule.id] : undefined;
   const [index, setIndex] = useState(saved?.currentInteractionIndex ?? 0);
   const [answer, setAnswer] = useState("");
@@ -133,7 +135,7 @@ function GenericGrammarCapsulePlayer({ learnerName, learnerEmail, savedProgress,
   }
   function submit(event: FormEvent<HTMLFormElement>) { event.preventDefault(); check(answer); }
   if (complete) { const state = progress.capsules[capsule.id]; const score = Math.round(((state?.independentCorrect ?? 0) / Math.max(state?.attempts ?? 1, 1)) * 100); return <main className="grammar-play"><GrammarHeader learnerName={learnerName} learnerEmail={learnerEmail} saveState={saveState} /><section className="grammar-completion"><p className="grammar-kicker">Misión completada</p><h1>{capsule.title}</h1><p>{skill?.eureka}</p><div><article><strong>{score}%</strong><span>decisiones independientes</span></article><article><strong>{capsule.interactionCount}</strong><span>interacciones practicadas</span></article><article><strong>{capsule.level}</strong><span>nivel de la misión</span></article></div><p className="grammar-completion-note">{skill?.rule}</p><nav><Link className="grammar-button grammar-button-gold" href={`/portal/grammar/capsule/${GRAMMAR_CAPSULES.find((item) => item.skillId === capsule.skillId && item.id !== capsule.id)?.slug ?? capsule.slug}`}>Otra parecida →</Link><Link className="grammar-button" href="/portal/grammar">Volver a Grammar</Link></nav></section></main>; }
-  return <main className="grammar-play"><GrammarHeader learnerName={learnerName} learnerEmail={learnerEmail} saveState={saveState} /><section className="grammar-player"><Link className="grammar-player-return" href="/portal/grammar">← Volver a Grammar</Link><div className="grammar-player-progress"><span style={{ width: `${((index + 1) / capsule.interactions.length) * 100}%` }} /><small>Decisión {index + 1} de {capsule.interactions.length}</small></div><p className="grammar-kicker">{capsule.level} · {capsule.blockTitle} · {formatLabel(capsule.format)}</p><h1>{capsule.title}</h1><p className="grammar-mission">{capsule.mission}</p><article className="grammar-interaction"><header><span>{capsule.learningFunction}</span><b>{capsule.estimatedMinutes} min</b></header><h2>{interaction.prompt}</h2><p>{interaction.instruction}</p>{interaction.type === "single-choice" ? <div className="grammar-options">{interaction.options?.map((option) => <button key={option} onClick={() => check(option)} type="button">{option}</button>)}</div> : interaction.type === "sentence-ordering" ? <Ordering interaction={interaction} onAnswer={check} /> : <form onSubmit={submit}><label htmlFor="grammar-answer">Tu decisión</label><div><input autoCapitalize="off" autoComplete="off" id="grammar-answer" onChange={(event) => setAnswer(event.target.value)} placeholder="Escribe la forma" spellCheck={false} value={answer} /><button className="grammar-button grammar-button-gold" type="submit">Comprobar →</button></div></form>}</article>{errors > 0 ? <aside className={`grammar-help help-${Math.min(errors, 3)}`} aria-live="polite"><strong>{errors === 1 ? "Pista para observar" : errors === 2 ? "Reduce la decisión" : "Ejemplo paralelo"}</strong><p>{feedback}</p>{errors >= 3 ? <button onClick={() => { const next = Math.min(capsule.interactions.length - 1, index + 1); setProgress((current) => moveGrammarCapsule(current, activeCapsule, next)); setIndex(next); }} type="button">Probar otra escena →</button> : null}</aside> : null}{feedback && errors === 0 ? <p className="grammar-feedback" aria-live="polite">{feedback}</p> : null}<aside className="grammar-eureka"><span>Eureka</span><p>{skill?.eureka}</p></aside></section></main>;
+  return <main className="grammar-play"><GrammarHeader learnerName={learnerName} learnerEmail={learnerEmail} saveState={saveState} /><section className="grammar-player"><Link className="grammar-player-return" href="/portal/grammar">← Volver a Grammar</Link><div className="grammar-player-progress"><span style={{ width: `${((index + 1) / capsule.interactions.length) * 100}%` }} /><small>Decisión {index + 1} de {capsule.interactions.length}</small></div><p className="grammar-kicker">{capsule.level} · {capsule.blockTitle} · {formatLabel(capsule.format)}</p><h1>{capsule.title}</h1><p className="grammar-mission">{capsule.mission}</p><article className="grammar-interaction"><header><span>{capsule.learningFunction}</span><b>{capsule.estimatedMinutes} min</b></header><h2>{interaction.prompt}</h2><p>{interaction.instruction}</p>{interaction.type === "single-choice" ? <div className="grammar-options">{interaction.options?.map((option) => <button key={option} onClick={() => check(option)} type="button">{option}</button>)}</div> : interaction.type === "sentence-ordering" ? <Ordering interaction={interaction} onAnswer={check} /> : <form onSubmit={submit}><label htmlFor="grammar-answer">Tu decisión</label><div><input autoCapitalize="off" autoComplete="off" id="grammar-answer" onChange={(event) => setAnswer(event.target.value)} placeholder="Escribe la forma" spellCheck={false} value={answer} /><button className="grammar-button grammar-button-gold" type="submit">Comprobar →</button></div></form>}</article>{errors > 0 ? <aside className={`grammar-help help-${Math.min(errors, 3)}`} aria-live="polite"><strong>{errors === 1 ? "Pista para observar" : errors === 2 ? "Reduce la decisión" : "Ejemplo paralelo"}</strong><p>{feedback}</p>{errors >= 3 ? <button onClick={() => { const next = Math.min(capsule.interactions.length - 1, index + 1); setProgress((current) => moveGrammarCapsule(current, activeCapsule, next)); setIndex(next); }} type="button">Probar otra escena →</button> : null}</aside> : null}{feedback && errors === 0 ? <p className="grammar-feedback" aria-live="polite">{feedback}</p> : null}<aside className="grammar-eureka"><span>La relación que puedes usar</span><p>{skill?.eureka}</p></aside></section></main>;
 }
 
 export function GrammarCapsulePlayer(props: LearnerProps & { slug: string }) {

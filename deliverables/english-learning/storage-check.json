@@ -1,0 +1,6 @@
+{
+  "checkedAt": "2026-12-17T13:20:58.255Z",
+  "privateBucket": true,
+  "directStudentEventWritesDenied": true,
+  "storageModel": "Existing private bucket; only server service role writes evidence"
+}

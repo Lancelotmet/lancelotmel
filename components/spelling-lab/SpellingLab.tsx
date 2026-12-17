@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import {accountStorageKey} from "@/lib/portal/account-storage";
 import { FormEvent, useEffect, useRef, useState } from "react";
 import { FINAL_IDS, RULE_ORDER, RULES, RuleId, verbById, VerbItem, verbsForRule } from "@/lib/spelling-lab/content";
 import { AttemptRecord, diagnosticRoute, emptySkill, finalWeakRules, globalMastery, initialSkills, isCorrectPast, normalizeAnswer, scoreAttempt, SkillState } from "@/lib/spelling-lab/engine";
@@ -38,7 +39,8 @@ function isSession(value: unknown): value is Session {
   return typeof candidate.screen === "string" && typeof candidate.currentVerbId === "string" && Array.isArray(candidate.route) && Boolean(candidate.skills) && Array.isArray(candidate.history);
 }
 
-export function SpellingLab({ learnerName, learnerEmail, savedProgress }: { learnerName: string; learnerEmail: string; savedProgress: unknown }) {
+export function SpellingLab({ learnerId, learnerName, learnerEmail, savedProgress }: { learnerId:string; learnerName: string; learnerEmail: string; savedProgress: unknown }) {
+  const storageKey=accountStorageKey(STORAGE_KEY,learnerId);
   const [session, setSession] = useState<Session>(newSession);
   const [loaded, setLoaded] = useState(false);
   const [answer, setAnswer] = useState("");
@@ -48,21 +50,21 @@ export function SpellingLab({ learnerName, learnerEmail, savedProgress }: { lear
   const cloudProgress = useRef(savedProgress);
 
   useEffect(() => {
-    const stored = window.localStorage.getItem(STORAGE_KEY);
+    const stored = window.localStorage.getItem(storageKey);
     const remote = cloudProgress.current;
     if (isSession(remote)) setSession(remote);
     else if (stored) {
-      try { const local = JSON.parse(stored); if (isSession(local)) setSession(local); else window.localStorage.removeItem(STORAGE_KEY); } catch { window.localStorage.removeItem(STORAGE_KEY); }
+      try { const local = JSON.parse(stored); if (isSession(local)) setSession(local); else window.localStorage.removeItem(storageKey); } catch { window.localStorage.removeItem(storageKey); }
     } else setSession((current) => ({ ...current, name: learnerName }));
     setLoaded(true);
   }, []);
   useEffect(() => {
     if (!loaded) return;
-    window.localStorage.setItem(STORAGE_KEY, JSON.stringify(session));
+    window.localStorage.setItem(storageKey, JSON.stringify(session));
     setSaveState("saving");
     const timer = window.setTimeout(async () => {
       try {
-        await saveLearnerProgress("spelling_lab", session);
+        await saveLearnerProgress("spelling_lab", session, learnerId);
         setSaveState("saved");
       } catch {
         setSaveState("local");
@@ -173,7 +175,7 @@ export function SpellingLab({ learnerName, learnerEmail, savedProgress }: { lear
     {session.screen === "final" && <FinalChallenge task={finalTasks()[session.finalIndex]} index={session.finalIndex} total={finalTasks().length} onAnswer={submitFinal} feedback={feedback} />}
     {session.screen === "complete" && <Completion session={session} onWeak={() => { const weak = finalWeakRules(session.skills); const rule = weak[0] || "cvc_double"; setSession((current) => ({ ...current, screen: "unit", route: weak.length ? weak : [rule], unitIndex: 0, stage: "attempt", currentVerbId: firstVerb(rule).id, applyIndex: 0, errors: 0 })); }} onFinal={() => setSession((current) => ({ ...current, screen: "final", finalIndex: 0, finalCorrect: 0, finalExplanations: 0 }))} onNew={() => setSession((current) => ({ ...newSession(), name: learnerName }))} />}
     {feedback && <p className="lab-feedback" aria-live="polite">{feedback}</p>}
-    {resetOpen && <div className="lab-modal" role="dialog" aria-modal="true" aria-label="Reiniciar edición"><div><p className="lab-kicker">Confirmación</p><h2>¿Reiniciar esta edición?</h2><p>Se eliminará únicamente el progreso de Spelling Lab guardado en este navegador.</p><div><button onClick={() => setResetOpen(false)} type="button">Conservar mi progreso</button><button className="lab-solid" onClick={() => { window.localStorage.removeItem(STORAGE_KEY); setSession(newSession()); setResetOpen(false); }} type="button">Sí, reiniciar</button></div></div></div>}
+    {resetOpen && <div className="lab-modal" role="dialog" aria-modal="true" aria-label="Reiniciar edición"><div><p className="lab-kicker">Confirmación</p><h2>¿Reiniciar esta edición?</h2><p>Se eliminará únicamente el progreso de Spelling Lab guardado en este navegador.</p><div><button onClick={() => setResetOpen(false)} type="button">Conservar mi progreso</button><button className="lab-solid" onClick={() => { window.localStorage.removeItem(storageKey); setSession(newSession()); setResetOpen(false); }} type="button">Sí, reiniciar</button></div></div></div>}
   </main>;
 }
 

@@ -10,7 +10,8 @@ export async function saveLearnerProgress(key: LearnerProgressKey, progress: unk
   const response = await fetch("/api/learner-progress", {
     method: "POST",
     headers: { "content-type": "application/json", authorization: `Bearer ${session.access_token}` },
-    body: JSON.stringify({ key, progress })
+    body: JSON.stringify({ key, progress }),
+    signal: AbortSignal.timeout(25000)
   });
   if (!response.ok) throw new Error("Could not save learner progress.");
 }

@@ -1,9 +1,9 @@
-﻿const fs=require('node:fs');const assert=require('node:assert/strict');const crypto=require('node:crypto');
+const fs=require('node:fs');const assert=require('node:assert/strict');const crypto=require('node:crypto');
 const {createClient}=require('@supabase/supabase-js');const {createServerClient}=require('@supabase/ssr');
 const {chromium}=require('C:/Users/cbote/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright');
 process.loadEnvFile('.env.local');const base=process.env.LEARNING_QA_BASE||'http://127.0.0.1:3034',bucket='learner-progress';
 assert.ok(['http://127.0.0.1:3034','https://lancelotmet.com'].includes(base),'Unexpected QA target');
-const reportDir=process.env.LEARNING_QA_REPORT==='materials'?'deliverables/material-review/full-journey-'+(base.startsWith('https:')?'production':'local'):base.startsWith('https:')?'deliverables/english-learning/production':'deliverables/english-learning';
+const reportDir=process.env.LEARNING_QA_REPORT==='english-priority'?'deliverables/english-priority/full-journey-'+(base.startsWith('https:')?'production':'local'):process.env.LEARNING_QA_REPORT==='materials'?'deliverables/material-review/full-journey-'+(base.startsWith('https:')?'production':'local'):base.startsWith('https:')?'deliverables/english-learning/production':'deliverables/english-learning';
 const db=createClient(process.env.NEXT_PUBLIC_SUPABASE_URL,process.env.SUPABASE_SERVICE_ROLE_KEY,{auth:{persistSession:false,autoRefreshToken:false}});
 const users=[],results=[];let browser;
 const {load}=require('./load-learning-modules.cjs');
@@ -12,8 +12,8 @@ async function completeReference(page,id='A1-06',startIndex=1){
  const unit=(await load('lib/stream/learning-registry.ts').loadUnit(id));
  for(const step of unit.steps.slice(startIndex)){
   if(step.kind!=='activity'){
-   if('options'in step){await page.getByRole('button',{name:step.options[0],exact:true}).click();}if(step.kind==='pattern-check')await page.getByLabel('Señala qué cambió y por qué (o escribe qué necesitas que expliquemos)').fill('Does cambia con la persona; work queda en base.');
-   await page.getByRole('button',{name:step.kind==='next-step'?'Guardar cierre del recorrido':'Continuar →',exact:true}).click();await saved(page);continue;
+   if('options'in step&&step.options.length&&step.kind!=='reflection'){await page.getByRole('button',{name:step.options[0],exact:true}).click();}if(step.kind==='pattern-check'&&unit.kind==='capsule')await page.getByLabel('Señala qué cambió y por qué (o escribe qué necesitas que expliquemos)').fill('Comparé el ejemplo con mi intento.');
+   await page.getByRole('button',{name:step.kind==='next-step'?'Guardar cierre del recorrido':unit.kind==='english'&&step.kind==='reflection'?'Continuar con la comprobación de inglés':'Continuar →',exact:true}).click();await saved(page);continue;
   }
   const activity=unit.activities.find(a=>a.id===step.activityId);console.log('Browser activity '+id+' '+activity.slot);
   for(let i=0;i<activity.items.length;i++){
@@ -59,7 +59,7 @@ async function api(user,body){return fetch(base+'/api/learning-events',{method:b
  fs.mkdirSync(reportDir,{recursive:true});await page.screenshot({path:reportDir+'/desktop.png',fullPage:true});
  await page.setViewportSize({width:360,height:800});await page.screenshot({path:reportDir+'/mobile.png',fullPage:true});assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));results.push('360px: no horizontal overflow');
  await page.setViewportSize({width:768,height:1024});assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));await page.screenshot({path:reportDir+'/tablet.png',fullPage:true});results.push('768px: no horizontal overflow');
- await page.getByRole('button',{name:'Aprender a aprender',exact:true}).click();await page.getByRole('heading',{name:'Aprender a aprender',exact:true}).waitFor();assert.equal(await page.locator('main article').count(),24);assert.deepEqual(errors,[]);results.push('24 capsule cards, no browser runtime errors');
+ await page.getByText('Apoyos opcionales',{exact:true}).click();await page.getByRole('button',{name:'Aprender a aprender',exact:true}).click();await page.getByRole('heading',{name:'Aprender a aprender',exact:true}).waitFor();assert.equal(await page.locator('main article').count(),24);assert.deepEqual(errors,[]);results.push('24 capsule cards, no browser runtime errors');
  await page.goto(base+'/portal/academico?modo=libre&unidad=C1-03',{waitUntil:'networkidle'});await page.getByRole('button',{name:'Comenzar recorrido',exact:true}).waitFor();results.push('C1 direct access without completing earlier collections');
  let aborted=false;await page.route('**/api/learning-events',async route=>{if(route.request().method()==='POST'&&!aborted){aborted=true;await route.abort('failed');}else await route.continue();});await page.getByRole('button',{name:'Comenzar recorrido',exact:true}).click();await page.getByText('Guardado en este dispositivo · pendiente de sincronización',{exact:true}).waitFor();await page.getByRole('button',{name:'Reintentar guardado',exact:true}).click();await saved(page);await page.unroute('**/api/learning-events');assert.equal(aborted,true);await page.reload({waitUntil:'networkidle'});await page.getByRole('button',{name:'Continuar →',exact:true}).waitFor();results.push('failed network keeps local event, real retry confirms storage, reload resumes');
  await completeReference(page,'C1-03',0);results.push('C1-03 full browser journey: evidence selection, claim lab, open revisions, scenario and bounded checkpoint');

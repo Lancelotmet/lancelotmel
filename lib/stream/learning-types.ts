@@ -1,3 +1,4 @@
+import type {EnglishFocus} from './english-focus';
 export type EnglishLevel = 'A1'|'A2'|'B1'|'B2'|'C1';
 export type LearningMode = 'guided'|'free';
 export type ChapterKey = 'understand'|'build'|'listen_observe'|'connect';
@@ -24,7 +25,7 @@ export type LessonStep =
  | {id:string;kind:'activation'|'prediction'|'reflection'|'pattern-check';chapter:ChapterKey;title:string;text:string;options:string[];optional:boolean}
  | {id:string;kind:'activity';chapter:ChapterKey;activityId:string};
 export type UnitActivity = {id:string;slot:'S1'|'S2'|'S3'|'S4'|'S5'|'S6';title:string;objective:string;items:LearningItem[]};
-export type UnitSpec = {id:string;editorialAlias:string;contentVersion:number;level:EnglishLevel;title:string;goal:string;learningGoal:string;strategyId:string;capsuleId:string;skillIds:string[];prerequisiteSkillIds:string[];scenario:string;image:string;minutes:number;kind:'english'|'capsule';steps:LessonStep[];activities:UnitActivity[];recovery:LearningItem[];errors:ErrorFamily[];sources:string[];status:'available'|'draft';discovery:{observe:string[];prediction:string;manipulationItem:string;pattern:string;explanation:string;applicationItem:string};};
+export type UnitSpec = {languageFocus?:EnglishFocus;id:string;editorialAlias:string;contentVersion:number;level:EnglishLevel;title:string;goal:string;learningGoal:string;strategyId:string;capsuleId:string;skillIds:string[];prerequisiteSkillIds:string[];scenario:string;image:string;minutes:number;kind:'english'|'capsule';steps:LessonStep[];activities:UnitActivity[];recovery:LearningItem[];errors:ErrorFamily[];sources:string[];status:'available'|'draft';discovery:{observe:string[];prediction:string;manipulationItem:string;pattern:string;explanation:string;applicationItem:string};};
 export type Support = {highestHint:0|1|2|3|4;solutionRevealed:boolean;itemModelSeen:boolean;transcriptShown:boolean};
 export type LearningCommand = {eventId:string;attemptId:string;unitId:string;contentVersion:number;kind:'start'|'step'|'answer'|'hint'|'transcript'|'model'|'draft'|'reflection'|'preference'|'favorite'|'audio'|'experiment';itemId?:string;stepId?:string;response?:string;value?:string;modality?:Modality};
 export type LearningEvent = LearningCommand & {recordedAt:string;outcome?:'correct'|'partial'|'incorrect'|'not_evaluated'|'needs_review';independent?:boolean;support?:Support;origin:'closed_evaluator'|'self_review'|'learner_action';reason?:string;evaluatorVersion:1};

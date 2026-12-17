@@ -1,0 +1,19 @@
+{
+  "at": "2026-12-17T16:35:38.377Z",
+  "base": "http://127.0.0.1:3034",
+  "results": [
+    "60 illustrated unit cards; level filter returns 12 actual units",
+    "guide decisions, translated examples, hide/recall and keyboard controls; 360px without horizontal overflow",
+    "lab changes highlighted; actual incorrect response preserved with item-specific explanation",
+    "map orientation, highlighted travelled edges and readable route",
+    "timeline separates event, frame and intention in visible diagram",
+    "C1 plot retains 12/40 and 4/40; selecting conditions does not imply causation",
+    "capsule conceptual map uses its own worked example",
+    "all seven video references provide a working original capsule alternative"
+  ],
+  "errors": [],
+  "limits": [
+    "Scripted QA is not independent editorial review of every answer",
+    "No physical mobile device or screen reader testing"
+  ]
+}

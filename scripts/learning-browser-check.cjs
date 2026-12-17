@@ -3,7 +3,7 @@ const {createClient}=require('@supabase/supabase-js');const {createServerClient}
 const {chromium}=require('C:/Users/cbote/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright');
 process.loadEnvFile('.env.local');const base=process.env.LEARNING_QA_BASE||'http://127.0.0.1:3034',bucket='learner-progress';
 assert.ok(['http://127.0.0.1:3034','https://lancelotmet.com'].includes(base),'Unexpected QA target');
-const reportDir=base.startsWith('https:')?'deliverables/english-learning/production':'deliverables/english-learning';
+const reportDir=process.env.LEARNING_QA_REPORT==='materials'?'deliverables/material-review/full-journey-'+(base.startsWith('https:')?'production':'local'):base.startsWith('https:')?'deliverables/english-learning/production':'deliverables/english-learning';
 const db=createClient(process.env.NEXT_PUBLIC_SUPABASE_URL,process.env.SUPABASE_SERVICE_ROLE_KEY,{auth:{persistSession:false,autoRefreshToken:false}});
 const users=[],results=[];let browser;
 const {load}=require('./load-learning-modules.cjs');
@@ -30,6 +30,13 @@ async function completeReference(page,id='A1-06',startIndex=1){
    if(q.payload.kind==='audio'){await page.getByRole('button',{name:'Leer transcripción / alternativa sin audio',exact:true}).click();await saved(page);}
    if(activity.slot==='S6'&&i===0){await page.getByRole('button',{name:'Pista 1 de 4',exact:true}).click();await saved(page);}
    const answer=q.evaluation.kind==='closed'?q.evaluation.accepted[0]:q.evaluation.model;
+   if(q.payload.kind==='text'&&q.payload.tokens&&activity.slot==='S2'&&i===0){
+    const field=page.locator('[id="'+q.id+'-response"]');await field.fill('');const token=q.payload.tokens[0];
+    await page.getByRole('button',{name:'Añadir '+token,exact:true}).first().click();assert.equal(await field.inputValue(),token);
+    await page.getByRole('button',{name:'Deshacer pieza',exact:true}).click();assert.equal(await field.inputValue(),'');
+    await page.getByRole('button',{name:'Añadir '+token,exact:true}).first().click();await page.getByRole('button',{name:'Quitar '+token+' de la posición 1',exact:true}).click();assert.equal(await field.inputValue(),'');
+   }
+
    if(q.payload.kind==='scenario'){
     let state=q.payload.states.find(s=>s.id===q.payload.initial);for(const id of answer.split('>')){const action=state.actions.find(a=>a.id===id);await page.getByRole('button',{name:action.label,exact:true}).click();await saved(page);state=q.payload.states.find(s=>s.id===action.next);}
    }else if(q.payload.kind==='choice'||q.payload.kind==='evidence'||q.payload.kind==='audio'&&q.payload.options){

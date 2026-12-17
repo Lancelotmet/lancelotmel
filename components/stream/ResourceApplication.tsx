@@ -1,0 +1,8 @@
+import Link from 'next/link';
+import {capsuleIndex} from '@/lib/stream/capsule-index';
+import s from './learning.module.css';
+const applications:Record<string,[string,string]>={R01:['AA01','¿Cómo puedo planificar, comprobar y ajustar una tarea?'],R02:['AA11','¿Puedo explicar una decisión con mis palabras?'],R03:['AA10','¿Qué puedo recuperar antes de volver a estudiar?'],R04:['AA05','¿Qué cambia cuando oculto el modelo?'],R05:['AA24','¿Qué plan puedo adaptar a mi semana?'],R06:['AA04','¿Qué decisión puedo revisar después de un error?'],R07:['AA02','¿Qué apoyo concreto me permite seguir participando?'],R08:['AA03','¿Qué acción de inglés sirve a una meta que elijo?'],Y01:['AA04','¿Qué cambio concreto puedo probar ahora?'],Y02:['AA15','¿Qué estrategia corresponde a esta tarea?'],Y03:['AA16','¿Estoy ensayando con apoyo o comprobando un caso nuevo?'],Y04:['AA12','¿Qué parte necesito practicar antes de integrar el mensaje?'],Y05:['AA10','¿Cómo compruebo qué recuerdo en otra ocasión?'],Y06:['AA19','¿Puedo usar la corrección en un ejemplo diferente?'],Y07:['AA05','¿Qué logro construir con el modelo oculto?']};
+export default function ResourceApplication({id}:{id:string}){
+ const [capsuleId,question]=applications[id]||['AA01','¿Qué puedo poner a prueba?'];const capsule=capsuleIndex.find(c=>c.id===capsuleId);
+ return <div className={s.resourceApplication}><p className={s.eyebrow}>Una pregunta para estudiar</p><h3>{question}</h3><p>Prueba la idea con una explicación en español y una actividad propia: <strong>{capsule?.title}</strong>.</p><Link className={s.primary} href={'/portal/academico?panel=aprender&unidad='+capsuleId}>Practicar esta idea →</Link></div>;
+}

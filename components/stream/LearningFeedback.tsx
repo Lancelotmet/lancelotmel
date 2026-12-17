@@ -3,12 +3,12 @@ import {useEffect,useRef} from 'react';
 import type {LearningEvent,LearningItem,UnitSpec} from '@/lib/stream/learning-types';
 import {normalize} from '@/lib/stream/learning-evidence';
 import s from './learning.module.css';
+import {readableResponse} from '@/lib/stream/material-presentation';
 export function revealIfOutside(element:HTMLElement|null){if(!element)return;const r=element.getBoundingClientRect();if(r.top<20||r.bottom>window.innerHeight-30)element.scrollIntoView({block:'nearest',behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});}
 export default function LearningFeedback({event,item,unit}:{event:LearningEvent;item:LearningItem;unit:UnitSpec}){
  const ref=useRef<HTMLDivElement>(null);useEffect(()=>revealIfOutside(ref.current),[event.eventId]);
  const family=unit.errors.find(e=>e.id===item.errorFamilyId),specific=family?.wrongExamples.find(e=>normalize(e.response)===normalize(event.response||''));
- const options=item.payload.kind==='choice'?item.payload.options:item.payload.kind==='evidence'?item.payload.fragments:item.payload.kind==='audio'?item.payload.options:undefined;
- const shown=options?(event.response||'').split('|').map(id=>options.find(o=>o.id===id)?.label||id).join(' · '):event.response;
+ const shown=readableResponse(item.payload,event.response||'');
  const expected=item.payload.kind==='map'&&item.evaluation.kind==='closed'?item.evaluation.accepted[0].split('>'):null;
  const actual=(event.response||'').split('>'),deviation=expected?actual.findIndex((node,i)=>node!==expected[i]):-1;
  return <section ref={ref} className={event.outcome==='correct'?s.success:s.feedback} aria-label="Resultado de tu intento" tabIndex={-1}>
@@ -18,6 +18,8 @@ export default function LearningFeedback({event,item,unit}:{event:LearningEvent;
  {specific&&<p>{specific.validPart} {specific.explain}</p>}
  <p>{event.outcome==='correct'&&item.evaluation.kind==='closed'?item.evaluation.reason:['not_evaluated','needs_review','partial'].includes(event.outcome||'')?event.reason:family?.explain||event.reason}</p>
  {family&&event.outcome!=='correct'&&<p><b>Compara:</b> {family.contrast}</p>}
+ {event.outcome!=='correct'&&item.evaluation.kind==='closed'&&<p><b>La decisión en este caso:</b> {item.evaluation.reason}</p>}
+ {item.evaluation.kind==='open'&&event.value!=='skipped'&&<p><b>Para revisar tu versión:</b> {item.feedbackBefore}</p>}
  <p className={s.small}>{event.modality==='text_only'&&item.payload.kind==='audio'?'Trabajaste con texto; esta respuesta no acredita escucha sin apoyo.':event.modality==='audio_text'?'Usaste audio y texto. La modalidad queda registrada.':event.support?.solutionRevealed?'La solución se mostró. Prueba un caso nuevo para comprobar sin modelo.':'Puedes revisar la explicación, probar otra vez o continuar con repaso pendiente.'}</p>
  </section>;
 }
